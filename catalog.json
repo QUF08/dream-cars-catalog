@@ -1494,6 +1494,945 @@
           ]
         }
       ]
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1948,
+      "models": [
+        {
+          "id": "honda_civic",
+          "name": "Civic Type R",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Honda_Civic_EK9_Type_R.jpg",
+          "summary": {
+            "ru": "Легендарный переднеприводный хот-хэтч с высокооборотистыми моторами VTEC (с 1997)",
+            "en": "Legendary FWD hot hatch with high-revving VTEC engines (since 1997)"
+          },
+          "generations": [
+            {
+              "id": "honda_civic_ek9",
+              "name": "EK9 (1997–2000)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Honda_Civic_EK9_Type_R.jpg",
+              "summary": {
+                "ru": "Самый первый Civic Type R с атмосферным 1.6 B16B (185 л.с.)",
+                "en": "The original Type R featuring the naturally aspirated 1.6L B16B (185 hp)"
+              },
+              "variants": [
+                {
+                  "id": "honda_ek9_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Honda_Civic_EK9_Type_R.jpg",
+                  "details": {
+                    "ru": "Шовно-проваренный облегчённый кузов, дифференциал повышенного трения и отсечка на 8400 об/мин.",
+                    "en": "Seam-welded lightweight shell, helical LSD, and an 8,400 rpm redline."
+                  },
+                  "engines": ["1.6L DOHC VTEC B16B (185 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний + LSD", "en": "FWD + LSD" }],
+                  "colors": [
+                    { "id": "championship_white", "name": { "ru": "Championship White", "en": "Championship White" }, "hex": "#F1F1E6" },
+                    { "id": "sunlight_yellow", "name": { "ru": "Sunlight Yellow", "en": "Sunlight Yellow" }, "hex": "#DFB822" },
+                    { "id": "starlight_black", "name": { "ru": "Starlight Black", "en": "Starlight Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "honda_civic_fl5",
+              "name": "FL5 (с 2022)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_CIVIC_TYPE_R_%28FL5%29_front.jpg",
+              "summary": {
+                "ru": "Актуальный рекордсмен Нюрбургринга среди переднеприводных авто",
+                "en": "Current Nurburgring FWD record holder with 2.0L turbo VTEC"
+              },
+              "variants": [
+                {
+                  "id": "honda_fl5_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_CIVIC_TYPE_R_%28FL5%29_front.jpg",
+                  "details": {
+                    "ru": "Строгий дизайн без лишнего декора, 6-ступенчатая механика с автоподгазовкой и 330 л.с.",
+                    "en": "Clean purposeful styling, crisp 6-speed manual, and 330 hp K20C1 turbo engine."
+                  },
+                  "engines": ["2.0L Turbo VTEC K20C1 (330 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний + LSD", "en": "FWD + LSD" }],
+                  "colors": [
+                    { "id": "championship_white", "name": { "ru": "Championship White", "en": "Championship White" }, "hex": "#F1F1E6" },
+                    { "id": "rallye_red", "name": { "ru": "Rallye Red", "en": "Rallye Red" }, "hex": "#B51E24" },
+                    { "id": "boost_blue", "name": { "ru": "Boost Blue", "en": "Boost Blue" }, "hex": "#2A72B5" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda_nsx",
+          "name": "NSX",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Honda_NSX_%28NA1%29_front.JPG",
+          "summary": {
+            "ru": "Японский среднемоторный суперкар, доводившийся при участии Айртона Сенны",
+            "en": "Japanese mid-engine supercar tuned with input from Ayrton Senna"
+          },
+          "generations": [
+            {
+              "id": "honda_nsx_na1",
+              "name": "NA1 (1990–2001)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Honda_NSX_%28NA1%29_front.JPG",
+              "summary": {
+                "ru": "Алюминиевый монокок, слепые фары и надёжный V6 VTEC за спиной",
+                "en": "All-aluminum monocoque, pop-up headlights, and reliable VTEC V6"
+              },
+              "variants": [
+                {
+                  "id": "honda_nsx_na1_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Honda_NSX_%28NA1%29_front.JPG",
+                  "details": {
+                    "ru": "Первый серийный автомобиль с полностью алюминиевым кузовом и шатунами из титана.",
+                    "en": "First production car with an all-aluminum monocoque and titanium connecting rods."
+                  },
+                  "engines": ["3.0L V6 VTEC C30A (274 л.с.)", "3.2L V6 VTEC C32B (290 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "formula_red", "name": { "ru": "Formula Red", "en": "Formula Red" }, "hex": "#C21E24" },
+                    { "id": "berlina_black", "name": { "ru": "Berlina Black", "en": "Berlina Black" }, "hex": "#16181A" },
+                    { "id": "grand_prix_white", "name": { "ru": "Grand Prix White", "en": "Grand Prix White" }, "hex": "#F1F3F2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda_s2000",
+          "name": "S2000",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Honda_S2000.jpg",
+          "summary": {
+            "ru": "Высокооборотистый родстер к 50-летию марки Honda (1999–2009)",
+            "en": "High-revving roadster built for Honda's 50th anniversary (1999–2009)"
+          },
+          "generations": [
+            {
+              "id": "honda_s2000_ap1",
+              "name": "AP1 / AP2 (1999–2009)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Honda_S2000.jpg",
+              "summary": {
+                "ru": "9000 об/мин на атмосфернике 2.0 и идеальная 6-ступенчатая механика",
+                "en": "9,000 rpm naturally aspirated 2.0L engine and rifle-bolt 6-speed manual"
+              },
+              "variants": [
+                {
+                  "id": "honda_s2000_roadster",
+                  "bodyType": { "ru": "Родстер", "en": "Roadster" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Honda_S2000.jpg",
+                  "details": {
+                    "ru": "Рекордные 120 л.с. с литра объёма без турбины на моторе F20C, цифровая приборка и развесовка 50:50.",
+                    "en": "Record-breaking 120 hp/liter naturally aspirated F20C, digital cluster, and 50:50 balance."
+                  },
+                  "engines": ["2.0L DOHC VTEC F20C (240 л.с.)", "2.2L DOHC VTEC F22C1 (242 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний + Torsen LSD", "en": "RWD + Torsen LSD" }],
+                  "colors": [
+                    { "id": "sebring_silver", "name": { "ru": "Sebring Silver", "en": "Sebring Silver" }, "hex": "#C0C5C8" },
+                    { "id": "suzuka_blue", "name": { "ru": "Suzuka Blue", "en": "Suzuka Blue" }, "hex": "#5E86A8" },
+                    { "id": "indy_yellow", "name": { "ru": "Indy Yellow", "en": "Indy Yellow" }, "hex": "#DFB824" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda_accord",
+          "name": "Accord",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Honda_Accord_Euro_R_%28ABA-CL7%29_front.jpg",
+          "summary": {
+            "ru": "Спортивно настроенный среднеразмерный седан (с 1976 года)",
+            "en": "Sport-tuned mid-size sedan line (since 1976)"
+          },
+          "generations": [
+            {
+              "id": "honda_accord_cl",
+              "name": "VII / CL7-CL9 (2002–2008)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Honda_Accord_Euro_R_%28ABA-CL7%29_front.jpg",
+              "summary": {
+                "ru": "Культовое седьмое поколение с версиями Type S и Euro R",
+                "en": "Beloved 7th generation featuring Type S and K20A Euro R trims"
+              },
+              "variants": [
+                {
+                  "id": "honda_accord_cl_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Honda_Accord_Euro_R_%28ABA-CL7%29_front.jpg",
+                  "details": {
+                    "ru": "Острый руль, двухрычажная передняя подвеска и легендарные атмосферные моторы K-серии.",
+                    "en": "Sharp steering, double-wishbone front suspension, and legendary K-series i-VTEC engines."
+                  },
+                  "engines": ["2.0L K20A Euro R (220 л.с.)", "2.4L K24A Type S (190 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "milano_red", "name": { "ru": "Milano Red", "en": "Milano Red" }, "hex": "#B51E24" },
+                    { "id": "arctic_blue", "name": { "ru": "Arctic Blue Pearl", "en": "Arctic Blue Pearl" }, "hex": "#1B467C" },
+                    { "id": "nighthawk_black", "name": { "ru": "Nighthawk Black", "en": "Nighthawk Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1920,
+      "models": [
+        {
+          "id": "mazda_rx7",
+          "name": "RX-7",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mazda_RX-7_SPIRIT_R_Type_A_%28GF-FD3S%29.jpg",
+          "summary": {
+            "ru": "Икона роторных спорткаров с двигателем Ванкеля (1978–2002)",
+            "en": "Iconic rotary-powered sports car (1978–2002)"
+          },
+          "generations": [
+            {
+              "id": "mazda_rx7_fd3s",
+              "name": "FD3S (1992–2002)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mazda_RX-7_SPIRIT_R_Type_A_%28GF-FD3S%29.jpg",
+              "summary": {
+                "ru": "Роторный би-турбо 13B-REW и один из красивейших кузовов 90-х",
+                "en": "Twin-turbo 13B-REW rotary engine and timeless 90s curves"
+              },
+              "variants": [
+                {
+                  "id": "mazda_rx7_fd_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mazda_RX-7_SPIRIT_R_Type_A_%28GF-FD3S%29.jpg",
+                  "details": {
+                    "ru": "Масса около 1260 кг, секвентальный двойной наддув и финальная лимитированная серия Spirit R.",
+                    "en": "Curb weight near 1,260 kg, sequential twin turbos, and the prized Spirit R finale."
+                  },
+                  "engines": ["1.3L Twin-Turbo Rotary 13B-REW (255–280 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "titanium_grey", "name": { "ru": "Titanium Grey", "en": "Titanium Grey" }, "hex": "#6E7378" },
+                    { "id": "vintage_red", "name": { "ru": "Vintage Red", "en": "Vintage Red" }, "hex": "#A81E24" },
+                    { "id": "innocent_blue", "name": { "ru": "Innocent Blue Mica", "en": "Innocent Blue Mica" }, "hex": "#1B468A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mazda_mx5",
+          "name": "MX-5 Miata",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mazda_MX-5_NA.jpg",
+          "summary": {
+            "ru": "Самый популярный двухместный родстер в мире (с 1989 года)",
+            "en": "World's best-selling two-seat roadster (since 1989)"
+          },
+          "generations": [
+            {
+              "id": "mazda_mx5_na",
+              "name": "NA (1989–1997)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mazda_MX-5_NA.jpg",
+              "summary": {
+                "ru": "Первое поколение с обаятельными выдвижными фарами и весом 960 кг",
+                "en": "Original generation with pop-up headlights and featherweight 960 kg curb weight"
+              },
+              "variants": [
+                {
+                  "id": "mazda_mx5_na_roadster",
+                  "bodyType": { "ru": "Родстер", "en": "Roadster" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mazda_MX-5_NA.jpg",
+                  "details": {
+                    "ru": "Философия Jinba Ittai — единство всадника и лошади, короткоходная кулиса КПП и чистый драйв.",
+                    "en": "Pure Jinba Ittai driving joy with crisp manual shifting and playful rear-drive balance."
+                  },
+                  "engines": ["1.6L I4 B6ZE (115 л.с.)", "1.8L I4 BP (131 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1C3F2E", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/1990-1991_Mazda_MX-5_%28NA%29_Limited_Edition_convertible_02.jpg" },
+                    { "id": "classic_red", "name": { "ru": "Classic Red", "en": "Classic Red" }, "hex": "#C21E24" },
+                    { "id": "mariner_blue", "name": { "ru": "Mariner Blue", "en": "Mariner Blue" }, "hex": "#1B6BB0" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mazda_3",
+          "name": "Mazda3",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MAZDA_3_SEDAN_BP_201905_001.jpg",
+          "summary": {
+            "ru": "Динамичный гольф-класс с отличной управляемостью (с 2003 года)",
+            "en": "Driver-focused compact sedan and hatchback (since 2003)"
+          },
+          "generations": [
+            {
+              "id": "mazda_3_bl",
+              "name": "II / BL (2009–2013)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mazda3.JPG",
+              "summary": {
+                "ru": "Узнаваемая «улыбка» передка и горячая версия MPS (260 л.с.)",
+                "en": "Distinctive smiling grille and turbocharged 260 hp MPS / Mazdaspeed3"
+              },
+              "variants": [
+                {
+                  "id": "mazda_3_bl_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mazda3.JPG",
+                  "details": {
+                    "ru": "Надёжные моторы 1.6 и 2.0, а в топе — сумасшедшая турбо-версия MPS с самоблоком.",
+                    "en": "Proven 1.6L/2.0L engines topped by the 260 hp turbocharged MPS hot hatch."
+                  },
+                  "engines": ["1.6L I4 (105 л.с.)", "2.0L I4 (150 л.с.)", "2.3L Turbo MPS (260 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "velocity_red", "name": { "ru": "Velocity Red", "en": "Velocity Red" }, "hex": "#B51E24" },
+                    { "id": "crystal_white", "name": { "ru": "Crystal White", "en": "Crystal White" }, "hex": "#F1F3F2" },
+                    { "id": "black_mica", "name": { "ru": "Black Mica", "en": "Black Mica" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mazda_3_bp",
+              "name": "IV / BP (с 2019)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MAZDA_3_SEDAN_BP_201905_001.jpg",
+              "summary": {
+                "ru": "Премиальный минималистичный дизайн Kodo и моторы Skyactiv",
+                "en": "Upscale Kodo design language and Skyactiv powertrains"
+              },
+              "variants": [
+                {
+                  "id": "mazda_3_bp_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MAZDA_3_SEDAN_BP_201905_001.jpg",
+                  "details": {
+                    "ru": "Чистые скульптурные поверхности без острых выштамповок и качественный салон, соперничающий с премиум-классом.",
+                    "en": "Sculpted bodywork with minimal creases and an upscale, driver-centric interior."
+                  },
+                  "engines": ["1.5L Skyactiv-G (120 л.с.)", "2.0L Skyactiv-G (150 л.с.)", "2.5L Turbo (250 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный i-Activ", "en": "AWD" }],
+                  "colors": [
+                    { "id": "soul_red_crystal", "name": { "ru": "Soul Red Crystal", "en": "Soul Red Crystal" }, "hex": "#9E1622" },
+                    { "id": "polymetal_grey", "name": { "ru": "Polymetal Grey", "en": "Polymetal Grey" }, "hex": "#626C72" },
+                    { "id": "snowflake_white", "name": { "ru": "Snowflake White", "en": "Snowflake White" }, "hex": "#F1F2F0" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi",
+      "name": "Mitsubishi",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1870,
+      "models": [
+        {
+          "id": "mitsubishi_evo",
+          "name": "Lancer Evolution",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2007_Mitsubishi_Lancer_Evolution_IX.jpg",
+          "summary": {
+            "ru": "Раллийная легенда полного привода (1992–2016)",
+            "en": "All-wheel-drive rally legend (1992–2016)"
+          },
+          "generations": [
+            {
+              "id": "mitsubishi_evo_9",
+              "name": "Evolution IX (2005–2007)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2007_Mitsubishi_Lancer_Evolution_IX.jpg",
+              "summary": {
+                "ru": "Финальная вершина чугунного мотора 4G63T с системой MIVEC",
+                "en": "Ultimate evolution of the iron-block 4G63T turbo engine with MIVEC"
+              },
+              "variants": [
+                {
+                  "id": "mitsubishi_evo_9_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2007_Mitsubishi_Lancer_Evolution_IX.jpg",
+                  "details": {
+                    "ru": "Активный межосевой дифференциал ACD, Super AYC и феноменальный потенциал тюнинга мотора 4G63.",
+                    "en": "Active Center Differential, Super AYC torque vectoring, and legendary 4G63 tuning potential."
+                  },
+                  "engines": ["2.0L Turbo 4G63T MIVEC (280 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (ACD + AYC)", "en": "AWD (ACD + AYC)" }],
+                  "colors": [
+                    { "id": "apex_silver", "name": { "ru": "Apex Silver", "en": "Apex Silver" }, "hex": "#BDC2C6" },
+                    { "id": "rally_red", "name": { "ru": "Rally Red", "en": "Rally Red" }, "hex": "#BD1E24" },
+                    { "id": "electric_blue", "name": { "ru": "Electric Blue", "en": "Electric Blue" }, "hex": "#1B5299" },
+                    { "id": "wicked_white", "name": { "ru": "Wicked White", "en": "Wicked White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mitsubishi_evo_10",
+              "name": "Evolution X (2007–2016)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/2008_Mitsubishi_Lancer_Evolution_X.jpg",
+              "summary": {
+                "ru": "Десятое поколение с системой S-AWC и мотором 4B11T",
+                "en": "Final tenth generation featuring S-AWC and 4B11T turbo engine"
+              },
+              "variants": [
+                {
+                  "id": "mitsubishi_evo_10_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/2008_Mitsubishi_Lancer_Evolution_X.jpg",
+                  "details": {
+                    "ru": "Агрессивная решётка Jet Fighter, доступность как 5-ступенчатой механики, так и робота SST с двумя сцеплениями.",
+                    "en": "Jet Fighter front grille and choice of 5-speed manual or twin-clutch SST transmission."
+                  },
+                  "engines": ["2.0L Turbo 4B11T (295 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (S-AWC)", "en": "AWD (S-AWC)" }],
+                  "colors": [
+                    { "id": "phantom_black", "name": { "ru": "Phantom Black", "en": "Phantom Black" }, "hex": "#17181B" },
+                    { "id": "rally_red", "name": { "ru": "Rally Red", "en": "Rally Red" }, "hex": "#BD1E24" },
+                    { "id": "octane_blue", "name": { "ru": "Octane Blue", "en": "Octane Blue" }, "hex": "#1D4D8C" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mitsubishi_pajero",
+          "name": "Pajero",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mitsubishi_Pajero_%286%29.jpg",
+          "summary": {
+            "ru": "Многократный чемпион ралли «Дакар» с трансмиссией Super Select (1982–2021)",
+            "en": "Multiple Dakar Rally champion featuring Super Select 4WD (1982–2021)"
+          },
+          "generations": [
+            {
+              "id": "mitsubishi_pajero_4",
+              "name": "IV поколение / V80-V90 (2006–2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mitsubishi_Pajero_%286%29.jpg",
+              "summary": {
+                "ru": "Легендарная живучесть и полный привод Super Select 4WD-II",
+                "en": "Famed durability paired with Super Select 4WD-II"
+              },
+              "variants": [
+                {
+                  "id": "mitsubishi_pajero_4_5d",
+                  "bodyType": { "ru": "Внедорожник 5-дв.", "en": "5-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mitsubishi_Pajero_%286%29.jpg",
+                  "details": {
+                    "ru": "Несущий кузов с интегрированной рамой, блокировка заднего дифференциала и честный дизель 3.2 DI-D либо надёжные V6.",
+                    "en": "Monocoque body with built-in ladder frame, rear diff lock, and tough 3.2L diesel or V6 gas engines."
+                  },
+                  "engines": ["3.0L V6 6G72 (178 л.с.)", "3.8L V6 6G75 (250 л.с.)", "3.2L Diesel DI-D (200 л.с.)"],
+                  "drivetrains": [{ "ru": "Super Select 4WD-II", "en": "Super Select 4WD-II" }],
+                  "colors": [
+                    { "id": "warm_silver", "name": { "ru": "Warm Silver", "en": "Warm Silver" }, "hex": "#C2C5C0" },
+                    { "id": "black_mica", "name": { "ru": "Black Mica", "en": "Black Mica" }, "hex": "#16181A" },
+                    { "id": "pearl_white", "name": { "ru": "White Pearl", "en": "White Pearl" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1933,
+      "models": [
+        {
+          "id": "nissan_skyline_gtr",
+          "name": "Skyline GT-R",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nissan_Skyline_GT-R_V-Spec_%28R34%2C_2000%29_%2852573426421%29.jpg",
+          "summary": {
+            "ru": "Японская «Годзилла» — легенда кольцевых гонок и уличной культуры",
+            "en": "The original 'Godzilla' icon of Japanese motorsport and street culture"
+          },
+          "generations": [
+            {
+              "id": "nissan_gtr_r34",
+              "name": "BNR34 (1999–2002)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nissan_Skyline_GT-R_V-Spec_%28R34%2C_2000%29_%2852573426421%29.jpg",
+              "summary": {
+                "ru": "Культовый R34 с рядной «шестёркой» RB26DETT и дисплеем телеметрии",
+                "en": "Iconic R34 featuring the RB26DETT twin-turbo I6 and MFD telemetry screen"
+              },
+              "variants": [
+                {
+                  "id": "nissan_r34_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nissan_Skyline_GT-R_V-Spec_%28R34%2C_2000%29_%2852573426421%29.jpg",
+                  "details": {
+                    "ru": "Полный привод ATTESA E-TS Pro, подруливающая задняя ось Super-HICAS и 6-ступенчатая коробка Getrag.",
+                    "en": "ATTESA E-TS Pro AWD, Super-HICAS four-wheel steering, and 6-speed Getrag gearbox."
+                  },
+                  "engines": ["2.6L Twin-Turbo I6 RB26DETT (280+ л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (ATTESA E-TS)", "en": "AWD (ATTESA E-TS)" }],
+                  "colors": [
+                    { "id": "bayside_blue", "name": { "ru": "Bayside Blue", "en": "Bayside Blue" }, "hex": "#1B52A4" },
+                    { "id": "millennium_jade", "name": { "ru": "Millennium Jade", "en": "Millennium Jade" }, "hex": "#7D8B74" },
+                    { "id": "midnight_purple", "name": { "ru": "Midnight Purple II", "en": "Midnight Purple II" }, "hex": "#34224A" },
+                    { "id": "white", "name": { "ru": "White (QM1)", "en": "White (QM1)" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nissan_gtr_r35",
+          "name": "GT-R (R35)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/NISSAN_GT-R_%28R35%2C_2011_FACELIFT%29_China.jpg",
+          "summary": {
+            "ru": "Суперкар с ручной сборкой мотора VR38DETT, обогнавший время (2007–2025)",
+            "en": "Hand-built VR38DETT supercar slayer (2007–2025)"
+          },
+          "generations": [
+            {
+              "id": "nissan_r35_gen",
+              "name": "R35 (2007–2025)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/NISSAN_GT-R_%28R35%2C_2011_FACELIFT%29_China.jpg",
+              "summary": {
+                "ru": "3.8 V6 би-турбо, транзаксл сзади и молниеносный старт с места",
+                "en": "3.8L twin-turbo V6, rear transaxle layout, and ferocious launch control"
+              },
+              "variants": [
+                {
+                  "id": "nissan_r35_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/NISSAN_GT-R_%28R35%2C_2011_FACELIFT%29_China.jpg",
+                  "details": {
+                    "ru": "Каждый двигатель VR38DETT собирается вручную одним из мастеров Такуми и получает именную табличку.",
+                    "en": "Every VR38DETT is hand-assembled by a single Takumi master craftsman in Yokohama."
+                  },
+                  "engines": ["3.8L Twin-Turbo V6 VR38DETT (480–570 л.с.)", "3.8L Twin-Turbo NISMO (600 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (ATTESA E-TS)", "en": "AWD (ATTESA E-TS)" }],
+                  "colors": [
+                    { "id": "vibrant_red", "name": { "ru": "Vibrant Red", "en": "Vibrant Red" }, "hex": "#BD1E24" },
+                    { "id": "pearl_white", "name": { "ru": "Pearl White", "en": "Pearl White" }, "hex": "#F1F3F2" },
+                    { "id": "gun_metallic", "name": { "ru": "Gun Metallic", "en": "Gun Metallic" }, "hex": "#54595E" },
+                    { "id": "wangan_blue", "name": { "ru": "Wangan Blue", "en": "Wangan Blue" }, "hex": "#1B4B8E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nissan_silvia",
+          "name": "Silvia",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1999_Nissan_Silvia_S15_Spec_R.jpg",
+          "summary": {
+            "ru": "Главная легенда мирового дрифта (1965–2002)",
+            "en": "Backbone of world drifting culture (1965–2002)"
+          },
+          "generations": [
+            {
+              "id": "nissan_silvia_s15",
+              "name": "S15 (1999–2002)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1999_Nissan_Silvia_S15_Spec_R.jpg",
+              "summary": {
+                "ru": "Финальная Silvia с турбомотором SR20DET Spec-R (250 л.с.)",
+                "en": "Final Silvia featuring the 250 hp SR20DET Spec-R turbo engine"
+              },
+              "variants": [
+                {
+                  "id": "nissan_s15_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1999_Nissan_Silvia_S15_Spec_R.jpg",
+                  "details": {
+                    "ru": "Острые черты кузова, шарикоподшипниковая турбина на версии Spec-R, 6-ступенчатая механика и дифференциал повышенного трения.",
+                    "en": "Razor-sharp styling, ball-bearing turbo on Spec-R, 6-speed manual, and helical LSD."
+                  },
+                  "engines": ["2.0L Turbo SR20DET Spec-R (250 л.с.)", "2.0L NA SR20DE Spec-S (165 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "pewter_grey", "name": { "ru": "Sparkling Silver / Pewter", "en": "Pewter Grey" }, "hex": "#8D9296" },
+                    { "id": "pearl_white", "name": { "ru": "Pearl White", "en": "Pearl White" }, "hex": "#F1F3F2" },
+                    { "id": "lightning_yellow", "name": { "ru": "Lightning Yellow", "en": "Lightning Yellow" }, "hex": "#DEC026" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nissan_350z",
+          "name": "350Z (Fairlady Z)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nissan_350Z.jpg",
+          "summary": {
+            "ru": "Классическое заднеприводное спорткупе с атмосферным V6 (2002–2009)",
+            "en": "Classic rear-drive sports car powered by the VQ35 V6 (2002–2009)"
+          },
+          "generations": [
+            {
+              "id": "nissan_350z_z33",
+              "name": "Z33 (2002–2009)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nissan_350Z.jpg",
+              "summary": {
+                "ru": "Атмосферный 3.5 V6 VQ35DE/HR, купе и открытый родстер",
+                "en": "Naturally aspirated 3.5L VQ35 V6 offered as Coupe and Roadster"
+              },
+              "variants": [
+                {
+                  "id": "nissan_350z_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nissan_350Z.jpg",
+                  "details": {
+                    "ru": "Длинный капот, сочный баритон мотора VQ35 и честная механическая связь с дорогой.",
+                    "en": "Long hood proportions, unmistakable VQ35 exhaust growl, and raw mechanical feedback."
+                  },
+                  "engines": ["3.5L V6 VQ35DE (287 л.с.)", "3.5L V6 VQ35HR (313 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "sunset_orange", "name": { "ru": "Le Mans Sunset", "en": "Le Mans Sunset" }, "hex": "#C85A24" },
+                    { "id": "silverstone", "name": { "ru": "Silverstone", "en": "Silverstone" }, "hex": "#6E7378" },
+                    { "id": "magnetic_black", "name": { "ru": "Magnetic Black", "en": "Magnetic Black" }, "hex": "#16181A" }
+                  ]
+                },
+                {
+                  "id": "nissan_350z_roadster",
+                  "bodyType": { "ru": "Родстер", "en": "Roadster" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nissan_350Z_convertible.jpg",
+                  "details": {
+                    "ru": "Открытая версия Z33 с электроприводом мягкого верха.",
+                    "en": "Open-top Z33 convertible with power-folding soft top."
+                  },
+                  "engines": ["3.5L V6 VQ35DE (287 л.с.)", "3.5L V6 VQ35HR (313 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "daytona_blue", "name": { "ru": "Daytona Blue", "en": "Daytona Blue" }, "hex": "#1B4B8E" },
+                    { "id": "pikes_peak_white", "name": { "ru": "Pikes Peak White", "en": "Pikes Peak White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nissan_patrol",
+          "name": "Patrol",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nissan_Patrol_GL_Y61.jpg",
+          "summary": {
+            "ru": "Легендарный мостовой рамный внедорожник (с 1951 года)",
+            "en": "Legendary solid-axle body-on-frame 4x4 (since 1951)"
+          },
+          "generations": [
+            {
+              "id": "nissan_patrol_y61",
+              "name": "Y61 (1997–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nissan_Patrol_GL_Y61.jpg",
+              "summary": {
+                "ru": "Последний неразрезной мостовой Patrol с легендарным мотором TB48DE",
+                "en": "Last solid-axle Patrol famed for the rugged 4.8L TB48DE inline-six"
+              },
+              "variants": [
+                {
+                  "id": "nissan_patrol_y61_suv",
+                  "bodyType": { "ru": "Внедорожник 5-дв.", "en": "5-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nissan_Patrol_GL_Y61.jpg",
+                  "details": {
+                    "ru": "Неубиваемая рама, оба неразрезных моста, размыкаемый задний стабилизатор и невероятный запас прочности.",
+                    "en": "Indestructible ladder frame, dual solid axles, and legendary desert-proven toughness."
+                  },
+                  "engines": ["4.8L I6 TB48DE (245 л.с.)", "4.2L Diesel TD42T (160 л.с.)", "3.0L Diesel ZD30 (160 л.с.)"],
+                  "drivetrains": [{ "ru": "Подключаемый полный 4x4", "en": "Part-time 4WD" }],
+                  "colors": [
+                    { "id": "pearl_white", "name": { "ru": "Pearl White", "en": "Pearl White" }, "hex": "#EFEFEF" },
+                    { "id": "obsidian_black", "name": { "ru": "Black", "en": "Black" }, "hex": "#17191B" },
+                    { "id": "desert_gold", "name": { "ru": "Light Gold", "en": "Light Gold" }, "hex": "#C8B894" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1953,
+      "models": [
+        {
+          "id": "subaru_wrx_sti",
+          "name": "Impreza WRX STI",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Subaru_IMPREZA_WRX_STi_%28GDB%29.jpg",
+          "summary": {
+            "ru": "Икона ралли с оппозитным турбомотором и симметричным полным приводом",
+            "en": "Rally icon with turbocharged boxer engine and Symmetrical AWD"
+          },
+          "generations": [
+            {
+              "id": "subaru_sti_gdb",
+              "name": "II / GDB (2000–2007)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Subaru_IMPREZA_WRX_STi_%28GDB%29.jpg",
+              "summary": {
+                "ru": "Легендарная «Лиса» и «Конь» с бу-бу-бу выхлопом EJ207/EJ257",
+                "en": "Iconic 'Blobeye' and 'Hawkeye' era with signature boxer rumble"
+              },
+              "variants": [
+                {
+                  "id": "subaru_sti_gdb_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Subaru_IMPREZA_WRX_STi_%28GDB%29.jpg",
+                  "details": {
+                    "ru": "Фирменный синий цвет WR Blue Mica, золотые диски BBS, DCCD с регулировкой межосевого дифференциала и большое антикрыло.",
+                    "en": "Signature WR Blue Mica, gold BBS wheels, driver-controlled center differential (DCCD), and towering wing."
+                  },
+                  "engines": ["2.0L Boxer Turbo EJ207 (280 л.с.)", "2.5L Boxer Turbo EJ257 (280–300 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный (DCCD)", "en": "Symmetrical AWD (DCCD)" }],
+                  "colors": [
+                    { "id": "wr_blue", "name": { "ru": "WR Blue Mica", "en": "WR Blue Mica" }, "hex": "#1B4696" },
+                    { "id": "pure_white", "name": { "ru": "Pure White", "en": "Pure White" }, "hex": "#EFEFEF" },
+                    { "id": "obsidian_black", "name": { "ru": "Obsidian Black", "en": "Obsidian Black" }, "hex": "#17181B" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subaru_sti_gr",
+              "name": "III / GR-GV (2007–2014)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/3rd_generation_Subaru_Impreza_WRX_STI.jpg",
+              "summary": {
+                "ru": "Поколение «Покемон» — впервые STI вышла в кузове широкий хэтчбек",
+                "en": "Widebody GR/GV generation introducing the 5-door STI hatchback"
+              },
+              "variants": [
+                {
+                  "id": "subaru_sti_gr_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/3rd_generation_Subaru_Impreza_WRX_STI.jpg",
+                  "details": {
+                    "ru": "Расширенные крылья, система SI-Drive с тремя режимами и прекрасная устойчивость на снегу и гравии.",
+                    "en": "Flared fenders, 3-mode SI-Drive, and phenomenal snow and gravel traction."
+                  },
+                  "engines": ["2.5L Boxer Turbo EJ257 (300 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный (DCCD)", "en": "Symmetrical AWD (DCCD)" }],
+                  "colors": [
+                    { "id": "wr_blue", "name": { "ru": "WR Blue Pearl", "en": "WR Blue Pearl" }, "hex": "#1B4696" },
+                    { "id": "spark_silver", "name": { "ru": "Spark Silver", "en": "Spark Silver" }, "hex": "#BFC4C8" },
+                    { "id": "satin_white", "name": { "ru": "Satin White Pearl", "en": "Satin White Pearl" }, "hex": "#F1F3F1" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "subaru_forester",
+          "name": "Forester",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Subaru-Forester-XT.jpg",
+          "summary": {
+            "ru": "Универсал повышенной проходимости, полюбившийся за турбоверсии XT (с 1997)",
+            "en": "All-weather AWD crossover famous for its turbocharged XT trims (since 1997)"
+          },
+          "generations": [
+            {
+              "id": "subaru_forester_sg",
+              "name": "II / SG (2002–2008)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Subaru-Forester-XT.jpg",
+              "summary": {
+                "ru": "Безрамочные двери, клиренс 200 мм и турбо-версии XT / STI",
+                "en": "Frameless doors, 200 mm clearance, and punchy XT / STI turbo trims"
+              },
+              "variants": [
+                {
+                  "id": "subaru_forester_sg_wagon",
+                  "bodyType": { "ru": "Кроссовер / Универсал", "en": "Crossover / Wagon" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Subaru-Forester-XT.jpg",
+                  "details": {
+                    "ru": "Легендарный «лесник» на базе Impreza с оппозитным мотором и постоянным полным приводом.",
+                    "en": "Iconic Impreza-based all-rounder combining boxer turbo punch with true winter capability."
+                  },
+                  "engines": ["2.0L Boxer NA (158 л.с.)", "2.5L Boxer Turbo XT (230 л.с.)", "2.5L STI (265 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный AWD", "en": "Symmetrical AWD" }],
+                  "colors": [
+                    { "id": "crystal_grey", "name": { "ru": "Crystal Grey", "en": "Crystal Grey" }, "hex": "#8B9094" },
+                    { "id": "obsidian_black", "name": { "ru": "Obsidian Black", "en": "Obsidian Black" }, "hex": "#17181B" },
+                    { "id": "wr_blue", "name": { "ru": "WR Blue (STI)", "en": "WR Blue (STI)" }, "hex": "#1B4696" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subaru_forester_sj",
+              "name": "IV / SJ (2012–2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/2015-2018_Subaru_Forester_XT.jpg",
+              "summary": {
+                "ru": "Просторный салон, система X-Mode и турбомотор 2.0XT (241 л.с.)",
+                "en": "Spacious cabin, X-Mode off-road assist, and 241 hp 2.0XT turbo"
+              },
+              "variants": [
+                {
+                  "id": "subaru_forester_sj_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "Crossover SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/2015-2018_Subaru_Forester_XT.jpg",
+                  "details": {
+                    "ru": "Высокая геометрическая проходимость 220 мм и тяговитый двигатель FA20DIT с непосредственным впрыском.",
+                    "en": "Generous 220 mm clearance paired with the direct-injection FA20DIT turbo engine."
+                  },
+                  "engines": ["2.0L Boxer (150 л.с.)", "2.5L Boxer (171 л.с.)", "2.0L Turbo XT (241 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный AWD", "en": "Symmetrical AWD" }],
+                  "colors": [
+                    { "id": "ice_silver", "name": { "ru": "Ice Silver", "en": "Ice Silver" }, "hex": "#C4C9CC" },
+                    { "id": "dark_grey", "name": { "ru": "Dark Grey Metallic", "en": "Dark Grey Metallic" }, "hex": "#4B5055" },
+                    { "id": "jasmine_green", "name": { "ru": "Jasmine Green", "en": "Jasmine Green" }, "hex": "#4E6856" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "subaru_legacy",
+          "name": "Legacy",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/08-Subaru-Legacy-SpecB.jpg",
+          "summary": {
+            "ru": "Флагманский седан и универсал Subaru с полным приводом (1989–2025)",
+            "en": "Subaru's flagship AWD sedan and touring wagon (1989–2025)"
+          },
+          "generations": [
+            {
+              "id": "subaru_legacy_bl_bp",
+              "name": "IV / BL-BP (2003–2009)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/08-Subaru-Legacy-SpecB.jpg",
+              "summary": {
+                "ru": "Самое красивое поколение Legacy с версиями 3.0R и 2.0GT Spec.B",
+                "en": "Widely regarded as the sharpest Legacy era with 3.0R and GT Spec.B trims"
+              },
+              "variants": [
+                {
+                  "id": "subaru_legacy_bl_sedan",
+                  "bodyType": { "ru": "Седан B4", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/08-Subaru-Legacy-SpecB.jpg",
+                  "details": {
+                    "ru": "Алюминиевый капот, безрамочные стёкла, подвеска Bilstein на Spec.B и легендарная 6-цилиндровая оппозитная трёшка EZ30.",
+                    "en": "Aluminum hood, frameless windows, Bilstein dampers on Spec.B, and smooth EZ30 flat-six option."
+                  },
+                  "engines": ["2.0L Boxer (165 л.с.)", "3.0L Flat-6 EZ30 (245 л.с.)", "2.0L/2.5L Turbo GT (250–280 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный AWD", "en": "Symmetrical AWD" }],
+                  "colors": [
+                    { "id": "diamond_grey", "name": { "ru": "Diamond Grey", "en": "Diamond Grey" }, "hex": "#62676B" },
+                    { "id": "regal_blue", "name": { "ru": "Regal Blue Pearl", "en": "Regal Blue Pearl" }, "hex": "#1B335E" },
+                    { "id": "obsidian_black", "name": { "ru": "Obsidian Black", "en": "Obsidian Black" }, "hex": "#17181B" }
+                  ]
+                },
+                {
+                  "id": "subaru_legacy_bp_wagon",
+                  "bodyType": { "ru": "Универсал (Touring Wagon)", "en": "Touring Wagon" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Subaru_Legacy_Touring_Wagon_BP.jpg",
+                  "details": {
+                    "ru": "Спортивный полноприводный универсал с идеальной развесовкой и огромным багажником.",
+                    "en": "Sleek AWD touring wagon offering sports-sedan poise and generous cargo utility."
+                  },
+                  "engines": ["2.0L Boxer (165 л.с.)", "3.0L Flat-6 EZ30 (245 л.с.)", "2.0L Turbo GT (260 л.с.)"],
+                  "drivetrains": [{ "ru": "Симметричный полный AWD", "en": "Symmetrical AWD" }],
+                  "colors": [
+                    { "id": "satin_white", "name": { "ru": "Satin White Pearl", "en": "Satin White Pearl" }, "hex": "#F1F3F1" },
+                    { "id": "urban_grey", "name": { "ru": "Urban Grey", "en": "Urban Grey" }, "hex": "#7D8286" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki",
+      "name": "Suzuki",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1909,
+      "models": [
+        {
+          "id": "suzuki_jimny",
+          "name": "Jimny",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/JMN18_Suzuki_Jimny_Sierra_JC_JB74_1.jpg",
+          "summary": {
+            "ru": "Настоящий компактный рамный внедорожник на неразрезных мостах (с 1970)",
+            "en": "Authentic ladder-frame compact 4x4 with solid axles (since 1970)"
+          },
+          "generations": [
+            {
+              "id": "suzuki_jimny_jb74",
+              "name": "IV / JB74 (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/JMN18_Suzuki_Jimny_Sierra_JC_JB74_1.jpg",
+              "summary": {
+                "ru": "Квадратный ретро-дизайн, рама, понижайка и масса чуть больше тонны",
+                "en": "Boxy retro silhouette, ladder frame, low-range 4WD, and 1.1-ton agility"
+              },
+              "variants": [
+                {
+                  "id": "suzuki_jimny_jb74_3d",
+                  "bodyType": { "ru": "Внедорожник 3-дв.", "en": "3-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/JMN18_Suzuki_Jimny_Sierra_JC_JB74_1.jpg",
+                  "details": {
+                    "ru": "Один из самых способных внедорожников современности: проезжает там, где тяжёлые джипы застревают из-за ширины и веса.",
+                    "en": "Unstoppable compact trail machine whose light weight and narrow track conquer tight obstacles."
+                  },
+                  "engines": ["1.5L I4 K15B (102 л.с.)"],
+                  "drivetrains": [{ "ru": "AllGrip Pro 4WD (с понижайкой)", "en": "AllGrip Pro 4WD (Low-range)" }],
+                  "colors": [
+                    { "id": "kinetic_yellow", "name": { "ru": "Kinetic Yellow", "en": "Kinetic Yellow" }, "hex": "#C8D032" },
+                    { "id": "jungle_green", "name": { "ru": "Jungle Green", "en": "Jungle Green" }, "hex": "#4B5D4A" },
+                    { "id": "bluish_black", "name": { "ru": "Bluish Black Pearl", "en": "Bluish Black Pearl" }, "hex": "#1B2026", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/2024_Suzuki_Jimny_Sierra_JC_in_Bluish_Black_Pearl_3%2C_front_right.jpg" },
+                    { "id": "chiffon_ivory", "name": { "ru": "Chiffon Ivory", "en": "Chiffon Ivory" }, "hex": "#D8CEB8" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "suzuki_swift",
+          "name": "Swift Sport",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_Swift_Sport_ZC33S.jpg",
+          "summary": {
+            "ru": "Азартный лёгкий городской хот-хэтч весом менее 1000 кг",
+            "en": "Playful featherweight urban hot hatch tipping the scales under 1,000 kg"
+          },
+          "generations": [
+            {
+              "id": "suzuki_swift_zc33s",
+              "name": "ZC33S (2017–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_Swift_Sport_ZC33S.jpg",
+              "summary": {
+                "ru": "Турбомотор 1.4 Boosterjet (140 л.с.), вес 970 кг и острая рулёжка",
+                "en": "1.4L Boosterjet turbo (140 hp), 970 kg weight, and go-kart handling"
+              },
+              "variants": [
+                {
+                  "id": "suzuki_swift_zc33s_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_Swift_Sport_ZC33S.jpg",
+                  "details": {
+                    "ru": "Один из самых лёгких и весёлых хот-хэтчей на рынке: стойки Monroe, ковши и тяговитый турбомотор с низов.",
+                    "en": "One of the lightest hot hatches around, featuring Monroe dampers, sport buckets, and punchy torque."
+                  },
+                  "engines": ["1.4L Turbo Boosterjet K14C (140 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "champion_yellow", "name": { "ru": "Champion Yellow", "en": "Champion Yellow" }, "hex": "#DEC228" },
+                    { "id": "burning_red", "name": { "ru": "Burning Red", "en": "Burning Red" }, "hex": "#BD1E24" },
+                    { "id": "speedy_blue", "name": { "ru": "Speedy Blue", "en": "Speedy Blue" }, "hex": "#1B6BB0" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

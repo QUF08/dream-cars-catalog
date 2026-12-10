@@ -461,7 +461,7 @@
         }
       ]
     },
-    {
+{
       "id": "lada",
       "name": "LADA",
       "country": { "ru": "Россия", "en": "Russia" },
@@ -478,7 +478,7 @@
           "generations": [
             {
               "id": "lada_2101_gen1",
-              "name": "ВАЗ-2101 (1970–1988)",
+              "name": "ВАЗ-2101 / 21011 / 21013 (1970–1988)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lada_VAZ-2101.jpg",
               "summary": {
                 "ru": "Адаптированный под советские дороги Fiat 124 с хром-бамперами",
@@ -490,16 +490,207 @@
                   "bodyType": { "ru": "Седан", "en": "Sedan" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lada_VAZ-2101.jpg",
                   "details": {
-                    "ru": "Более 800 изменений по сравнению с Fiat 124: верхневальный мотор, усиленный кузов и увеличенный клиренс.",
+                    "ru": "Более 800 изменений относительно Fiat 124: верхневальный мотор, усиленный кузов и увеличенный клиренс.",
                     "en": "Over 800 engineering upgrades over the Fiat 124 including an OHC engine and strengthened body."
                   },
-                  "engines": ["1.2L I4 (64 л.с.)", "1.3L I4 21011 (69 л.с.)"],
+                  "engines": ["1.2L I4 2101 (64 л.с.)", "1.3L I4 21011 (69 л.с.)"],
                   "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
                   "colors": [
-                    { "id": "cherry_red", "name": { "ru": "Вишня", "en": "Cherry Red" }, "hex": "#7D2126" },
                     { "id": "sky_blue", "name": { "ru": "Голубая Адриатика", "en": "Adriatic Blue" }, "hex": "#4E82A8" },
+                    { "id": "cherry_red", "name": { "ru": "Вишня", "en": "Cherry Red" }, "hex": "#7D2126" },
                     { "id": "beige", "name": { "ru": "Бежевый", "en": "Beige" }, "hex": "#CFC19F" },
                     { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_2102",
+          "name": "2102",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/VAZ-2102_0632.JPG",
+          "summary": {
+            "ru": "Классический советский универсал на базе ВАЗ-2101 (1971–1986)",
+            "en": "Classic Soviet station wagon based on the VAZ-2101 (1971–1986)"
+          },
+          "generations": [
+            {
+              "id": "lada_2102_gen1",
+              "name": "ВАЗ-2102 / 21021 / 21023 (1971–1986)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/VAZ-2102_0632.JPG",
+              "summary": {
+                "ru": "Редкий хромированный универсал с усиленной задней подвеской",
+                "en": "Classic chrome-bumper estate with reinforced rear suspension"
+              },
+              "variants": [
+                {
+                  "id": "lada_2102_wagon",
+                  "bodyType": { "ru": "Универсал", "en": "Station Wagon" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/VAZ-2102_0632.JPG",
+                  "details": {
+                    "ru": "Укороченная главная пара 4.44 для уверенной тяги с грузом и ровный пол при сложенном заднем ряде.",
+                    "en": "Shorter 4.44 final drive for hauling heavy loads and flat-folding rear bench."
+                  },
+                  "engines": ["1.2L I4 (64 л.с.)", "1.3L I4 (69 л.с.)", "1.5L I4 21023 (77 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "red", "name": { "ru": "Рубин (красный)", "en": "Ruby Red" }, "hex": "#9E1E24", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/VAZ-2102_0632.JPG" },
+                    { "id": "yellow", "name": { "ru": "Охра / Жёлтый", "en": "Ochre Yellow" }, "hex": "#C8A642", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/VAZ-2102_0630.JPG" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_2103",
+          "name": "2103",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vaz_2103.jpg",
+          "summary": {
+            "ru": "«Тройка» — люксовый советский седан с четырьмя круглыми фарами (1972–1984)",
+            "en": "Deluxe quad-headlight Zhiguli sedan (1972–1984)"
+          },
+          "generations": [
+            {
+              "id": "lada_2103_gen1",
+              "name": "ВАЗ-2103 / 21033 (1972–1984)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vaz_2103.jpg",
+              "summary": {
+                "ru": "Обилие хрома, тахометр, мотор 1.5 и улучшенный салон",
+                "en": "Generous chrome trim, tachometer, 1.5L engine, and plush interior"
+              },
+              "variants": [
+                {
+                  "id": "lada_2103_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vaz_2103.jpg",
+                  "details": {
+                    "ru": "Самая нарядная модель ранних Жигулей с хромированной решёткой, молдингами и 77-сильным двигателем 1.5.",
+                    "en": "Most ornate early Zhiguli featuring full chrome trim and a 77 hp 1.5L engine."
+                  },
+                  "engines": ["1.3L I4 21033 (69 л.с.)", "1.5L I4 2103 (77 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "cream", "name": { "ru": "Светло-бежевый", "en": "Cream" }, "hex": "#DCD2B2" },
+                    { "id": "dark_blue", "name": { "ru": "Синий", "en": "Blue" }, "hex": "#1B468A" },
+                    { "id": "cherry", "name": { "ru": "Вишня", "en": "Cherry" }, "hex": "#7D2126" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_2104",
+          "name": "2104",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1990_Lada_2104_%2825126371137%29.jpg",
+          "summary": {
+            "ru": "«Четвёрка» — классический практичный универсал (1984–2012)",
+            "en": "Square-headlight rear-drive family estate (1984–2012)"
+          },
+          "generations": [
+            {
+              "id": "lada_2104_gen1",
+              "name": "ВАЗ-2104 / 21043 / 21047 (1984–2012)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1990_Lada_2104_%2825126371137%29.jpg",
+              "summary": {
+                "ru": "Почти 30 лет на конвейере — дачный и семейный трудяга",
+                "en": "Nearly 30 years in production as a rugged rear-drive estate"
+              },
+              "variants": [
+                {
+                  "id": "lada_2104_wagon",
+                  "bodyType": { "ru": "Универсал", "en": "Station Wagon" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1990_Lada_2104_%2825126371137%29.jpg",
+                  "details": {
+                    "ru": "На смену 2102 пришёл кузов семейства 2105 с прямоугольными фарами и багажником до 1340 л.",
+                    "en": "Replaced the 2102 with squared-off 2105 styling and a 1,340L max cargo bay."
+                  },
+                  "engines": ["1.3L I4 (64 л.с.)", "1.5L I4 (72 л.с.)", "1.6L I4 Инжектор (73 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1990_Lada_2104_%2825126371137%29.jpg" },
+                    { "id": "blue", "name": { "ru": "Синий (Балтика)", "en": "Baltic Blue" }, "hex": "#2A5484", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Moscow_-_Lada_1500.jpg" },
+                    { "id": "green", "name": { "ru": "Зелёный сад", "en": "Garden Green" }, "hex": "#264835" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_2105",
+          "name": "2105",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lada_vaz_2105_spec_rpd5027.jpg",
+          "summary": {
+            "ru": "«Пятёрка» — седан второго поколения классики (1980–2010)",
+            "en": "Second-generation Zhiguli / Riva sedan (1980–2010)"
+          },
+          "generations": [
+            {
+              "id": "lada_2105_gen1",
+              "name": "ВАЗ-2105 / 21053 / 21054 (1980–2010)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lada_vaz_2105_spec_rpd5027.jpg",
+              "summary": {
+                "ru": "Блок-фары, ременной мотор 1.3 и база для раллийных LADA VFTS",
+                "en": "Flush block headlights, belt-driven 1.3L engine, and VFTS rally base"
+              },
+              "variants": [
+                {
+                  "id": "lada_2105_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lada_vaz_2105_spec_rpd5027.jpg",
+                  "details": {
+                    "ru": "Первый советский автомобиль с зубчатым ремнём ГРМ; мелкими сериями выпускалась даже спецверсия с роторным мотором РПД.",
+                    "en": "First VAZ model with a timing belt; even produced in small numbers with a rotary engine."
+                  },
+                  "engines": ["1.3L I4 (64 л.с.)", "1.5L I4 (72 л.с.)", "1.6L I4 Инжектор (73 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" },
+                    { "id": "beige", "name": { "ru": "Бежевый", "en": "Beige" }, "hex": "#CFC19F" },
+                    { "id": "red", "name": { "ru": "Красный", "en": "Red" }, "hex": "#9E1E24" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_2106",
+          "name": "2106",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lada_1600%2C_produced_in_1978%2C_at_the_I._International_Oldtimer_and_Youngtimer_Festival%2C_Budapest%2C_2011.jpg",
+          "summary": {
+            "ru": "Легендарная «Шестёрка» — самый массовый автомобиль советской эпохи (1976–2006)",
+            "en": "Beloved 'Shestyorka' — the quintessential Soviet 1600 sedan (1976–2006)"
+          },
+          "generations": [
+            {
+              "id": "lada_2106_gen1",
+              "name": "ВАЗ-2106 / 21061 / 21065 (1976–2006)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lada_1600%2C_produced_in_1978%2C_at_the_I._International_Oldtimer_and_Youngtimer_Festival%2C_Budapest%2C_2011.jpg",
+              "summary": {
+                "ru": "Четыре круглые фары, мягкий велюровый салон и тяговитый 1.6 (80 л.с.)",
+                "en": "Quad round headlights, plush cabin, and punchy 1.6L engine"
+              },
+              "variants": [
+                {
+                  "id": "lada_2106_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lada_1600%2C_produced_in_1978%2C_at_the_I._International_Oldtimer_and_Youngtimer_Festival%2C_Budapest%2C_2011.jpg",
+                  "details": {
+                    "ru": "Выпущено более 4.3 миллионов штук; славилась самой мягкой подвеской и комфортом среди классических Жигулей.",
+                    "en": "Over 4.3 million built, famous for having the softest ride of any classic Zhiguli."
+                  },
+                  "engines": ["1.3L I4 21063 (64 л.с.)", "1.5L I4 21061 (72 л.с.)", "1.6L I4 2106 (75–80 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "ochre", "name": { "ru": "Охра золотистая", "en": "Golden Ochre" }, "hex": "#C89B3B", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lada_1600%2C_produced_in_1978%2C_at_the_I._International_Oldtimer_and_Youngtimer_Festival%2C_Budapest%2C_2011.jpg" },
+                    { "id": "korrida_red", "name": { "ru": "Коррида (красный)", "en": "Korrida Red" }, "hex": "#B52424", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/VAZ-2106-early-modification.jpg" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" },
+                    { "id": "dark_blue", "name": { "ru": "Дипломат (тёмно-синий)", "en": "Diplomat Blue" }, "hex": "#1B2E52" }
                   ]
                 }
               ]
@@ -517,11 +708,11 @@
           "generations": [
             {
               "id": "lada_2107_gen1",
-              "name": "ВАЗ-2107 (1982–2012)",
+              "name": "ВАЗ-2107 / 21074 (1982–2012)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lada_2107_%28VAZ-2107%29_02.jpg",
               "summary": {
-                "ru": "Хромированная решётка радиатора и задний привод",
-                "en": "Signature chrome grille and timeless RWD simplicity"
+                "ru": "Хромированная решётка радиатора, высокие сиденья и задний привод",
+                "en": "Signature chrome grille, high-back seats, and timeless RWD simplicity"
               },
               "variants": [
                 {
@@ -529,15 +720,15 @@
                   "bodyType": { "ru": "Седан", "en": "Sedan" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lada_2107_%28VAZ-2107%29_02.jpg",
                   "details": {
-                    "ru": "Народная классика: простая конструкция, высокая ремонтопригодность и статус «советского Мерседеса» в своё время.",
-                    "en": "Iconic Russian classic prized for rugged simplicity and rear-wheel-drive character."
+                    "ru": "«Русский Мерседес» 80-х и любимый зимний дрифт-снаряд современности.",
+                    "en": "Iconic Russian classic prized for rugged simplicity and winter RWD fun."
                   },
-                  "engines": ["1.5L I4 (72 л.с.)", "1.6L I4 Инжектор (73 л.с.)"],
+                  "engines": ["1.5L Карбюратор (72 л.с.)", "1.6L I4 Инжектор (73 л.с.)"],
                   "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
                   "colors": [
                     { "id": "dark_cherry", "name": { "ru": "Баклажан / Вишня", "en": "Dark Cherry" }, "hex": "#5E1D28" },
-                    { "id": "blue_ocean", "name": { "ru": "Мурена / Синий", "en": "Ocean Blue" }, "hex": "#1B465B" },
-                    { "id": "black", "name": { "ru": "Чёрный (Космос)", "en": "Black" }, "hex": "#181A1C" },
+                    { "id": "murena", "name": { "ru": "Мурена", "en": "Murena Blue-Green" }, "hex": "#1B465B" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#181A1C" },
                     { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" }
                   ]
                 }
@@ -546,38 +737,37 @@
           ]
         },
         {
-          "id": "lada_niva",
-          "name": "Niva (2121 / Legend)",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+          "id": "lada_oka",
+          "name": "Oka (ВАЗ-1111)",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oka-Auto.jpg/1280px-Oka-Auto.jpg",
           "summary": {
-            "ru": "Легендарный внедорожник с постоянным полным приводом (с 1977 года)",
-            "en": "Iconic compact 4x4 off-roader with permanent AWD (since 1977)"
+            "ru": "Культовая сверхкомпактная микролитражка (1988–2008)",
+            "en": "Cult ultra-compact Soviet & Russian microcar (1988–2008)"
           },
           "generations": [
             {
-              "id": "lada_niva_2121",
-              "name": "ВАЗ-2121 / Legend (с 1977)",
-              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+              "id": "lada_oka_1111",
+              "name": "ВАЗ-1111 / 11113 (1988–2008)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oka-Auto.jpg/1280px-Oka-Auto.jpg",
               "summary": {
-                "ru": "Первый в мире массовый внедорожник с несущим кузовом и независимой передней подвеской",
-                "en": "World's first mass-produced unibody 4x4 with independent front suspension"
+                "ru": "Двухцилиндровый мотор, вес 635 кг и феноменальная манёвренность",
+                "en": "Two-cylinder engine, 635 kg curb weight, and nimble city footprint"
               },
               "variants": [
                 {
-                  "id": "lada_niva_3d",
-                  "bodyType": { "ru": "Внедорожник 3-дв.", "en": "3-door SUV" },
-                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+                  "id": "lada_oka_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oka-Auto.jpg/1280px-Oka-Auto.jpg",
                   "details": {
-                    "ru": "Короткая база, блокировка межосевого дифференциала, понижающая передача и феноменальная геометрическая проходимость.",
-                    "en": "Short wheelbase, locking center differential, low-range transfer case, and legendary off-road capability."
+                    "ru": "Благодаря весу около 640 кг и плоскому днищу проезжала по снегу и грязи наравне с внедорожниками.",
+                    "en": "Weighing around 640 kg with a flat underbody, it surprisingly tackled deep snow and mud."
                   },
-                  "engines": ["1.6L I4 (76 л.с.)", "1.7L I4 Инжектор (83 л.с.)"],
-                  "drivetrains": [{ "ru": "Постоянный полный 4x4", "en": "Permanent 4WD" }],
+                  "engines": ["0.65L I2 (30 л.с.)", "0.75L I2 11113 (33 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EAECE9" },
-                    { "id": "nessi_green", "name": { "ru": "Несси (тёмно-зелёный)", "en": "Nessi Green" }, "hex": "#1F3B2E" },
-                    { "id": "jungle_beige", "name": { "ru": "Камуфляж / Песочный", "en": "Sand Beige" }, "hex": "#A99B7C" },
-                    { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Black" }, "hex": "#17191B" }
+                    { "id": "red", "name": { "ru": "Красный", "en": "Red" }, "hex": "#B52424" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9" },
+                    { "id": "blue", "name": { "ru": "Голубой", "en": "Blue" }, "hex": "#4E82A8" }
                   ]
                 }
               ]
@@ -585,39 +775,66 @@
           ]
         },
         {
-          "id": "lada_samara",
+          "id": "lada_2108",
           "name": "Samara (2108)",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
           "summary": {
-            "ru": "Переднеприводный советский хэтчбек (1984–2003)",
-            "en": "Front-wheel-drive Soviet hatchback (1984–2003)"
+            "ru": "Легендарная «Восьмёрка» — первый массовый переднеприводный ВАЗ (1984–2003)",
+            "en": "Iconic 3-door 'Vosmyorka' — AvtoVAZ's first FWD car (1984–2003)"
           },
           "generations": [
             {
-              "id": "lada_2108_gen1",
-              "name": "ВАЗ-2108 (1984–2003)",
-              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+              "id": "lada_2108_short_wing",
+              "name": "Короткое крыло (1984–1991)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/1985_Lada_Samara_%284812376252%29.jpg",
               "summary": {
-                "ru": "Легендарная «Восьмёрка» с коротким и длинным крылом",
-                "en": "Legendary 3-door 'Vosmyorka' hatchback"
+                "ru": "Ранний выпуск с «клювом»-решёткой и участием инженеров Porsche",
+                "en": "Early 'short-fender' production co-developed with Porsche"
               },
               "variants": [
                 {
-                  "id": "lada_2108_hatch",
-                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
-                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+                  "id": "lada_2108_early_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв. (ранний)", "en": "Early 3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/1985_Lada_Samara_%284812376252%29.jpg",
                   "details": {
-                    "ru": "Первый массовый переднеприводный легковой автомобиль ВАЗа, доводившийся по управляемости при участии инженеров Porsche.",
-                    "en": "First mass-produced FWD VAZ car, with suspension and handling tuned with help from Porsche engineers."
+                    "ru": "Первые серии 2108 с характерной пластиковой «клювообразной» решёткой радиатора и карбюраторными моторами 1.1–1.5.",
+                    "en": "Early 2108 featuring the signature beak grille and 1.1L–1.5L carbureted engines."
                   },
-                  "engines": ["1.3L I4 (64 л.с.)", "1.5L I4 (72 л.с.)", "1.5L I4 Инжектор (78 л.с.)"],
+                  "engines": ["1.1L I4 21081 (54 л.с.)", "1.3L I4 2108 (64 л.с.)", "1.5L I4 21083 (72 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
                     { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C5%81ada_Samara_2108.jpg" },
-                    { "id": "safari", "name": { "ru": "Сафари (бежевый)", "en": "Safari Beige" }, "hex": "#B9AB8E" },
-                    { "id": "murena", "name": { "ru": "Мурена", "en": "Murena Blue-Green" }, "hex": "#1B4F55" },
-                    { "id": "valencia", "name": { "ru": "Валенсия", "en": "Valencia Red" }, "hex": "#7D232A" },
-                    { "id": "white_202", "name": { "ru": "Белая (202)", "en": "Classic White" }, "hex": "#ECEEEB" }
+                    { "id": "white", "name": { "ru": "Бежевый / Белая ночь", "en": "Beige / White" }, "hex": "#DFD7C4", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/1985_Lada_Samara_%284812376252%29.jpg" },
+                    { "id": "red", "name": { "ru": "Красный (Рубин)", "en": "Red" }, "hex": "#A82424", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/VAZ-2108_at_OMMMA_2011.jpg" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_2108_long_wing",
+              "name": "Длинное крыло (1991–2003)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+              "summary": {
+                "ru": "Обновлённое оперение, высокая панель и инжектор 21083i",
+                "en": "Updated long-fender front end and optional 1.5L fuel injection"
+              },
+              "variants": [
+                {
+                  "id": "lada_2108_late_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв. (поздний)", "en": "Late 3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+                  "details": {
+                    "ru": "Полноценные длинные крылья, металлический капот до решётки и более мощный инжекторный 1.5.",
+                    "en": "Full-length front fenders, revised grille, and 78 hp fuel-injected 1.5L engine."
+                  },
+                  "engines": ["1.3L I4 (64 л.с.)", "1.5L Карбюратор (72 л.с.)", "1.5L Инжектор 21083i (78 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C5%81ada_Samara_2108.jpg" },
+                    { "id": "murena", "name": { "ru": "Мурена / Сине-зелёный", "en": "Murena" }, "hex": "#1B4F55", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg" },
+                    { "id": "red", "name": { "ru": "Красный / Вишня", "en": "Red" }, "hex": "#9E1E24", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/VAZ-2108_Riga_2017_%2835129274611%29.jpg" },
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#B7BCC0", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lada_Samara_21083_1500_S_1993_%2843745299782%29.jpg" },
+                    { "id": "white_202", "name": { "ru": "Белая (202)", "en": "Classic White" }, "hex": "#ECEEEB", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/1990_Lada_Samara_1500S_%289534586433%29.jpg" }
                   ]
                 }
               ]
@@ -625,37 +842,146 @@
           ]
         },
         {
-          "id": "lada_2110",
-          "name": "2110",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/VAZ-2110_Tula_%2830205589383%29.jpg",
+          "id": "lada_2109",
+          "name": "Samara (2109)",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VAZ-21093-20.jpg/1280px-VAZ-21093-20.jpg",
           "summary": {
-            "ru": "«Десятка» — переднеприводный седан конца 90-х (1995–2007)",
-            "en": "The 'Desyatka' FWD sedan of the late 90s (1995–2007)"
+            "ru": "Культовая «Девятка» — пятидверный хэтчбек (1987–2004)",
+            "en": "Iconic 'Devyatka' 5-door Samara hatchback (1987–2004)"
           },
           "generations": [
             {
-              "id": "lada_2110_gen1",
-              "name": "ВАЗ-2110 (1995–2007)",
+              "id": "lada_2109_gen1",
+              "name": "ВАЗ-2109 / 21093 (1987–2004)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VAZ-21093-20.jpg/1280px-VAZ-21093-20.jpg",
+              "summary": {
+                "ru": "Самый узнаваемый переднеприводный автомобиль России 90-х",
+                "en": "The defining Russian 5-door hatchback of the 1990s"
+              },
+              "variants": [
+                {
+                  "id": "lada_2109_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VAZ-21093-20.jpg/1280px-VAZ-21093-20.jpg",
+                  "details": {
+                    "ru": "Пятидверная версия Самары, прославившаяся отличной практичностью, лёгкостью и динамикой.",
+                    "en": "Five-door Samara famed for lightweight agility and practical everyday versatility."
+                  },
+                  "engines": ["1.3L I4 2109 (64 л.с.)", "1.5L Карбюратор 21093 (72 л.с.)", "1.5L Инжектор 21093i (78 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#BDC2C6", "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VAZ-21093-20.jpg/1280px-VAZ-21093-20.jpg" },
+                    { "id": "blue", "name": { "ru": "Синий / Голубой", "en": "Blue" }, "hex": "#2A588C", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lada_Samara_2109_in_Krak%C3%B3w_%281%29.jpg" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#ECEEE9", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Lada_Samara_2109_1500_1991_%2812042933666%29.jpg" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_21099",
+          "name": "Samara (21099)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lada_Samara_%28VAZ_21099%29_%D0%92%D0%B0%D0%B7_21099.jpg",
+          "summary": {
+            "ru": "«Девяносто девятая» — самый престижный седан ВАЗа в 90-е (1990–2004)",
+            "en": "The flagship Samara 4-door sedan of the 1990s (1990–2004)"
+          },
+          "generations": [
+            {
+              "id": "lada_21099_gen1",
+              "name": "ВАЗ-21099 (1990–2004)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lada_Samara_%28VAZ_21099%29_%D0%92%D0%B0%D0%B7_21099.jpg",
+              "summary": {
+                "ru": "Длинные крылья с завода, трехобъёмный седан и 1.5 инжектор",
+                "en": "Long-fender front end and classic 4-door notchback profile"
+              },
+              "variants": [
+                {
+                  "id": "lada_21099_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lada_Samara_%28VAZ_21099%29_%D0%92%D0%B0%D0%B7_21099.jpg",
+                  "details": {
+                    "ru": "Первая переднеприводная модель ВАЗа в кузове седан с длинными передними крыльями и просторным багажником.",
+                    "en": "First FWD Lada notchback sedan introducing the cleaner long-fender nose."
+                  },
+                  "engines": ["1.5L Карбюратор (72 л.с.)", "1.5L Инжектор (78 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "dark_blue", "name": { "ru": "Тёмно-синий", "en": "Dark Blue" }, "hex": "#1B335E", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lada_Samara_%28VAZ_21099%29_%D0%92%D0%B0%D0%B7_21099.jpg" },
+                    { "id": "green", "name": { "ru": "Изумруд / Зелёный", "en": "Emerald Green" }, "hex": "#214A3E", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/VAZ-21099_Tula_%2830724269132%29.jpg" },
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#BDC2C6" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_110_family",
+          "name": "2110 / 2111 / 2112",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/VAZ-2110_Tula_%2830205589383%29.jpg",
+          "summary": {
+            "ru": "Третье поколение ВАЗ: «Десятка» седан, 2111 универсал и 2112 хэтчбек (1995–2008)",
+            "en": "Third-gen Lada 110 family: 2110 Sedan, 2111 Wagon, and 2112 Hatch (1995–2008)"
+          },
+          "generations": [
+            {
+              "id": "lada_110_gen1",
+              "name": "Семейство 110 (1995–2008)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/VAZ-2110_Tula_%2830205589383%29.jpg",
               "summary": {
-                "ru": "Скруглённый аэродинамичный кузов и 16-клапанные моторы",
-                "en": "Aerodynamic rounded body and 16-valve engines"
+                "ru": "Аэродинамический кузов, 16-клапанные моторы и 3 типа кузова",
+                "en": "Aerodynamic body, 16-valve engines, and 3 distinct body styles"
               },
               "variants": [
                 {
                   "id": "lada_2110_sedan",
-                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "bodyType": { "ru": "Седан (2110)", "en": "Sedan (2110)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/VAZ-2110_Tula_%2830205589383%29.jpg",
                   "details": {
-                    "ru": "Первое семейство ВАЗ с вклеенными стёклами, оцинкованными элементами кузова и бортовой системой диагностики.",
-                    "en": "First VAZ series with bonded glass, partial zinc protection, and modern aerodynamics for its era."
+                    "ru": "Первое семейство с вклеенными стёклами, бортовым компьютером и 2.0-литровой мелкосерийной версией 21106 с мотором Opel.",
+                    "en": "Introduced bonded windshields and even a rare 2.0L Opel-powered 21106 edition."
                   },
                   "engines": ["1.5L 8V (78 л.с.)", "1.5L 16V (94 л.с.)", "1.6L 16V (89 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "snow_queen", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C4C9CC" },
+                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C4C9CC" },
                     { "id": "emerald", "name": { "ru": "Изумруд", "en": "Emerald" }, "hex": "#214A3E" },
                     { "id": "black", "name": { "ru": "Млечный путь (чёрный)", "en": "Black" }, "hex": "#1B1D20" }
+                  ]
+                },
+                {
+                  "id": "lada_2111_wagon",
+                  "bodyType": { "ru": "Универсал (2111)", "en": "Wagon (2111)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lada_2111_%28silver_colored%29_in_Kyiv.jpg",
+                  "details": {
+                    "ru": "Вместительный семейный универсал с раздельным задним диваном и большим проёмом багажника.",
+                    "en": "Practical family estate with split folding rear seats and generous luggage volume."
+                  },
+                  "engines": ["1.5L 8V (78 л.с.)", "1.5L 16V (94 л.с.)", "1.6L 16V (89 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#C0C5C8", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lada_2111_%28silver_colored%29_in_Kyiv.jpg" },
+                    { "id": "green", "name": { "ru": "Зелёный", "en": "Green" }, "hex": "#214A3E", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Lada_2111_%28green_colored%29.jpg" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                },
+                {
+                  "id": "lada_2112_hatch",
+                  "bodyType": { "ru": "Хэтчбек (2112)", "en": "Hatchback (2112)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Vaz_2112.jpg",
+                  "details": {
+                    "ru": "Динамичная «Двенашка» со спортивным спойлером, дисковыми вентиляционными тормозами и версией 21123 Купе.",
+                    "en": "Sporty 'Dvenashka' liftback featuring factory rear spoiler and 16-valve punch."
+                  },
+                  "engines": ["1.5L 16V (94 л.с.)", "1.6L 16V (89 л.с.)", "1.8L 16V Coupe (98 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA" },
+                    { "id": "blue", "name": { "ru": "Синий (Регата)", "en": "Regata Blue" }, "hex": "#1B468A" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A" }
                   ]
                 }
               ]
@@ -664,37 +990,118 @@
         },
         {
           "id": "lada_2114",
-          "name": "2114 (Samara 2)",
+          "name": "Samara 2 (2113 / 2114 / 2115)",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VAZ-2114_%284714185530%29.jpg",
           "summary": {
-            "ru": "Культовая «Четырка» — рестайлинг Самары (2001–2013)",
-            "en": "Popular 5-door Samara II facelift hatchback (2001–2013)"
+            "ru": "«Тринашка», «Четырка» и «Пятнашка» — рестайлинг Самары (1997–2013)",
+            "en": "Samara II facelift family: 2113, 2114, and 2115 (1997–2013)"
           },
           "generations": [
             {
-              "id": "lada_2114_gen1",
-              "name": "ВАЗ-2114 (2001–2013)",
+              "id": "lada_samara2_gen1",
+              "name": "Samara II (1997–2013)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VAZ-2114_%284714185530%29.jpg",
               "summary": {
-                "ru": "Обновлённая оптика, «европанель» и любимец молодёжи 2000-х",
-                "en": "Updated front fascia, modern dashboard, and 2000s youth favorite"
+                "ru": "Обновлённая оптика, «европанель» и пластиковые обвесы",
+                "en": "Modernized front fascia, new dashboard, and body-colored bumpers"
               },
               "variants": [
                 {
                   "id": "lada_2114_hatch",
-                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "bodyType": { "ru": "Хэтчбек 5-дв. (2114)", "en": "5-door Hatch (2114)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VAZ-2114_%284714185530%29.jpg",
                   "details": {
-                    "ru": "Лёгкий и бодрый хэтчбек весом менее тонны, оснащавшийся 8-клапанными моторами 1.5 и 1.6.",
-                    "en": "Nimble sub-1000 kg hatchback equipped with reliable 1.5L and 1.6L fuel-injected engines."
+                    "ru": "Легендарная «Четырка» — лёгкий, маневренный и культовый автомобиль 2000-х.",
+                    "en": "Iconic 2000s 'Chetyrka' prized for light weight and punchy 1.6L response."
+                  },
+                  "engines": ["1.5L I4 (77 л.с.)", "1.6L I4 (81 л.с.)", "1.6L 16V Super-Avto (89–98 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "graphite", "name": { "ru": "Кварц (серый)", "en": "Quartz Grey" }, "hex": "#5C6268", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VAZ-2114_%284714185530%29.jpg" },
+                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lada_2114.JPG" },
+                    { "id": "black", "name": { "ru": "Космос (чёрный)", "en": "Cosmos Black" }, "hex": "#16181A" },
+                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" }
+                  ]
+                },
+                {
+                  "id": "lada_2115_sedan",
+                  "bodyType": { "ru": "Седан (2115)", "en": "Sedan (2115)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/VAZ-2115.jpg",
+                  "details": {
+                    "ru": "«Пятнашка» открыла семейство Samara 2 ещё в 1997 году, получив удлинённый багажник, спойлер и новый салон.",
+                    "en": "Launched the Samara 2 lineup in 1997 with an elongated trunk, rear wing, and updated cabin."
                   },
                   "engines": ["1.5L I4 (77 л.с.)", "1.6L I4 (81 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "black", "name": { "ru": "Космос (чёрный)", "en": "Cosmos Black" }, "hex": "#16181A" },
-                    { "id": "graphite", "name": { "ru": "Кварц (серый)", "en": "Quartz Grey" }, "hex": "#5C6268" },
-                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA" },
-                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" }
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#BDC2C6", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/VAZ-2115.jpg" },
+                    { "id": "black", "name": { "ru": "Млечный путь", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "dark_green", "name": { "ru": "Тёмно-зелёный", "en": "Dark Green" }, "hex": "#1E3E31" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_niva",
+          "name": "Niva (Legend / Travel)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+          "summary": {
+            "ru": "Легендарный полноприводный внедорожник в классическом и современном кузове",
+            "en": "Iconic Russian 4x4 offered in classic Legend and modern Travel editions"
+          },
+          "generations": [
+            {
+              "id": "lada_niva_legend",
+              "name": "ВАЗ-2121 / 4x4 / Legend (с 1977)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+              "summary": {
+                "ru": "Постоянный полный привод, блокировка центра и понижайка",
+                "en": "Permanent 4WD, locking center differential, and low-range gearing"
+              },
+              "variants": [
+                {
+                  "id": "lada_niva_2121_3d",
+                  "bodyType": { "ru": "Внедорожник 3-дв. (2121)", "en": "3-door SUV (2121)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg",
+                  "details": {
+                    "ru": "Короткая база, независимая передняя подвеска и бескомпромиссная проходимость по любому бездорожью.",
+                    "en": "Short wheelbase and independent front suspension built for extreme off-road trails."
+                  },
+                  "engines": ["1.6L Карбюратор (76 л.с.)", "1.7L Инжектор (83 л.с.)"],
+                  "drivetrains": [{ "ru": "Постоянный полный 4x4", "en": "Permanent 4WD" }],
+                  "colors": [
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EAECE9", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lada_Niva_2121_1600_1989_%2812126726795%29.jpg" },
+                    { "id": "nessi_green", "name": { "ru": "Несси (тёмно-зелёный)", "en": "Nessi Green" }, "hex": "#1F3B2E", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/LADA_NIVA_4x4_7832.jpg" },
+                    { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Black" }, "hex": "#17191B" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_niva_travel",
+              "name": "Niva Travel / 2123 (с 2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2025_Lada_Niva_Travel_black_front.jpg",
+              "summary": {
+                "ru": "Пятидверный кузов 2123 с современным передком, шноркелем в Off-Road и 4x4",
+                "en": "5-door 2123 body with modern styling, available Off-Road trim, and full-time 4WD"
+              },
+              "variants": [
+                {
+                  "id": "lada_niva_travel_5d",
+                  "bodyType": { "ru": "Внедорожник 5-дв.", "en": "5-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2025_Lada_Niva_Travel_black_front.jpg",
+                  "details": {
+                    "ru": "Дальнейшее развитие платформы 2123: комфортный 5-дверный салон при сохранении постоянной раздатки с понижайкой.",
+                    "en": "Evolution of the 2123 platform keeping full-time 4WD and low range in a comfortable 5-door shell."
+                  },
+                  "engines": ["1.7L I4 (80 л.с.)"],
+                  "drivetrains": [{ "ru": "Постоянный полный 4x4", "en": "Permanent 4WD" }],
+                  "colors": [
+                    { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "amazonia_green", "name": { "ru": "Амазония (зелёный)", "en": "Amazonia Green" }, "hex": "#4E5B45" },
+                    { "id": "white", "name": { "ru": "Айсберг (белый)", "en": "White" }, "hex": "#EFEFEF" }
                   ]
                 }
               ]
@@ -706,33 +1113,92 @@
           "name": "Kalina",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lada_Kalina_II_%28VAZ-2192%29_front.JPG",
           "summary": {
-            "ru": "Компактное семейство с отличной обзорностью (2004–2018)",
-            "en": "Compact city family car with great visibility (2004–2018)"
+            "ru": "Компактное семейство в кузовах седан, хэтчбек, универсал и Cross (2004–2018)",
+            "en": "Compact family line offered as Sedan, Hatchback, Wagon, and Cross (2004–2018)"
           },
           "generations": [
+            {
+              "id": "lada_kalina_1",
+              "name": "I поколение (2004–2013)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lada_Kalina_1118_Cranberry.JPG",
+              "summary": {
+                "ru": "ВАЗ-1118 (седан) и ВАЗ-1119 (хэтчбек) с отличной обзорностью",
+                "en": "1118 Sedan and 1119 Hatchback prized for nimble city usability"
+              },
+              "variants": [
+                {
+                  "id": "lada_kalina_1118_sedan",
+                  "bodyType": { "ru": "Седан (1118)", "en": "Sedan (1118)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lada_Kalina_1118_Cranberry.JPG",
+                  "details": {
+                    "ru": "Первый компактный седан ВАЗ нового поколения с электроусилителем руля и экономичным 1.4/1.6.",
+                    "en": "First compact Lada of its era with electric power steering and efficient 1.4L/1.6L engines."
+                  },
+                  "engines": ["1.4L 16V (89 л.с.)", "1.6L 8V (81 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "kalina_red", "name": { "ru": "Калина (красный)", "en": "Cranberry Red" }, "hex": "#B52424" },
+                    { "id": "silver", "name": { "ru": "Совиньон (серебристый)", "en": "Silver" }, "hex": "#C0C5C8" },
+                    { "id": "black", "name": { "ru": "Чёрный трюфель", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                },
+                {
+                  "id": "lada_kalina_1119_hatch",
+                  "bodyType": { "ru": "Хэтчбек (1119)", "en": "Hatchback (1119)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lada_Kalina_1119_01.jpg",
+                  "details": {
+                    "ru": "Короткий городской хэтчбек, ставший основой для первого поколения Kalina Sport.",
+                    "en": "Compact city hatchback that spawned the original Kalina Sport."
+                  },
+                  "engines": ["1.4L 16V (89 л.с.)", "1.6L 16V Sport (98 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "blue", "name": { "ru": "Черника / Синий", "en": "Blue" }, "hex": "#1E3F6E" },
+                    { "id": "red", "name": { "ru": "Калина", "en": "Red" }, "hex": "#B52424" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            },
             {
               "id": "lada_kalina_2",
               "name": "II поколение (2013–2018)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lada_Kalina_II_%28VAZ-2192%29_front.JPG",
               "summary": {
-                "ru": "Обновлённый дизайн, АКПП Jatco в топе и версии Cross / Sport",
-                "en": "Refreshed styling, optional Jatco automatic, plus Cross and Sport trims"
+                "ru": "Обновлённый передок 2192/2194, японская АКПП Jatco и версия Cross",
+                "en": "Facelifted 2192/2194 lineup with Jatco automatic and Cross trim"
               },
               "variants": [
                 {
                   "id": "lada_kalina_2_hatch",
-                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "bodyType": { "ru": "Хэтчбек (2192)", "en": "Hatchback (2192)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lada_Kalina_II_%28VAZ-2192%29_front.JPG",
                   "details": {
-                    "ru": "Короткие свесы, энергоёмкая подвеска и 16-клапанный мотор 1.6 (106 л.с.) на поздних версиях.",
-                    "en": "Short overhangs, supple suspension, and lively 106 hp 1.6L 16-valve engine."
+                    "ru": "Улучшенная шумоизоляция, мультимедиа с экраном и 118-сильный мотор на Kalina Sport II.",
+                    "en": "Refined cabin insulation, touchscreen media, and 118 hp Sport II option."
+                  },
+                  "engines": ["1.6L 8V (87 л.с.)", "1.6L 16V (106 л.с.)", "1.6L Sport (118 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "blue", "name": { "ru": "Голубая планета", "en": "Planet Blue" }, "hex": "#286CA8" },
+                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#EFEFEF" },
+                    { "id": "orange", "name": { "ru": "Магма", "en": "Orange" }, "hex": "#C85224" }
+                  ]
+                },
+                {
+                  "id": "lada_kalina_2_cross",
+                  "bodyType": { "ru": "Универсал Cross (2194)", "en": "Cross Wagon (2194)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/2016_Lada_Kalina_Cross%2C_front_right_%28Halmstad%29.jpg",
+                  "details": {
+                    "ru": "Увеличенный до 208 мм клиренс, защитный пластиковый обвес и яркие вставки в салоне.",
+                    "en": "Raised 208 mm ground clearance, protective cladding, and practical estate trunk."
                   },
                   "engines": ["1.6L 8V (87 л.с.)", "1.6L 16V (106 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "blue", "name": { "ru": "Голубая планета", "en": "Planet Blue" }, "hex": "#286CA8" },
-                    { "id": "orange", "name": { "ru": "Магма (оранжевый)", "en": "Magma Orange" }, "hex": "#C85224" },
-                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#EFEFEF" }
+                    { "id": "orange", "name": { "ru": "Апельсин (оранжевый)", "en": "Orange" }, "hex": "#D45E22", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/2016_Lada_Kalina_Cross%2C_front_right_%28Halmstad%29.jpg" },
+                    { "id": "red", "name": { "ru": "Красный", "en": "Red" }, "hex": "#A82428", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lada_Kalina_Cross.jpg" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EFEFEF" }
                   ]
                 }
               ]
@@ -744,8 +1210,8 @@
           "name": "Priora",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LADA_Priora_2170_front.jpg",
           "summary": {
-            "ru": "Самая быстрая и культовая модель ВАЗа конца 2000-х (2007–2018)",
-            "en": "Fastest and most iconic AvtoVAZ line of the late 2000s (2007–2018)"
+            "ru": "Культовое семейство ВАЗа: седан 2170, универсал 2171, хэтчбек 2172 и купе (2007–2018)",
+            "en": "Iconic AvtoVAZ family in Sedan, Wagon, Hatchback, and rare Coupe forms (2007–2018)"
           },
           "generations": [
             {
@@ -753,8 +1219,8 @@
               "name": "ВАЗ-2170 / 2171 / 2172 (2007–2018)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LADA_Priora_2170_front.jpg",
               "summary": {
-                "ru": "16-клапанный мотор 21126, электроусилитель руля и 3 основных типа кузова",
-                "en": "16-valve 21126 engine, electric power steering, and 3 body styles"
+                "ru": "Облегчённая ШПГ на моторе 21126/21127, высокая динамика и 4 типа кузова",
+                "en": "Punchy 16-valve 21126/21127 engines across 4 distinct body types"
               },
               "variants": [
                 {
@@ -762,14 +1228,15 @@
                   "bodyType": { "ru": "Универсал (2171)", "en": "Wagon (2171)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/VAZ-2171_LADA_Priora_estate_1.JPG",
                   "details": {
-                    "ru": "Практичный универсал с просторным багажником и бодрым 16-клапанным мотором, отлично сочетающий динамику и вместительность.",
-                    "en": "Practical station wagon combining spacious cargo room with the punchy 16-valve engine."
+                    "ru": "Универсал ВАЗ-2171 с рейлингами, просторным багажником и тяговитым 16-клапанным мотором.",
+                    "en": "Practical VAZ-2171 estate featuring roof rails and a lively 16-valve engine."
                   },
                   "engines": ["1.6L 16V 21126 (98 л.с.)", "1.6L 16V 21127 (106 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
                     { "id": "blue_priora", "name": { "ru": "Синий (Одиссей / Альтаир)", "en": "Deep Blue" }, "hex": "#1B468A" },
-                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA" },
+                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/VAZ-2171_LADA_Priora_estate_1.JPG" },
+                    { "id": "red_cherry", "name": { "ru": "Портвейн (вишнёвый)", "en": "Portwein Red" }, "hex": "#7D242C", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/VAZ-2171_LADA_Priora_estate_2.JPG" },
                     { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Panther Black" }, "hex": "#17181B" },
                     { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" }
                   ]
@@ -779,12 +1246,13 @@
                   "bodyType": { "ru": "Седан (2170)", "en": "Sedan (2170)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LADA_Priora_2170_front.jpg",
                   "details": {
-                    "ru": "Классический и самый массовый кузов Приоры: низкий вес, отличная разгонная динамика и узнаваемый силуэт.",
-                    "en": "Classic Priora sedan body: lightweight, brisk acceleration, and unmistakable silhouette."
+                    "ru": "Самый популярный кузов Приоры: 11.5 с до сотни в стоке и минимальный вес чуть больше тонны.",
+                    "en": "Most popular Priora body, famed for brisk acceleration and low weight."
                   },
-                  "engines": ["1.6L 16V 21126 (98 л.с.)", "1.6L 16V 21127 (106 л.с.)"],
+                  "engines": ["1.6L 8V (87 л.с.)", "1.6L 16V 21126 (98 л.с.)", "1.6L 16V 21127 (106 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
+                    { "id": "silver", "name": { "ru": "Снежная королева", "en": "Silver" }, "hex": "#C2C7CA", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LADA_Priora_2170_front.jpg" },
                     { "id": "blue_priora", "name": { "ru": "Синий (Одиссей / Солярис)", "en": "Deep Blue" }, "hex": "#1B468A" },
                     { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Panther Black" }, "hex": "#17181B" },
                     { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" }
@@ -795,15 +1263,32 @@
                   "bodyType": { "ru": "Хэтчбек (2172)", "en": "Hatchback (2172)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/VAZ-2172_LADA_Priora_Hatch_1.JPG",
                   "details": {
-                    "ru": "Пятидверный лифтбек-хэтчбек с удобным большим проёмом багажника.",
-                    "en": "Five-door liftback hatchback offering wide tailgate practicality."
+                    "ru": "Удобный пятидверный кузов с большой подъёмной пятой дверью.",
+                    "en": "Five-door liftback combining sleek rear styling with wide hatch access."
                   },
                   "engines": ["1.6L 16V 21126 (98 л.с.)", "1.6L 16V 21127 (106 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#C2C7CA", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/VAZ-2172_LADA_Priora_Hatch_1.JPG" },
+                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Lada_Priora_2172_%2814309194389%29.jpg" },
                     { "id": "blue_priora", "name": { "ru": "Синий", "en": "Blue" }, "hex": "#1B468A" },
-                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#C2C7CA" },
                     { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#17181B" }
+                  ]
+                },
+                {
+                  "id": "lada_priora_21728_coupe",
+                  "bodyType": { "ru": "Купе (21728)", "en": "3-door Coupe (21728)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/LADA_Priora_Coupe.jpg",
+                  "details": {
+                    "ru": "Редкий трёхдверный хэтчбек-купе, выпускавшийся мелкими сериями с 2010 по 2015 год.",
+                    "en": "Rare factory 3-door coupe built in limited numbers between 2010 and 2015."
+                  },
+                  "engines": ["1.6L 16V (98–106 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "black", "name": { "ru": "Космос (чёрный)", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#EFEFEF" },
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#BFC4C8" }
                   ]
                 }
               ]
@@ -815,33 +1300,76 @@
           "name": "Granta",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lada_Granta_in_Moscow_2024_front.jpg",
           "summary": {
-            "ru": "Самый массовый доступный автомобиль России (с 2011 года)",
-            "en": "Russia's best-selling budget car family (since 2011)"
+            "ru": "Самый массовый автомобиль России в дорестайлинге и поколении FL (с 2011)",
+            "en": "Russia's best-selling budget car across Original and FL series (since 2011)"
           },
           "generations": [
             {
-              "id": "lada_granta_fl",
-              "name": "2190 / FL (с 2011)",
-              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lada_Granta_in_Moscow_2024_front.jpg",
+              "id": "lada_granta_gen1",
+              "name": "I поколение (2011–2018)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2017_Lada_Granta_219010_blue_front.jpg/1280px-2017_Lada_Granta_219010_blue_front.jpg",
               "summary": {
-                "ru": "Надёжная подвеска, седан, лифтбек и Х-дизайн после рестайлинга 2018 года",
-                "en": "Tough suspension, sedan/liftback bodies, and X-style facelift since 2018"
+                "ru": "Седан (2190) и лифтбек (2191) с энергоёмкой подвеской и версией Sport",
+                "en": "Original 2190 Sedan and 2191 Liftback with tough suspension"
               },
               "variants": [
                 {
-                  "id": "lada_granta_sedan",
-                  "bodyType": { "ru": "Седан", "en": "Sedan" },
-                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lada_Granta_in_Moscow_2024_front.jpg",
+                  "id": "lada_granta_1_sedan",
+                  "bodyType": { "ru": "Седан (2190)", "en": "Sedan (2190)" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2017_Lada_Granta_219010_blue_front.jpg/1280px-2017_Lada_Granta_219010_blue_front.jpg",
                   "details": {
-                    "ru": "Неубиваемая энергоёмкая подвеска, огромный багажник 520 л и недорогие запчасти.",
-                    "en": "Bulletproof suspension, huge 520L trunk, and low running costs."
+                    "ru": "Багажник 520 л, простота обслуживания и 4-ступенчатая АКПП Jatco в старших комплектациях.",
+                    "en": "Massive 520L trunk, easy maintenance, and optional Jatco automatic."
                   },
-                  "engines": ["1.6L 8V (90 л.с.)", "1.6L 16V (106 л.с.)"],
+                  "engines": ["1.6L 8V (82–87 л.с.)", "1.6L 16V (98–106 л.с.)", "1.6L Sport (118 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "light_blue", "name": { "ru": "Голубой", "en": "Light Blue" }, "hex": "#5E8EBA", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2016_Lada_Granta_219178_light_blue_front.jpg" },
-                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" },
+                    { "id": "blue", "name": { "ru": "Голубая планета", "en": "Planet Blue" }, "hex": "#286CA8", "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2017_Lada_Granta_219010_blue_front.jpg/1280px-2017_Lada_Granta_219010_blue_front.jpg" },
+                    { "id": "green", "name": { "ru": "Зелёный (Агава)", "en": "Agava Green" }, "hex": "#2A5848", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/2017_Lada_Granta_219010_green_front.jpg" },
+                    { "id": "white", "name": { "ru": "Белое облако", "en": "White" }, "hex": "#ECEEEB" }
+                  ]
+                },
+                {
+                  "id": "lada_granta_1_liftback",
+                  "bodyType": { "ru": "Лифтбек (2191)", "en": "Liftback (2191)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2016_Lada_Granta_219178_light_blue_front.jpg",
+                  "details": {
+                    "ru": "Собирался на заводе в Ижевске с более гармоничной кормой и огромной пятой дверью.",
+                    "en": "Built in Izhevsk with sleeker rear proportions and large hatchback opening."
+                  },
+                  "engines": ["1.6L 8V (87 л.с.)", "1.6L 16V (106 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "light_blue", "name": { "ru": "Персей / Голубой", "en": "Light Blue" }, "hex": "#5E8EBA" },
+                    { "id": "silver", "name": { "ru": "Рислинг", "en": "Silver" }, "hex": "#C0C5C8" },
                     { "id": "black", "name": { "ru": "Пантера", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_granta_fl",
+              "name": "FL / Рестайлинг (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lada_Granta_in_Moscow_2024_front.jpg",
+              "summary": {
+                "ru": "Фирменный Х-дизайн передка, обновлённая приборка и объединённые кузова Kalina",
+                "en": "X-face styling refresh uniting Sedan, Liftback, Wagon, and Cross"
+              },
+              "variants": [
+                {
+                  "id": "lada_granta_fl_sedan",
+                  "bodyType": { "ru": "Седан / Лифтбек FL", "en": "FL Sedan / Liftback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lada_Granta_in_Moscow_2024_front.jpg",
+                  "details": {
+                    "ru": "Объединила в одном семействе седан, лифтбек, хэтчбек, универсал и кросс-универсал.",
+                    "en": "Consolidated Sedan, Liftback, Hatchback, Wagon, and Cross under the Granta name."
+                  },
+                  "engines": ["1.6L 8V (90 л.с.)", "1.6L 16V (106 л.с.)", "1.6L Sport / Drive Active (118 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "white", "name": { "ru": "Ледниковый (белый)", "en": "Glacier White" }, "hex": "#ECEEEB" },
+                    { "id": "black", "name": { "ru": "Пантера (чёрный)", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "coriander", "name": { "ru": "Кориандр (золотисто-коричневый)", "en": "Coriander" }, "hex": "#7D6F5A" }
                   ]
                 }
               ]
@@ -853,8 +1381,8 @@
           "name": "Largus",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/LADA_Largus_2021_%28front%29_01.png",
           "summary": {
-            "ru": "Вместительный универсал на 5 или 7 мест (с 2012 года)",
-            "en": "Spacious 5- or 7-seat estate / utility van (since 2012)"
+            "ru": "Вместительный универсал на 5 или 7 мест и версия Cross (с 2012 года)",
+            "en": "Spacious 5- or 7-seat estate and Cross utility van (since 2012)"
           },
           "generations": [
             {
@@ -868,7 +1396,7 @@
               "variants": [
                 {
                   "id": "lada_largus_wagon",
-                  "bodyType": { "ru": "Универсал", "en": "Station Wagon" },
+                  "bodyType": { "ru": "Универсал / Cross", "en": "Station Wagon / Cross" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/LADA_Largus_2021_%28front%29_01.png",
                   "details": {
                     "ru": "Настоящий семейный трудяга с колёсной базой 2905 мм, версиями на 7 мест и высокой надёжностью.",
@@ -891,17 +1419,17 @@
           "name": "Vesta",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lada_Vesta_sedan_blue_front_%28cropped%29.jpg",
           "summary": {
-            "ru": "Современный флагман LADA в фирменном Х-стиле Стива Маттина (с 2015)",
-            "en": "Modern LADA flagship styled by Steve Mattin (since 2015)"
+            "ru": "Современный флагман LADA в фирменном Х-стиле (с 2015 года)",
+            "en": "Modern LADA flagship in Sedan, SW, SW Cross, and Sport trims (since 2015)"
           },
           "generations": [
             {
               "id": "lada_vesta_gen1",
-              "name": "Vesta / NG (с 2015)",
+              "name": "Vesta / Vesta NG (с 2015)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lada_Vesta_sedan_blue_front_%28cropped%29.jpg",
               "summary": {
-                "ru": "Отличная управляемость, просторный салон, седан и универсал SW",
-                "en": "Crisp handling, spacious cabin, available in Sedan, SW Wagon, and Sport"
+                "ru": "Управляемость с подрамником, просторный салон и диодная оптика на NG",
+                "en": "Subframe front suspension, roomy cabin, and full LED lighting on NG"
               },
               "variants": [
                 {
@@ -909,8 +1437,8 @@
                   "bodyType": { "ru": "Седан", "en": "Sedan" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lada_Vesta_sedan_blue_front_%28cropped%29.jpg",
                   "details": {
-                    "ru": "Настроенная на полигоне подвеска с подрамником, хорошая шумоизоляция и достойная устойчивость на трассе.",
-                    "en": "Subframe front suspension tuned for highway stability and refined ride comfort."
+                    "ru": "Сбалансированное шасси, высокая устойчивость на трассе и простор на втором ряду.",
+                    "en": "Balanced chassis, confident highway poise, and generous rear legroom."
                   },
                   "engines": ["1.6L 16V (106 л.с.)", "1.8L 16V EVO (122 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
@@ -926,8 +1454,8 @@
                   "bodyType": { "ru": "Универсал (SW)", "en": "Wagon (SW)" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lada_Vesta_SW%2C_front.jpg",
                   "details": {
-                    "ru": "Один из самых красивых универсалов в классе с двойным полом багажника и версией повышенной проходимости SW Cross.",
-                    "en": "Handsome estate body featuring a dual-level trunk floor and available Cross cladding."
+                    "ru": "Один из самых стильных универсалов в классе с двойным полом и органайзером багажника.",
+                    "en": "Handsome estate featuring a dual-level trunk floor and smart cargo organizers."
                   },
                   "engines": ["1.6L 16V (106 л.с.)", "1.8L 16V EVO (122 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
@@ -938,12 +1466,28 @@
                   ]
                 },
                 {
+                  "id": "lada_vesta_sw_cross",
+                  "bodyType": { "ru": "Универсал SW Cross", "en": "SW Cross Wagon" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lada_Vesta_SW_Cross_in_Tomsk_01.jpg",
+                  "details": {
+                    "ru": "Клиренс 203 мм (на уровне кроссоверов!), 17-дюймовые диски и защитный пластиковый обвес.",
+                    "en": "SUV-rivaling 203 mm ground clearance, 17-inch alloys, and protective body cladding."
+                  },
+                  "engines": ["1.6L 16V (106 л.с.)", "1.8L 16V EVO (122 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "mars_orange", "name": { "ru": "Марс (оранжевый)", "en": "Mars Orange" }, "hex": "#C84B1D", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lada_Vesta_SW_Cross_in_Tomsk_01.jpg" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EFEFEF", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lada_Vesta_SW_Cross_in_Tomsk_03.jpg" },
+                    { "id": "blue", "name": { "ru": "Дайвинг / Синий", "en": "Blue" }, "hex": "#1B5BA0", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lada_Vesta_SW_Cross_in_Tomsk_04.jpg" }
+                  ]
+                },
+                {
                   "id": "lada_vesta_sport",
                   "bodyType": { "ru": "Седан Sport", "en": "Sport Sedan" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Lada_Vesta_sport_on_MIAS_2016_-_front_view.jpg",
                   "details": {
-                    "ru": "Заводская спортивная модификация со ступицами на 5 болтов, усиленными тормозами, распредвалами и заниженной подвеской.",
-                    "en": "Factory performance trim with 5-lug hubs, upgraded brakes, revised cams, and lowered sport suspension."
+                    "ru": "Ступицы на 5 болтов, усиленные тормоза, распредвалы и заниженная на 16 мм подвеска.",
+                    "en": "5-lug hubs, upgraded brakes, sport cams, and lowered suspension."
                   },
                   "engines": ["1.8L 16V Sport (145 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
@@ -962,8 +1506,8 @@
           "name": "XRAY",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moscow%2C_Lada_Xray_beige-metallic%2C_Sept_2025_03.jpg",
           "summary": {
-            "ru": "Компактный городской кросс-хэтчбек (2015–2022)",
-            "en": "Compact urban cross-hatchback (2015–2022)"
+            "ru": "Компактный городской кросс-хэтчбек и версия Cross (2015–2022)",
+            "en": "Compact urban cross-hatchback and Cross edition (2015–2022)"
           },
           "generations": [
             {
@@ -971,8 +1515,8 @@
               "name": "XRAY / Cross (2015–2022)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moscow%2C_Lada_Xray_beige-metallic%2C_Sept_2025_03.jpg",
               "summary": {
-                "ru": "Высокий клиренс 195–215 мм и компактные городские габариты",
-                "en": "High 195–215 mm ground clearance in a nimble urban footprint"
+                "ru": "Высокий клиренс 195–215 мм и шайба режимов Lada Ride Select на Cross",
+                "en": "195–215 mm ground clearance and Lada Ride Select drive modes on Cross"
               },
               "variants": [
                 {
@@ -980,15 +1524,53 @@
                   "bodyType": { "ru": "Кросс-хэтчбек", "en": "Cross-Hatchback" },
                   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moscow%2C_Lada_Xray_beige-metallic%2C_Sept_2025_03.jpg",
                   "details": {
-                    "ru": "Высокая посадка, удачная геометрия для плохих дорог и мотор 1.6 H4M / 1.8 ВАЗ.",
-                    "en": "Elevated seating position, generous clearance, and reliable 1.6L or 1.8L engines."
+                    "ru": "Высокая посадка, удачная геометрия для плохих дорог и версия Cross с дисковыми задними тормозами.",
+                    "en": "Elevated driving position and rugged Cross variant with rear disc brakes."
                   },
                   "engines": ["1.6L I4 H4M (113 л.с.)", "1.8L I4 21179 (122 л.с.)"],
                   "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
                   "colors": [
-                    { "id": "puma_beige", "name": { "ru": "Пума (бежевый)", "en": "Puma Beige" }, "hex": "#A99B84" },
-                    { "id": "amber_orange", "name": { "ru": "Янтарный", "en": "Amber Orange" }, "hex": "#C85A24" },
+                    { "id": "puma_beige", "name": { "ru": "Пума (бежевый)", "en": "Puma Beige" }, "hex": "#A99B84", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moscow%2C_Lada_Xray_beige-metallic%2C_Sept_2025_03.jpg" },
+                    { "id": "amber_orange", "name": { "ru": "Янтарный (Cross)", "en": "Amber Orange" }, "hex": "#C85A24", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lada_XRay_Cross_concept_on_MIAS_2016_-_front_view.jpg" },
                     { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lada_iskra",
+          "name": "Iskra",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2025_Lada_Iskra_white_front.jpg",
+          "summary": {
+            "ru": "Новейшая компактная модель LADA (с 2025 года)",
+            "en": "Brand-new compact LADA family (since 2025)"
+          },
+          "generations": [
+            {
+              "id": "lada_iskra_gen1",
+              "name": "Iskra (с 2025)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2025_Lada_Iskra_white_front.jpg",
+              "summary": {
+                "ru": "Седан, универсал SW и SW Cross между Granta и Vesta",
+                "en": "Sedan, SW Wagon, and SW Cross positioned between Granta and Vesta"
+              },
+              "variants": [
+                {
+                  "id": "lada_iskra_sedan",
+                  "bodyType": { "ru": "Седан / SW", "en": "Sedan / SW" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2025_Lada_Iskra_white_front.jpg",
+                  "details": {
+                    "ru": "Модернизированная платформа CMF-B, 6-ступенчатая механика или вариатор с моторами 1.6.",
+                    "en": "Modernized CMF-B architecture offering a 6-speed manual or CVT paired with 1.6L engines."
+                  },
+                  "engines": ["1.6L 8V (90 л.с.)", "1.6L 16V (106 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "white", "name": { "ru": "Ледниковый (белый)", "en": "Glacier White" }, "hex": "#EFEFEF", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2025_Lada_Iskra_white_front.jpg" },
+                    { "id": "blue", "name": { "ru": "Капитан (синий)", "en": "Captain Blue" }, "hex": "#1B4E96", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lada_Iskra_sedan_blue_rear.jpg" },
+                    { "id": "red", "name": { "ru": "Фламенко (красный)", "en": "Flamenco Red" }, "hex": "#A81E24" }
                   ]
                 }
               ]
@@ -3450,7 +4032,7 @@
             },
             {
               "id": "bentley_cont_gt_3",
-              "name": { "ru": "III поколение (2018–2024)", "en": "3rd Gen (2018–2024)" },
+              "name": "III / Mk3 (2018–2024)",
               "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2020_Bentley_Continental_GT_V8_Coupe_4.0_Front.jpg",
               "summary": {
                 "ru": "Платформа MSB, поворотный трёхсторонний дисплей и до 659 л.с.",
@@ -4166,6 +4748,632 @@
                     { "id": "piano_black", "name": { "ru": "Piano Black", "en": "Piano Black" }, "hex": "#16181A" },
                     { "id": "silver", "name": { "ru": "Reflex Silver", "en": "Reflex Silver" }, "hex": "#BDC2C6" },
                     { "id": "tarantella_black", "name": { "ru": "Dark Blue", "en": "Dark Blue" }, "hex": "#1B2E4E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aston_martin",
+      "name": "Aston Martin",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1913,
+      "models": [
+        {
+          "id": "aston_db9",
+          "name": "DB9",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aston_Martin_DB9_front_20080514.jpg",
+          "summary": {
+            "ru": "Элегантное британское гран-туризмо с атмосферным V12 (2004–2016)",
+            "en": "Timeless British grand tourer powered by a 5.9L V12 (2004–2016)"
+          },
+          "generations": [
+            {
+              "id": "aston_db9_gen1",
+              "name": "DB9 (2004–2016)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aston_Martin_DB9_front_20080514.jpg",
+              "summary": {
+                "ru": "Алюминиевая платформа VH, 5.9 V12 и дизайн Яна Каллума / Хенрика Фискера",
+                "en": "Bonded aluminum VH architecture and naturally aspirated 5.9L V12"
+              },
+              "variants": [
+                {
+                  "id": "aston_db9_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aston_Martin_DB9_front_20080514.jpg",
+                  "details": {
+                    "ru": "Один из самых пропорциональных и красивых GT-автомобилей начала XXI века.",
+                    "en": "Widely praised as one of the most gracefully proportioned GT coupes of the 2000s."
+                  },
+                  "engines": ["5.9L NA V12 (450–517 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "silver_birch", "name": { "ru": "Silver Birch", "en": "Silver Birch" }, "hex": "#B7BCC0" },
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1B3F2E" },
+                    { "id": "onyx_black", "name": { "ru": "Onyx Black", "en": "Onyx Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aston_vantage",
+          "name": "Vantage",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Aston_Martin_Vantage_V8_Automatic_4.0_Front.jpg",
+          "summary": {
+            "ru": "Компактный двухместный спорткар марки (с 2005 года)",
+            "en": "Agile two-seat sports car in Aston Martin's lineup (since 2005)"
+          },
+          "generations": [
+            {
+              "id": "aston_vantage_2018",
+              "name": "V8 Vantage (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Aston_Martin_Vantage_V8_Automatic_4.0_Front.jpg",
+              "summary": {
+                "ru": "4.0 V8 би-турбо от AMG и идеальная развесовка 50:50",
+                "en": "AMG-sourced 4.0L twin-turbo V8 paired with 50:50 weight distribution"
+              },
+              "variants": [
+                {
+                  "id": "aston_vantage_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Aston_Martin_Vantage_V8_Automatic_4.0_Front.jpg",
+                  "details": {
+                    "ru": "Узкая хищная оптика, 510–665 л.с. и харизма британского суперкара на каждый день.",
+                    "en": "Predatory slim headlights and ferocious twin-turbo V8 character."
+                  },
+                  "engines": ["4.0L Twin-Turbo V8 (510 л.с.)", "4.0L Twin-Turbo V8 (665 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "lime_essence", "name": { "ru": "Lime Essence", "en": "Lime Essence" }, "hex": "#A9C42A" },
+                    { "id": "aston_racing_green", "name": { "ru": "Racing Green", "en": "Racing Green" }, "hex": "#1B4631" },
+                    { "id": "magnetic_silver", "name": { "ru": "Magnetic Silver", "en": "Magnetic Silver" }, "hex": "#8B9094" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1922,
+      "models": [
+        {
+          "id": "jaguar_ftype",
+          "name": "F-Type",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2015_Jaguar_F-Type_V8_R_5.0_Front.jpg",
+          "summary": {
+            "ru": "Харизматичный британский спорткар с громким выхлопом (2013–2024)",
+            "en": "Charismatic British sports car famous for its thunderous exhaust (2013–2024)"
+          },
+          "generations": [
+            {
+              "id": "jaguar_ftype_gen1",
+              "name": "F-Type (2013–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2015_Jaguar_F-Type_V8_R_5.0_Front.jpg",
+              "summary": {
+                "ru": "Компрессорные V6 3.0 и V8 5.0 с одним из лучших звуков выхлопа",
+                "en": "Supercharged 3.0L V6 and 5.0L V8 with one of the wildest stock soundtracks"
+              },
+              "variants": [
+                {
+                  "id": "jaguar_ftype_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2015_Jaguar_F-Type_V8_R_5.0_Front.jpg",
+                  "details": {
+                    "ru": "Преемник легендарного E-Type с алюминиевым кузовом и сочным баритоном пятилитрового V8.",
+                    "en": "Spiritual successor to the E-Type combining aluminum construction with supercharged V8 roar."
+                  },
+                  "engines": ["3.0L Supercharged V6 (340–380 л.с.)", "5.0L Supercharged V8 R (550–575 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }, { "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1B3F2E" },
+                    { "id": "caldera_red", "name": { "ru": "Caldera Red", "en": "Caldera Red" }, "hex": "#B51E24" },
+                    { "id": "glacier_white", "name": { "ru": "Fuji White", "en": "Fuji White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jaguar_xj220",
+          "name": "XJ220",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1993_Jaguar_XJ220_3.5_Front.jpg",
+          "summary": {
+            "ru": "Гиперкар 90-х, бывший самым быстрым серийным авто планеты (1992–1994)",
+            "en": "90s hypercar that briefly held the world production speed record (1992–1994)"
+          },
+          "generations": [
+            {
+              "id": "jaguar_xj220_gen1",
+              "name": "XJ220 (1992–1994)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1993_Jaguar_XJ220_3.5_Front.jpg",
+              "summary": {
+                "ru": "3.5 V6 би-турбо (549 л.с.), граунд-эффект и 343 км/ч",
+                "en": "3.5L twin-turbo V6 (542 hp), ground-effect aero, and 213 mph top speed"
+              },
+              "variants": [
+                {
+                  "id": "jaguar_xj220_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1993_Jaguar_XJ220_3.5_Front.jpg",
+                  "details": {
+                    "ru": "Выпущено всего 282 экземпляра; широкий обтекаемый кузов длиной почти 5 метров и потайные фары.",
+                    "en": "Only 282 built; dramatic wide low-drag silhouette with drop-down headlight covers."
+                  },
+                  "engines": ["3.5L Twin-Turbo V6 (549 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "spa_silver", "name": { "ru": "Spa Silver", "en": "Spa Silver" }, "hex": "#AEB4B8" },
+                    { "id": "le_mans_blue", "name": { "ru": "Le Mans Blue", "en": "Le Mans Blue" }, "hex": "#1B3B6F" },
+                    { "id": "silverstone_green", "name": { "ru": "Silverstone Green", "en": "Silverstone Green" }, "hex": "#1E3F31" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeep",
+      "name": "Jeep",
+      "country": { "ru": "США", "en": "USA" },
+      "foundedYear": 1941,
+      "models": [
+        {
+          "id": "jeep_wrangler",
+          "name": "Wrangler",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/2018_Jeep_Wrangler_Unlimited_Rubicon_Front.jpg",
+          "summary": {
+            "ru": "Легендарный американский вездеход со съёмной крышей и дверями (с 1986)",
+            "en": "Iconic American 4x4 with removable roof and doors (since 1986)"
+          },
+          "generations": [
+            {
+              "id": "jeep_wrangler_jl",
+              "name": "IV / JL (с 2017)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/2018_Jeep_Wrangler_Unlimited_Rubicon_Front.jpg",
+              "summary": {
+                "ru": "Неразрезные мосты Dana, версия Rubicon с блокировками и безумный V8 Rubicon 392",
+                "en": "Solid Dana axles, locking Rubicon differentials, and 470 hp V8 392"
+              },
+              "variants": [
+                {
+                  "id": "jeep_wrangler_jl_unlimited",
+                  "bodyType": { "ru": "Внедорожник 5-дв. (Unlimited)", "en": "5-door SUV (Unlimited)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/2018_Jeep_Wrangler_Unlimited_Rubicon_Front.jpg",
+                  "details": {
+                    "ru": "Единственный современный серийный внедорожник, у которого можно снять крышу, двери и даже сложить лобовое стекло.",
+                    "en": "Allows removing the top and doors and folding the windshield flat for open-air trails."
+                  },
+                  "engines": ["2.0L Turbo I4 (272 л.с.)", "3.6L Pentastar V6 (285 л.с.)", "6.4L HEMI V8 392 (470 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4x4 (Rock-Trac)", "en": "4WD (Rock-Trac)" }],
+                  "colors": [
+                    { "id": "sarge_green", "name": { "ru": "Sarge Green", "en": "Sarge Green" }, "hex": "#3B4A35" },
+                    { "id": "firecracker_red", "name": { "ru": "Firecracker Red", "en": "Firecracker Red" }, "hex": "#BD1E24" },
+                    { "id": "bright_white", "name": { "ru": "Bright White", "en": "Bright White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jeep_grand_cherokee_trackhawk",
+          "name": "Grand Cherokee",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Jeep_Grand_Cherokee_Trackhawk_front.jpg",
+          "summary": {
+            "ru": "Культовый внедорожник, дошедший до 707-сильного компрессорного Trackhawk",
+            "en": "Iconic American SUV culminating in the 707 hp supercharged Trackhawk"
+          },
+          "generations": [
+            {
+              "id": "jeep_gc_wk2",
+              "name": "WK2 / SRT & Trackhawk (2011–2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Jeep_Grand_Cherokee_Trackhawk_front.jpg",
+              "summary": {
+                "ru": "Атмосферный 6.4 SRT8 и 707-сильный компрессорный 6.2 V8 Hellcat в Trackhawk",
+                "en": "6.4L SRT8 and 707 hp supercharged 6.2L Hellcat-powered Trackhawk"
+              },
+              "variants": [
+                {
+                  "id": "jeep_gc_wk2_suv",
+                  "bodyType": { "ru": "Внедорожник", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2018_Jeep_Grand_Cherokee_Trackhawk_front.jpg",
+                  "details": {
+                    "ru": "В версии Trackhawk разгоняется с 0 до 100 км/ч за 3.5 секунды благодаря полному приводу Quadra-Trac и огромным тормозам Brembo.",
+                    "en": "Trackhawk launches 0–60 mph in 3.5 seconds via AWD Quadra-Trac and 400 mm Brembo brakes."
+                  },
+                  "engines": ["3.6L V6 (286 л.с.)", "6.4L HEMI V8 SRT (468 л.с.)", "6.2L Supercharged Trackhawk (707 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный Quadra-Trac", "en": "AWD Quadra-Trac" }],
+                  "colors": [
+                    { "id": "diamond_black", "name": { "ru": "Diamond Black", "en": "Diamond Black" }, "hex": "#16181A" },
+                    { "id": "ivory_tri_coat", "name": { "ru": "Ivory White", "en": "Ivory White" }, "hex": "#F1F1EA" },
+                    { "id": "redline", "name": { "ru": "Redline Red", "en": "Redline Red" }, "hex": "#B51E24" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "land_rover",
+      "name": "Land Rover",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1948,
+      "models": [
+        {
+          "id": "lr_range_rover",
+          "name": "Range Rover",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_Land_Rover_Range_Rover_Autobiography_4.4_Front.jpg",
+          "summary": {
+            "ru": "Аристократ мира внедорожников, объединивший роскошь и проходимость (с 1970)",
+            "en": "The original luxury SUV blending aristocratic comfort with trail prowess (since 1970)"
+          },
+          "generations": [
+            {
+              "id": "lr_rr_l405",
+              "name": "IV / L405 (2012–2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_Land_Rover_Range_Rover_Autobiography_4.4_Front.jpg",
+              "summary": {
+                "ru": "Первый в мире внедорожник с полностью алюминиевым несущим кузовом",
+                "en": "World's first SUV built with an all-aluminum monocoque body"
+              },
+              "variants": [
+                {
+                  "id": "lr_rr_l405_suv",
+                  "bodyType": { "ru": "Внедорожник (Autobiography / SV)", "en": "SUV (Autobiography / SV)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_Land_Rover_Range_Rover_Autobiography_4.4_Front.jpg",
+                  "details": {
+                    "ru": "Пневмоподвеска, брод до 900 мм, фирменная двустворчатая дверь багажника и моторы до 565 л.с.",
+                    "en": "Air suspension, 900 mm wading depth, split tailgate, and up to 565 hp V8 power."
+                  },
+                  "engines": ["3.0L V6 Diesel (249 л.с.)", "4.4L V8 Diesel (339 л.с.)", "5.0L Supercharged V8 (525–565 л.с.)"],
+                  "drivetrains": [{ "ru": "Постоянный полный Terrain Response", "en": "Full-time 4WD" }],
+                  "colors": [
+                    { "id": "santorini_black", "name": { "ru": "Santorini Black", "en": "Santorini Black" }, "hex": "#16181A" },
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1C3B2E" },
+                    { "id": "yulong_white", "name": { "ru": "Yulong White", "en": "Yulong White" }, "hex": "#F1F3F2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lr_defender",
+          "name": "Defender",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2020_Land_Rover_Defender_110_First_Edition_D240_2.0_Front.jpg",
+          "summary": {
+            "ru": "Неубиваемый британский покоритель экспедиций и бездорожья (с 1983)",
+            "en": "Iconic British expedition off-roader (since 1983)"
+          },
+          "generations": [
+            {
+              "id": "lr_defender_l663",
+              "name": "L663 (с 2020)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2020_Land_Rover_Defender_110_First_Edition_D240_2.0_Front.jpg",
+              "summary": {
+                "ru": "Несущий кузов D7x, 90 / 110 / 130 и заряженный Defender V8",
+                "en": "Ultra-stiff D7x unibody offered in 90, 110, 130, and 525 hp V8"
+              },
+              "variants": [
+                {
+                  "id": "lr_defender_110",
+                  "bodyType": { "ru": "Внедорожник 110 (5-дв.)", "en": "110 5-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2020_Land_Rover_Defender_110_First_Edition_D240_2.0_Front.jpg",
+                  "details": {
+                    "ru": "Клиренс до 291 мм в верхнем положении пневмоподвески, износостойкий салон и современный стиль.",
+                    "en": "Up to 291 mm ground clearance on air suspension with rugged wipe-clean interior details."
+                  },
+                  "engines": ["3.0L I6 Diesel (249 л.с.)", "3.0L I6 Petrol P400 (400 л.с.)", "5.0L Supercharged V8 (525 л.с.)"],
+                  "drivetrains": [{ "ru": "Постоянный полный 4WD", "en": "Permanent 4WD" }],
+                  "colors": [
+                    { "id": "pangea_green", "name": { "ru": "Pangea Green", "en": "Pangea Green" }, "hex": "#5E6E5E" },
+                    { "id": "gondwana_stone", "name": { "ru": "Gondwana Stone", "en": "Gondwana Stone" }, "hex": "#9E9482" },
+                    { "id": "santorini_black", "name": { "ru": "Santorini Black", "en": "Santorini Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1989,
+      "models": [
+        {
+          "id": "lexus_lfa",
+          "name": "LFA",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2012_Lexus_LFA_front.jpg",
+          "summary": {
+            "ru": "Великий японский суперкар с «формульным» атмосферным V10 (2010–2012)",
+            "en": "Famed Japanese V10 supercar with an F1-inspired acoustic signature (2010–2012)"
+          },
+          "generations": [
+            {
+              "id": "lexus_lfa_gen1",
+              "name": "LFA (2010–2012)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2012_Lexus_LFA_front.jpg",
+              "summary": {
+                "ru": "4.8 V10 разработки Yamaha (9000 об/мин), тираж 500 машин и цифровой тахометр",
+                "en": "Yamaha-tuned 4.8L V10 revving to 9,000 rpm — 500 units built"
+              },
+              "variants": [
+                {
+                  "id": "lexus_lfa_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/2012_Lexus_LFA_front.jpg",
+                  "details": {
+                    "ru": "Двигатель раскручивается с холостых до отсечки за 0.6 секунды — так быстро, что обычный стрелочный тахометр не успевал за ним.",
+                    "en": "Revs from idle to 9,000 rpm in 0.6 seconds — too fast for an analog needle."
+                  },
+                  "engines": ["4.8L NA V10 1LR-GUE (560 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "whitest_white", "name": { "ru": "Whitest White", "en": "Whitest White" }, "hex": "#F1F3F2" },
+                    { "id": "pearl_yellow", "name": { "ru": "Pearl Yellow", "en": "Pearl Yellow" }, "hex": "#E0B91E" },
+                    { "id": "obsidian_black", "name": { "ru": "Black", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexus_isf",
+          "name": "IS / IS F",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lexus_IS-F_front.JPG",
+          "summary": {
+            "ru": "Компактный заднеприводный спортседан с надёжными V6 и 5.0 V8 (с 1999)",
+            "en": "Compact RWD sport sedan ranging from silky V6s to the 5.0L V8 IS F (since 1999)"
+          },
+          "generations": [
+            {
+              "id": "lexus_is_xe20",
+              "name": "II / XE20 (2005–2013)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lexus_IS-F_front.JPG",
+              "summary": {
+                "ru": "Полюбившийся всем IS250 и безумный 5.0 V8 IS F со сдвоенным выхлопом",
+                "en": "Beloved IS250 and the 416 hp 5.0L V8 IS F with stacked quad exhaust"
+              },
+              "variants": [
+                {
+                  "id": "lexus_is_xe20_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lexus_IS-F_front.JPG",
+                  "details": {
+                    "ru": "Ультранадёжный японский конкурент BMW 3 серии с легендарной версией IS F (423 л.с.).",
+                    "en": "Ultra-reliable Japanese rival to the BMW M3 featuring Yamaha-tuned 5.0L V8 heads in IS F."
+                  },
+                  "engines": ["2.5L V6 4GR-FSE (208 л.с.)", "3.5L V6 2GR-FSE (310 л.с.)", "5.0L V8 IS F (423 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }, { "ru": "Полный (IS250 AWD)", "en": "AWD" }],
+                  "colors": [
+                    { "id": "ultrasonic_blue", "name": { "ru": "Ultrasonic Blue", "en": "Ultrasonic Blue" }, "hex": "#1B56A8" },
+                    { "id": "starfire_pearl", "name": { "ru": "Starfire Pearl", "en": "Starfire Pearl" }, "hex": "#F1F3F2" },
+                    { "id": "obsidian", "name": { "ru": "Obsidian", "en": "Obsidian" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexus_lx",
+          "name": "LX",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/2018_Lexus_LX_570_front_view.jpg",
+          "summary": {
+            "ru": "Флагманский рамный люкс-внедорожник на базе Toyota Land Cruiser (с 1995)",
+            "en": "Flagship body-on-frame luxury SUV based on the Toyota Land Cruiser (since 1995)"
+          },
+          "generations": [
+            {
+              "id": "lexus_lx_570",
+              "name": "III / URJ200 LX570 (2007–2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/2018_Lexus_LX_570_front_view.jpg",
+              "summary": {
+                "ru": "Монументальный 5.7 V8 3UR-FE, гидропневматическая подвеска и бессмертная рама",
+                "en": "Monumental 5.7L 3UR-FE V8, hydraulic suspension, and Cruiser durability"
+              },
+              "variants": [
+                {
+                  "id": "lexus_lx_570_suv",
+                  "bodyType": { "ru": "Внедорожник", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/2018_Lexus_LX_570_front_view.jpg",
+                  "details": {
+                    "ru": "Сочетает внедорожный ресурс Land Cruiser 200 с премиальной шумоизоляцией и роскошью Lexus.",
+                    "en": "Combines Land Cruiser 200 go-anywhere toughness with Lexus cabin serenity."
+                  },
+                  "engines": ["5.7L V8 3UR-FE (367 л.с.)", "4.5L V8 Diesel LX450d (272 л.с.)"],
+                  "drivetrains": [{ "ru": "Постоянный полный 4x4", "en": "Full-time 4WD" }],
+                  "colors": [
+                    { "id": "sonic_white", "name": { "ru": "Sonic Quartz White", "en": "Sonic Quartz White" }, "hex": "#F1F3F2" },
+                    { "id": "black_onyx", "name": { "ru": "Black Onyx", "en": "Black Onyx" }, "hex": "#16181A" },
+                    { "id": "mercury_grey", "name": { "ru": "Mercury Grey", "en": "Mercury Grey" }, "hex": "#6E7378" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1985,
+      "models": [
+        {
+          "id": "mclaren_f1",
+          "name": "F1",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/McLaren_F1_front.jpg",
+          "summary": {
+            "ru": "Легендарный трёхместный гиперкар Гордона Мюррея с посадкой по центру (1992–1998)",
+            "en": "Gordon Murray's iconic 3-seat central-driving-position legend (1992–1998)"
+          },
+          "generations": [
+            {
+              "id": "mclaren_f1_gen1",
+              "name": "F1 (1992–1998)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/McLaren_F1_front.jpg",
+              "summary": {
+                "ru": "6.1 V12 от BMW, золото в моторном отсеке и рекордные 386 км/ч без наддува",
+                "en": "BMW 6.1L V12, gold-lined engine bay, and 240 mph naturally aspirated record"
+              },
+              "variants": [
+                {
+                  "id": "mclaren_f1_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/McLaren_F1_front.jpg",
+                  "details": {
+                    "ru": "Вес всего 1138 кг, водительское кресло строго по центру и по сей день самый быстрый атмосферный серийный авто в мире.",
+                    "en": "1,138 kg featherweight chassis, central driver seat, and still the fastest naturally aspirated car ever."
+                  },
+                  "engines": ["6.1L NA V12 BMW S70/2 (627 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "magnesium_silver", "name": { "ru": "Magnesium Silver", "en": "Magnesium Silver" }, "hex": "#B7BCC0" },
+                    { "id": "papaya_orange", "name": { "ru": "Papaya Orange", "en": "Papaya Orange" }, "hex": "#DF6622" },
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1B3F2E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mclaren_720s",
+          "name": "720S",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2018_McLaren_720S_V8_S-A_4.0_Front.jpg",
+          "summary": {
+            "ru": "Ультралёгкий суперкар с карбоновым монококом и безумной динамикой (2017–2023)",
+            "en": "Carbon-tub supercar delivering relentless real-world pace (2017–2023)"
+          },
+          "generations": [
+            {
+              "id": "mclaren_720s_gen1",
+              "name": "720S (2017–2023)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2018_McLaren_720S_V8_S-A_4.0_Front.jpg",
+              "summary": {
+                "ru": "4.0 V8 би-турбо (720 л.с.), гидравлическая подвеска и разгон 0–200 км/ч за 7.8 с",
+                "en": "710 hp 4.0L twin-turbo V8, proactive chassis control, and 0–200 km/h in 7.8s"
+              },
+              "variants": [
+                {
+                  "id": "mclaren_720s_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2018_McLaren_720S_V8_S-A_4.0_Front.jpg",
+                  "details": {
+                    "ru": "Монокок Monocage II, диэдральные двери и космическая обзорность вперёд.",
+                    "en": "Monocage II carbon tub, dihedral doors, and unmatched forward visibility."
+                  },
+                  "engines": ["4.0L Twin-Turbo V8 M840T (720 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "papaya_spark", "name": { "ru": "Papaya Spark", "en": "Papaya Spark" }, "hex": "#D85E1E" },
+                    { "id": "azores_orange", "name": { "ru": "Azores Orange", "en": "Azores Orange" }, "hex": "#C84B1D" },
+                    { "id": "glacier_white", "name": { "ru": "Glacier White", "en": "Glacier White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volvo",
+      "name": "Volvo",
+      "country": { "ru": "Швеция", "en": "Sweden" },
+      "foundedYear": 1927,
+      "models": [
+        {
+          "id": "volvo_850r",
+          "name": "850 R / T-5R",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Volvo_850_T5-R_front.jpg",
+          "summary": {
+            "ru": "Культовый «летающий кирпич» — заряженный шведский универсал и седан 90-х",
+            "en": "Cult 'Flying Brick' turbo estate and sedan of the 1990s"
+          },
+          "generations": [
+            {
+              "id": "volvo_850_gen1",
+              "name": "850 (1991–1996)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Volvo_850_T5-R_front.jpg",
+              "summary": {
+                "ru": "Рядный 5-цилиндровый турбомотор и участие в чемпионате BTCC на универсале",
+                "en": "Distinctive 5-cylinder turbo and legendary BTCC estate racing heritage"
+              },
+              "variants": [
+                {
+                  "id": "volvo_850_estate",
+                  "bodyType": { "ru": "Универсал / Седан", "en": "Estate / Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Volvo_850_T5-R_front.jpg",
+                  "details": {
+                    "ru": "Один из самых харизматичных «волков в овечьей шкуре» 90-х с фирменным жёлтым цветом Cream Yellow.",
+                    "en": "Ultimate 90s sleeper icon famed for its signature Cream Yellow and boxy stance."
+                  },
+                  "engines": ["2.3L Turbo I5 T-5R (240 л.с.)", "2.3L Turbo I5 850 R (250 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "cream_yellow", "name": { "ru": "Cream Yellow", "en": "Cream Yellow" }, "hex": "#E6D478" },
+                    { "id": "dark_olive", "name": { "ru": "Olive Green", "en": "Olive Green" }, "hex": "#2D4234" },
+                    { "id": "red", "name": { "ru": "Bright Red", "en": "Bright Red" }, "hex": "#BD1E24" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "volvo_xc90",
+          "name": "XC90",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/2018_Volvo_XC90_Inscription_D5_AWD_Automatic_2.0_Front.jpg",
+          "summary": {
+            "ru": "Флагманский скандинавский кроссовер, задавший стандарты безопасности (с 2002)",
+            "en": "Flagship Scandinavian SUV setting industry safety benchmarks (since 2002)"
+          },
+          "generations": [
+            {
+              "id": "volvo_xc90_2",
+              "name": "II поколение (с 2015)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/2018_Volvo_XC90_Inscription_D5_AWD_Automatic_2.0_Front.jpg",
+              "summary": {
+                "ru": "Скандинавский минимализм, фары «Молот Тора» и гибрид T8 на 407–455 л.с.",
+                "en": "Scandinavian minimalism, Thor's Hammer headlights, and 400+ hp T8 PHEV"
+              },
+              "variants": [
+                {
+                  "id": "volvo_xc90_2_suv",
+                  "bodyType": { "ru": "Кроссовер (5/7 мест)", "en": "SUV (5/7 seats)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/2018_Volvo_XC90_Inscription_D5_AWD_Automatic_2.0_Front.jpg",
+                  "details": {
+                    "ru": "Платформа SPA, хрустальный селектор КПП Orrefors и один из самых уютных интерьеров в премиум-сегменте.",
+                    "en": "SPA architecture, Orrefors crystal shifter, and tranquil Scandinavian cabin."
+                  },
+                  "engines": ["2.0L D5 Diesel (235 л.с.)", "2.0L T6 (320 л.с.)", "2.0L T8 Plug-in Hybrid (407–455 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "savile_grey", "name": { "ru": "Savile Grey", "en": "Savile Grey" }, "hex": "#5E6266" },
+                    { "id": "crystal_white", "name": { "ru": "Crystal White", "en": "Crystal White" }, "hex": "#F1F3F2" },
+                    { "id": "onyx_black", "name": { "ru": "Onyx Black", "en": "Onyx Black" }, "hex": "#16181A" }
                   ]
                 }
               ]

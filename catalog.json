@@ -3405,6 +3405,774 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bentley",
+      "name": "Bentley",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1919,
+      "models": [
+        {
+          "id": "bentley_continental_gt",
+          "name": "Continental GT",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2020_Bentley_Continental_GT_V8_Coupe_4.0_Front.jpg",
+          "summary": {
+            "ru": "Аристократичное гран-туризмо купе с моторами W12 и V8 (с 2003 года)",
+            "en": "Aristocratic grand tourer coupe powered by W12 and V8 engines (since 2003)"
+          },
+          "generations": [
+            {
+              "id": "bentley_cont_gt_1",
+              "name": "I поколение (2003–2011)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/2008_Bentley_Continental_GT_6.0.jpg",
+              "summary": {
+                "ru": "Культовый 6.0 W12 би-турбо и ручная отделка кожей и деревом",
+                "en": "Iconic 6.0L twin-turbo W12 paired with handcrafted leather and wood"
+              },
+              "variants": [
+                {
+                  "id": "bentley_cont_gt_1_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/2008_Bentley_Continental_GT_6.0.jpg",
+                  "details": {
+                    "ru": "Первый Bentley эпохи Volkswagen, сделавший марку массово успешной по всему миру.",
+                    "en": "The first Bentley of the VW era, launching Continental GT into global stardom."
+                  },
+                  "engines": ["6.0L Twin-Turbo W12 (560 л.с.)", "6.0L W12 Speed (610 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "beluga_black", "name": { "ru": "Beluga Black", "en": "Beluga Black" }, "hex": "#16181A" },
+                    { "id": "silver_tempest", "name": { "ru": "Silver Tempest", "en": "Silver Tempest" }, "hex": "#8B9094" },
+                    { "id": "glacier_white", "name": { "ru": "Glacier White", "en": "Glacier White" }, "hex": "#F1F3F2" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bentley_cont_gt_3",
+              "name": { "ru": "III поколение (2018–2024)", "en": "3rd Gen (2018–2024)" },
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2020_Bentley_Continental_GT_V8_Coupe_4.0_Front.jpg",
+              "summary": {
+                "ru": "Платформа MSB, поворотный трёхсторонний дисплей и до 659 л.с.",
+                "en": "MSB platform, rotating three-sided dashboard display, and up to 659 hp"
+              },
+              "variants": [
+                {
+                  "id": "bentley_cont_gt_3_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2020_Bentley_Continental_GT_V8_Coupe_4.0_Front.jpg",
+                  "details": {
+                    "ru": "Сочетание роскоши ручной работы, пневмоподвески с 48-вольтовыми стабилизаторами и 333 км/ч максимальной скорости.",
+                    "en": "Handcrafted luxury paired with 48V active roll control and 207 mph capability."
+                  },
+                  "engines": ["4.0L Twin-Turbo V8 (550 л.с.)", "6.0L Twin-Turbo W12 (635–659 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1B3F2E" },
+                    { "id": "st_james_red", "name": { "ru": "St James Red", "en": "St James Red" }, "hex": "#9E1B22" },
+                    { "id": "onyx", "name": { "ru": "Onyx", "en": "Onyx" }, "hex": "#1B1D1F" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bentley_bentayga",
+          "name": "Bentayga",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2018_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg",
+          "summary": {
+            "ru": "Первый серийный ультра-роскошный внедорожник Bentley (с 2015 года)",
+            "en": "Bentley's ultra-luxury SUV (since 2015)"
+          },
+          "generations": [
+            {
+              "id": "bentley_bentayga_gen1",
+              "name": "Bentayga (с 2015)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2018_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg",
+              "summary": {
+                "ru": "Динамика суперкара с мотором W12 (608–635 л.с.) или V8 (550 л.с.)",
+                "en": "Supercar pace powered by 6.0L W12 or 4.0L twin-turbo V8"
+              },
+              "variants": [
+                {
+                  "id": "bentley_bentayga_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2018_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg",
+                  "details": {
+                    "ru": "Отделка салона кожей 15 оттенков на выбор, опциональные часы Breitling Tourbillon и максималка свыше 300 км/ч.",
+                    "en": "Bespoke leather interior, optional Breitling clock, and 187+ mph W12 Speed pace."
+                  },
+                  "engines": ["4.0L Twin-Turbo V8 (550 л.с.)", "6.0L Twin-Turbo W12 (608–635 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "anthracite", "name": { "ru": "Anthracite", "en": "Anthracite" }, "hex": "#4A4E52" },
+                    { "id": "glacier_white", "name": { "ru": "Glacier White", "en": "Glacier White" }, "hex": "#F1F3F2" },
+                    { "id": "verdant", "name": { "ru": "Verdant Green", "en": "Verdant Green" }, "hex": "#213E31" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bugatti",
+      "name": "Bugatti",
+      "country": { "ru": "Франция", "en": "France" },
+      "foundedYear": 1909,
+      "models": [
+        {
+          "id": "bugatti_veyron",
+          "name": "Veyron 16.4",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bugatti_Veyron_16.4_Grand_Sport_front.jpg",
+          "summary": {
+            "ru": "Революционный гиперкар, первым покоривший 400 км/ч (2005–2015)",
+            "en": "Groundbreaking hypercar that conquered the 400 km/h barrier (2005–2015)"
+          },
+          "generations": [
+            {
+              "id": "bugatti_veyron_gen1",
+              "name": "16.4 / Super Sport (2005–2015)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bugatti_Veyron_16.4_Grand_Sport_front.jpg",
+              "summary": {
+                "ru": "8.0 W16 с четырьмя турбинами, 10 радиаторов и 1001–1200 л.с.",
+                "en": "8.0L quad-turbo W16, 10 radiators, and 1,001–1,200 hp"
+              },
+              "variants": [
+                {
+                  "id": "bugatti_veyron_coupe",
+                  "bodyType": { "ru": "Купе / Grand Sport", "en": "Coupe / Grand Sport" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bugatti_Veyron_16.4_Grand_Sport_front.jpg",
+                  "details": {
+                    "ru": "Инженерный триумф начала XXI века: разгон до 100 км/ч за 2.5 с и 431 км/ч в версии Super Sport.",
+                    "en": "21st-century engineering milestone achieving 0–100 km/h in 2.5s and 431 km/h in Super Sport trim."
+                  },
+                  "engines": ["8.0L Quad-Turbo W16 (1001 л.с.)", "8.0L W16 Super Sport (1200 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "french_racing_blue", "name": { "ru": "French Racing Blue / Black", "en": "Blue / Black" }, "hex": "#1B5BA8" },
+                    { "id": "white_blue", "name": { "ru": "White / Blue", "en": "White / Blue" }, "hex": "#EFEFEF" },
+                    { "id": "black_orange", "name": { "ru": "Super Sport Black & Orange", "en": "Black & Orange" }, "hex": "#C84B1D" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bugatti_chiron",
+          "name": "Chiron",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bugatti_Chiron_1.jpg",
+          "summary": {
+            "ru": "Наследник Veyron на 1500–1600 л.с., разогнавшийся до 490 км/ч (2016–2024)",
+            "en": "1,500–1,600 hp Veyron successor reaching 304 mph (2016–2024)"
+          },
+          "generations": [
+            {
+              "id": "bugatti_chiron_gen1",
+              "name": "Chiron / Pur Sport / Super Sport (2016–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bugatti_Chiron_1.jpg",
+              "summary": {
+                "ru": "8.0 W16 Quad-Turbo (1500–1600 л.с.) и фирменная C-образная линия кузова",
+                "en": "1,500–1,600 hp quad-turbo W16 and signature Bugatti C-line"
+              },
+              "variants": [
+                {
+                  "id": "bugatti_chiron_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bugatti_Chiron_1.jpg",
+                  "details": {
+                    "ru": "Всего 500 автомобилей, титановый выхлоп напечатан на 3D-принтере, а при полной скорости бак пустеет за несколько минут.",
+                    "en": "Capped at 500 cars, featuring 3D-printed titanium exhaust and 490 km/h Super Sport 300+ heritage."
+                  },
+                  "engines": ["8.0L Quad-Turbo W16 (1500 л.с.)", "8.0L W16 Super Sport (1600 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "atlantic_blue", "name": { "ru": "Atlantic / French Blue", "en": "Atlantic Blue" }, "hex": "#1B4E96" },
+                    { "id": "nocturne_black", "name": { "ru": "Nocturne Black", "en": "Nocturne Black" }, "hex": "#16181A" },
+                    { "id": "glacier_white", "name": { "ru": "Glacier White", "en": "Glacier White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mini",
+      "name": "MINI",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1959,
+      "models": [
+        {
+          "id": "mini_cooper",
+          "name": "Cooper / JCW",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mini_John_Cooper_Works_%28F56%2C_2015%29_front_view.jpg",
+          "summary": {
+            "ru": "Азартный британский хэтчбек с картинговой управляемостью (с 2001 года)",
+            "en": "Cheeky British hatchback prized for go-kart handling (since 2001)"
+          },
+          "generations": [
+            {
+              "id": "mini_r53",
+              "name": "R50 / R53 (2001–2006)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/2006_Mini_Cooper_S_1.6.jpg",
+              "summary": {
+                "ru": "Первое поколение под крылом BMW с компрессорным 1.6 Cooper S",
+                "en": "First BMW-era generation with supercharged 1.6L Cooper S"
+              },
+              "variants": [
+                {
+                  "id": "mini_r53_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/2006_Mini_Cooper_S_1.6.jpg",
+                  "details": {
+                    "ru": "Неповторимый свист механического нагнетателя Eaton, гидравлический руль и острые реакции на руль.",
+                    "en": "Signature Eaton supercharger whine, hydraulic steering feel, and razor-sharp agility."
+                  },
+                  "engines": ["1.6L I4 Cooper (116 л.с.)", "1.6L Supercharged Cooper S (170 л.с.)", "1.6L JCW (210 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "british_racing_green", "name": { "ru": "British Racing Green", "en": "British Racing Green" }, "hex": "#1B4631" },
+                    { "id": "chili_red", "name": { "ru": "Chili Red", "en": "Chili Red" }, "hex": "#B51E24" },
+                    { "id": "electric_blue", "name": { "ru": "Electric Blue", "en": "Electric Blue" }, "hex": "#286CA8" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mini_f56",
+              "name": "F56 (2014–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mini_John_Cooper_Works_%28F56%2C_2015%29_front_view.jpg",
+              "summary": {
+                "ru": "Надёжные 2.0-литровые турбомоторы BMW B48 в версиях Cooper S и JCW",
+                "en": "Reliable BMW B48 2.0L turbo power in Cooper S and JCW trims"
+              },
+              "variants": [
+                {
+                  "id": "mini_f56_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mini_John_Cooper_Works_%28F56%2C_2015%29_front_view.jpg",
+                  "details": {
+                    "ru": "Фонари в стиле флага Union Jack, качественный салон и бодрая 231-сильная версия John Cooper Works.",
+                    "en": "Union Jack taillights, upscale cabin, and punchy 231 hp John Cooper Works model."
+                  },
+                  "engines": ["1.5L Turbo (136 л.с.)", "2.0L Turbo Cooper S (192 л.с.)", "2.0L Turbo JCW (231 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "rebel_green", "name": { "ru": "Rebel Green", "en": "Rebel Green" }, "hex": "#1D3628" },
+                    { "id": "chili_red", "name": { "ru": "Chili Red", "en": "Chili Red" }, "hex": "#B51E24" },
+                    { "id": "pepper_white", "name": { "ru": "Pepper White", "en": "Pepper White" }, "hex": "#ECEAE0" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mini_countryman",
+          "name": "Countryman",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_MINI_Cooper_Countryman_SE_All4_Automatic_1.5_Front.jpg",
+          "summary": {
+            "ru": "Самый крупный и практичный полноприводный MINI (с 2010 года)",
+            "en": "MINI's largest and most versatile ALL4 crossover (since 2010)"
+          },
+          "generations": [
+            {
+              "id": "mini_countryman_f60",
+              "name": "II / F60 (2017–2023)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_MINI_Cooper_Countryman_SE_All4_Automatic_1.5_Front.jpg",
+              "summary": {
+                "ru": "Полный привод ALL4, просторный 5-местный салон и 306-сильный JCW",
+                "en": "ALL4 AWD, roomy 5-seat cabin, and 306 hp JCW flagship"
+              },
+              "variants": [
+                {
+                  "id": "mini_countryman_f60_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "Crossover" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2018_MINI_Cooper_Countryman_SE_All4_Automatic_1.5_Front.jpg",
+                  "details": {
+                    "ru": "Сочетает фирменный ретро-стиль MINI с удобством семейного кроссовера и полным приводом.",
+                    "en": "Blends signature MINI charm with family crossover utility and ALL4 traction."
+                  },
+                  "engines": ["1.5L Turbo (136 л.с.)", "2.0L Turbo S (192 л.с.)", "2.0L Turbo JCW (306 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный ALL4", "en": "AWD ALL4" }],
+                  "colors": [
+                    { "id": "sage_green", "name": { "ru": "Sage Green", "en": "Sage Green" }, "hex": "#5E7466" },
+                    { "id": "island_blue", "name": { "ru": "Island Blue", "en": "Island Blue" }, "hex": "#286CA8" },
+                    { "id": "melting_silver", "name": { "ru": "Melting Silver", "en": "Melting Silver" }, "hex": "#A9AEB2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rolls_royce",
+      "name": "Rolls-Royce",
+      "country": { "ru": "Великобритания", "en": "United Kingdom" },
+      "foundedYear": 1904,
+      "models": [
+        {
+          "id": "rolls_phantom",
+          "name": "Phantom",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2019_Rolls-Royce_Phantom_V12_Automatic_6.7_Front.jpg",
+          "summary": {
+            "ru": "Вершина мирового автомобильного люкса с мотором 6.75 V12 (с 1925 года)",
+            "en": "The pinnacle of automotive luxury with a 6.75L V12 (since 1925)"
+          },
+          "generations": [
+            {
+              "id": "rolls_phantom_8",
+              "name": "VIII (с 2017)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2019_Rolls-Royce_Phantom_V12_Automatic_6.7_Front.jpg",
+              "summary": {
+                "ru": "Алюминиевая архитектура, «Звёздное небо» и абсолютная тишина в салоне",
+                "en": "All-aluminum Architecture of Luxury, Starlight Headliner, and whisper silence"
+              },
+              "variants": [
+                {
+                  "id": "rolls_phantom_8_sedan",
+                  "bodyType": { "ru": "Седан / Extended", "en": "Sedan / Extended" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2019_Rolls-Royce_Phantom_V12_Automatic_6.7_Front.jpg",
+                  "details": {
+                    "ru": "Более 130 кг шумоизоляции, камеры сканирования дороги перед подвеской и фирменные задние двери против хода.",
+                    "en": "Over 130 kg of sound insulation, road-scanning Magic Carpet Ride, and rear coach doors."
+                  },
+                  "engines": ["6.75L Twin-Turbo V12 (571 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "diamond_black", "name": { "ru": "Diamond Black", "en": "Diamond Black" }, "hex": "#16181A" },
+                    { "id": "english_white", "name": { "ru": "English White", "en": "English White" }, "hex": "#F1F3F2" },
+                    { "id": "emerald_green", "name": { "ru": "Dark Emerald", "en": "Dark Emerald" }, "hex": "#1C3B2E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rolls_cullinan",
+          "name": "Cullinan",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/2019_Rolls-Royce_Cullinan_V12_Automatic_6.7_Front.jpg",
+          "summary": {
+            "ru": "Первый внедорожник Rolls-Royce, названный в честь крупнейшего алмаза (с 2018)",
+            "en": "First Rolls-Royce SUV named after the largest gem-quality diamond (since 2018)"
+          },
+          "generations": [
+            {
+              "id": "rolls_cullinan_gen1",
+              "name": "Cullinan / Black Badge (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/2019_Rolls-Royce_Cullinan_V12_Automatic_6.7_Front.jpg",
+              "summary": {
+                "ru": "Полный привод, пневмоподвеска «ковёр-самолёт» и выдвижные кресла в багажнике",
+                "en": "AWD, Magic Carpet air suspension, and Viewing Suite tailgate seats"
+              },
+              "variants": [
+                {
+                  "id": "rolls_cullinan_suv",
+                  "bodyType": { "ru": "Внедорожник", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/2019_Rolls-Royce_Cullinan_V12_Automatic_6.7_Front.jpg",
+                  "details": {
+                    "ru": "Пневмоподвеска приподнимает кузов при нажатии кнопки Off-Road и сохраняет фирменную плавность даже на грунтовке.",
+                    "en": "Brings effortless V12 serenity off-road with raised air suspension and coach doors."
+                  },
+                  "engines": ["6.75L Twin-Turbo V12 (571 л.с.)", "6.75L V12 Black Badge (600 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "black_diamond", "name": { "ru": "Black Diamond", "en": "Black Diamond" }, "hex": "#16181A" },
+                    { "id": "magma_red", "name": { "ru": "Magma Red", "en": "Magma Red" }, "hex": "#8A1E24" },
+                    { "id": "arctic_white", "name": { "ru": "Arctic White", "en": "Arctic White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rolls_wraith",
+          "name": "Wraith",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2017_Rolls-Royce_Wraith_V12_6.6_Front.jpg",
+          "summary": {
+            "ru": "Двухдверный фастбэк-купе — самый драйверский V12 марки (2013–2023)",
+            "en": "Two-door fastback coupe — the most driver-focused V12 Rolls-Royce (2013–2023)"
+          },
+          "generations": [
+            {
+              "id": "rolls_wraith_gen1",
+              "name": "Wraith (2013–2023)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2017_Rolls-Royce_Wraith_V12_6.6_Front.jpg",
+              "summary": {
+                "ru": "Силуэт фастбэка, 6.6 V12 (632 л.с.) и «спутниковая» коробка передач",
+                "en": "Sweeping fastback roof, 632 hp 6.6L V12, and Satellite Aided Transmission"
+              },
+              "variants": [
+                {
+                  "id": "rolls_wraith_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2017_Rolls-Royce_Wraith_V12_6.6_Front.jpg",
+                  "details": {
+                    "ru": "АКПП ZF заранее выбирает нужную передачу перед поворотом по данным GPS.",
+                    "en": "GPS-linked transmission pre-selects gears before corners for effortless 6.6L V12 surge."
+                  },
+                  "engines": ["6.6L Twin-Turbo V12 (632 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "english_white", "name": { "ru": "English White / Silver", "en": "English White / Silver" }, "hex": "#F1F3F2" },
+                    { "id": "midnight_sapphire", "name": { "ru": "Midnight Sapphire", "en": "Midnight Sapphire" }, "hex": "#1B2E52" },
+                    { "id": "black_badge", "name": { "ru": "Black Badge Black", "en": "Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "SEAT",
+      "country": { "ru": "Испания", "en": "Spain" },
+      "foundedYear": 1950,
+      "models": [
+        {
+          "id": "seat_leon",
+          "name": "Leon",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/SEAT_Leon_Cupra_R_%285F%29_front.jpg",
+          "summary": {
+            "ru": "Испанский собрат Golf со спортивным характером и версиями Cupra (с 1999)",
+            "en": "Spanish Golf sibling with sporty flair and fierce Cupra trims (since 1999)"
+          },
+          "generations": [
+            {
+              "id": "seat_leon_5f",
+              "name": "III / 5F (2012–2020)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/SEAT_Leon_Cupra_R_%285F%29_front.jpg",
+              "summary": {
+                "ru": "Лёгкая платформа MQB и горячий Leon Cupra 280–310 л.с.",
+                "en": "Lightweight MQB chassis featuring the 280–310 hp Leon Cupra"
+              },
+              "variants": [
+                {
+                  "id": "seat_leon_5f_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/SEAT_Leon_Cupra_R_%285F%29_front.jpg",
+                  "details": {
+                    "ru": "Мотор 2.0 TSI EA888, электронная блокировка дифференциала и один из лучших балансов цены и драйва в классе.",
+                    "en": "EA888 2.0L TSI power, VAQ front differential, and sharp MQB dynamics."
+                  },
+                  "engines": ["1.4L TSI (150 л.с.)", "2.0L TSI Cupra (290–310 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "pirineos_grey", "name": { "ru": "Pirineos Grey", "en": "Pirineos Grey" }, "hex": "#5E6266" },
+                    { "id": "desire_red", "name": { "ru": "Desire Red", "en": "Desire Red" }, "hex": "#A81E24" },
+                    { "id": "nevada_white", "name": { "ru": "Nevada White", "en": "Nevada White" }, "hex": "#EFEFEF" }
+                  ]
+                },
+                {
+                  "id": "seat_leon_st_wagon",
+                  "bodyType": { "ru": "Универсал (Sportstourer)", "en": "Wagon (Sportstourer)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/CUPRA_Leon_Sportstourer_%28KL8%29_IMG_4148.jpg",
+                  "details": {
+                    "ru": "Стремительный универсал с огромным багажником и версией 4Drive на 300–310 л.с.",
+                    "en": "Sleek estate offering generous boot space and 300+ hp 4Drive AWD option."
+                  },
+                  "engines": ["1.5L TSI (150 л.с.)", "2.0L TSI 4Drive (310 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный 4Drive", "en": "AWD 4Drive" }],
+                  "colors": [
+                    { "id": "magnetic_tech", "name": { "ru": "Magnetic Tech", "en": "Magnetic Tech" }, "hex": "#4E5459" },
+                    { "id": "nevada_white", "name": { "ru": "Nevada White", "en": "Nevada White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seat_ibiza",
+          "name": "Ibiza",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/2018_SEAT_Ibiza_FR_1.0_Front.jpg",
+          "summary": {
+            "ru": "Юркий испанский городской хэтчбек в стиле старшего Leon (с 1984 года)",
+            "en": "Nimble Spanish city hatch sharing styling cues with the Leon (since 1984)"
+          },
+          "generations": [
+            {
+              "id": "seat_ibiza_kj",
+              "name": "V / KJ (с 2017)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/2018_SEAT_Ibiza_FR_1.0_Front.jpg",
+              "summary": {
+                "ru": "Платформа MQB-A0, острые треугольные ДХО и спортивный обвес FR",
+                "en": "MQB-A0 platform, crisp triangular DRLs, and sporty FR trim"
+              },
+              "variants": [
+                {
+                  "id": "seat_ibiza_kj_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/2018_SEAT_Ibiza_FR_1.0_Front.jpg",
+                  "details": {
+                    "ru": "Лёгкий и живой городской хэтчбек с настроенной подвеской в комплектации FR.",
+                    "en": "Crisp-handling city hatchback with firm FR sport suspension."
+                  },
+                  "engines": ["1.0L TSI (115 л.с.)", "1.5L TSI Evo (150 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "desire_red", "name": { "ru": "Desire Red", "en": "Desire Red" }, "hex": "#B51E24" },
+                    { "id": "mystery_blue", "name": { "ru": "Mystery Blue", "en": "Mystery Blue" }, "hex": "#1B5296" },
+                    { "id": "white", "name": { "ru": "Candy White", "en": "Candy White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "country": { "ru": "Германия", "en": "Germany" },
+      "foundedYear": 1937,
+      "models": [
+        {
+          "id": "vw_golf",
+          "name": "Golf",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/VW_Golf_VII_GTI_2.0_TSI_Performance_%28Facelift%29_%E2%80%93_Frontansicht%2C_13._August_2017%2C_D%C3%BCsseldorf.jpg",
+          "summary": {
+            "ru": "Родоначальник целого класса и эталон европейского хэтчбека (с 1974)",
+            "en": "Eponymous benchmark of the European compact hatchback class (since 1974)"
+          },
+          "generations": [
+            {
+              "id": "vw_golf_4_r32",
+              "name": "IV / R32 (1997–2003)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/VW_Golf_IV_R32_front_20080723.jpg",
+              "summary": {
+                "ru": "Культовый атмосферный 3.2 VR6, полный привод 4Motion и первый в мире серийный робот DSG",
+                "en": "Iconic 3.2L VR6 soundtrack, 4Motion AWD, and the world's first production DSG"
+              },
+              "variants": [
+                {
+                  "id": "vw_golf_4_r32_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/VW_Golf_IV_R32_front_20080723.jpg",
+                  "details": {
+                    "ru": "Невероятный породистый звук узкоразвального 6-цилиндрового VR6, ковши Konig и синий цвет Deep Blue Pearl.",
+                    "en": "Unmistakable 3.2L VR6 exhaust wail, Konig sport seats, and signature Deep Blue Pearl."
+                  },
+                  "engines": ["3.2L VR6 (241 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (4Motion)", "en": "AWD (4Motion)" }],
+                  "colors": [
+                    { "id": "deep_blue", "name": { "ru": "Deep Blue Pearl", "en": "Deep Blue Pearl" }, "hex": "#1B4696" },
+                    { "id": "reflex_silver", "name": { "ru": "Reflex Silver", "en": "Reflex Silver" }, "hex": "#C2C7CA" },
+                    { "id": "black_magic", "name": { "ru": "Black Magic", "en": "Black Magic" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vw_golf_7_gti",
+              "name": "VII / GTI (2012–2020)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/VW_Golf_VII_GTI_2.0_TSI_Performance_%28Facelift%29_%E2%80%93_Frontansicht%2C_13._August_2017%2C_D%C3%BCsseldorf.jpg",
+              "summary": {
+                "ru": "Одно из лучших поколений Golf с легендарным мотором EA888 Gen 3",
+                "en": "Widely praised Golf generation powered by the tunable EA888 Gen 3"
+              },
+              "variants": [
+                {
+                  "id": "vw_golf_7_gti_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/VW_Golf_VII_GTI_2.0_TSI_Performance_%28Facelift%29_%E2%80%93_Frontansicht%2C_13._August_2017%2C_D%C3%BCsseldorf.jpg",
+                  "details": {
+                    "ru": "Идеальный баланс комфорта на каждый день и трекового азарта с клетчатым салоном Clark.",
+                    "en": "Sublime daily comfort paired with sharp GTI dynamics and classic tartan seats."
+                  },
+                  "engines": ["1.4L TSI (150 л.с.)", "2.0L TSI GTI (230–245 л.с.)", "2.0L TSI R (300–310 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный 4Motion (R)", "en": "AWD 4Motion (R)" }],
+                  "colors": [
+                    { "id": "pure_white", "name": { "ru": "Pure White", "en": "Pure White" }, "hex": "#EFEFEF" },
+                    { "id": "tornado_red", "name": { "ru": "Tornado Red", "en": "Tornado Red" }, "hex": "#B51E24" },
+                    { "id": "indium_grey", "name": { "ru": "Indium Grey", "en": "Indium Grey" }, "hex": "#5E6266" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vw_golf_8_r",
+              "name": "VIII / R (с 2019)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/2021_Volkswagen_Golf_R_2.0_Front.jpg",
+              "summary": {
+                "ru": "Флагманский полноприводный Golf R с режимом Drift и 320–333 л.с.",
+                "en": "320–333 hp AWD Golf R featuring rear torque-vectoring Drift mode"
+              },
+              "variants": [
+                {
+                  "id": "vw_golf_8_r_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/2021_Volkswagen_Golf_R_2.0_Front.jpg",
+                  "details": {
+                    "ru": "Задний редуктор с двумя фрикционами умеет перебрасывать до 100% момента задней оси на внешнее колесо.",
+                    "en": "Torque-vectoring rear differential capable of sending 100% of rear torque to the outside wheel."
+                  },
+                  "engines": ["2.0L TSI R (320–333 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4Motion (R-Performance)", "en": "AWD 4Motion" }],
+                  "colors": [
+                    { "id": "lapiz_blue", "name": { "ru": "Lapiz Blue", "en": "Lapiz Blue" }, "hex": "#1B4E9B" },
+                    { "id": "pure_white", "name": { "ru": "Pure White", "en": "Pure White" }, "hex": "#EFEFEF" },
+                    { "id": "deep_black", "name": { "ru": "Deep Black", "en": "Deep Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vw_passat",
+          "name": "Passat",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/VW_Passat_B8_Variant_2.0_TDI_BlueMotion_Highline_Pure_White.JPG",
+          "summary": {
+            "ru": "Народный семейный и деловой бестселлер D-класса (с 1973 года)",
+            "en": "Benchmark European family and executive D-segment car (since 1973)"
+          },
+          "generations": [
+            {
+              "id": "vw_passat_b5",
+              "name": "B5 / B5+ (1996–2005)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VW_Passat_B5_front_20080514.jpg",
+              "summary": {
+                "ru": "Продольная платформа от Audi A4/A6, оцинкованный кузов и легендарный 1.8T / 1.9 TDI",
+                "en": "Longitudinal Audi-shared platform with 1.8T, 1.9 TDI, and rare W8 4.0"
+              },
+              "variants": [
+                {
+                  "id": "vw_passat_b5_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VW_Passat_B5_front_20080514.jpg",
+                  "details": {
+                    "ru": "Синяя подсветка приборов, качественный мягкий пластик и уникальная топовая версия W8 с 8-цилиндровым мотором.",
+                    "en": "Signature blue instrument lighting, solid build quality, and rare 4.0L W8 flagship."
+                  },
+                  "engines": ["1.8T (150 л.с.)", "1.9L TDI (130 л.с.)", "4.0L W8 (275 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный 4Motion", "en": "AWD 4Motion" }],
+                  "colors": [
+                    { "id": "reflex_silver", "name": { "ru": "Reflex Silver", "en": "Reflex Silver" }, "hex": "#C2C7CA" },
+                    { "id": "black", "name": { "ru": "Black", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "racing_green", "name": { "ru": "Emerald Green", "en": "Emerald Green" }, "hex": "#1E3E31" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vw_passat_b8",
+              "name": "B8 (2014–2023)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/VW_Passat_B8_Variant_2.0_TDI_BlueMotion_Highline_Pure_White.JPG",
+              "summary": {
+                "ru": "Строгие грани, платформа MQB и практичный универсал Variant",
+                "en": "Crisp MQB styling and ultra-practical Variant estate"
+              },
+              "variants": [
+                {
+                  "id": "vw_passat_b8_variant",
+                  "bodyType": { "ru": "Универсал (Variant)", "en": "Wagon (Variant)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/VW_Passat_B8_Variant_2.0_TDI_BlueMotion_Highline_Pure_White.JPG",
+                  "details": {
+                    "ru": "Эталон дальнобойного европейского универсала с 650-литровым багажником и экономичными моторами TSI/TDI.",
+                    "en": "Long-distance European estate benchmark with a 650L trunk and thrifty TSI/TDI power."
+                  },
+                  "engines": ["1.4L/1.5L TSI (150 л.с.)", "2.0L TDI (150–240 л.с.)", "2.0L TSI 4Motion (280 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }, { "ru": "Полный 4Motion", "en": "AWD 4Motion" }],
+                  "colors": [
+                    { "id": "pure_white", "name": { "ru": "Pure White", "en": "Pure White" }, "hex": "#F1F3F2" },
+                    { "id": "manganese_grey", "name": { "ru": "Manganese Grey", "en": "Manganese Grey" }, "hex": "#5E6266" },
+                    { "id": "atlantic_blue", "name": { "ru": "Atlantic Blue", "en": "Atlantic Blue" }, "hex": "#1B3F6B" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vw_touareg",
+          "name": "Touareg",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/VW_Touareg_V6_TDI_4Motion_%28III%29_%E2%80%93_f_12032021.jpg",
+          "summary": {
+            "ru": "Флагманский кроссовер на общей платформе с Porsche Cayenne и Audi Q7 (с 2002)",
+            "en": "Flagship SUV sharing its platform with Porsche Cayenne and Audi Q7 (since 2002)"
+          },
+          "generations": [
+            {
+              "id": "vw_touareg_3",
+              "name": "III / CR (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/VW_Touareg_V6_TDI_4Motion_%28III%29_%E2%80%93_f_12032021.jpg",
+              "summary": {
+                "ru": "Платформа MLB Evo, пневмоподвеска, подруливающая задняя ось и матричные фары",
+                "en": "MLB Evo platform, air suspension, rear-axle steering, and IQ.Light matrix LEDs"
+              },
+              "variants": [
+                {
+                  "id": "vw_touareg_3_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/VW_Touareg_V6_TDI_4Motion_%28III%29_%E2%80%93_f_12032021.jpg",
+                  "details": {
+                    "ru": "Сдержанная премиальность: внутри 15-дюймовый экран Innovision Cockpit, а под капотом тяговитый 3.0 V6 TDI или 4.0 V8 TDI.",
+                    "en": "Understated flagship comfort featuring a 15-inch Innovision Cockpit and effortless V6/V8 TDI torque."
+                  },
+                  "engines": ["3.0L V6 TDI (249–286 л.с.)", "3.0L V6 TSI (340 л.с.)", "4.0L V8 TDI (421 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4Motion", "en": "AWD 4Motion" }],
+                  "colors": [
+                    { "id": "silicone_grey", "name": { "ru": "Silicon Grey", "en": "Silicon Grey" }, "hex": "#6E7378" },
+                    { "id": "deep_black", "name": { "ru": "Deep Black", "en": "Deep Black" }, "hex": "#16181A" },
+                    { "id": "oryx_white", "name": { "ru": "Oryx White", "en": "Oryx White" }, "hex": "#F1F3F2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vw_phaeton",
+          "name": "Phaeton",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/VW_Phaeton_W12_front.JPG",
+          "summary": {
+            "ru": "Уникальный флагман F-класса от Фердинанда Пиеха с мотором W12 (2002–2016)",
+            "en": "Ferdinand Piech's over-engineered W12 flagship luxury sedan (2002–2016)"
+          },
+          "generations": [
+            {
+              "id": "vw_phaeton_gen1",
+              "name": "Phaeton (2002–2016)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/VW_Phaeton_W12_front.JPG",
+              "summary": {
+                "ru": "Собирался на «Стеклянной мануфактуре» в Дрездене на одной базе с Bentley",
+                "en": "Hand-assembled in Dresden's Transparent Factory alongside Bentley hardware"
+              },
+              "variants": [
+                {
+                  "id": "vw_phaeton_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/VW_Phaeton_W12_front.JPG",
+                  "details": {
+                    "ru": "Спроектирован выдерживать круизные 300 км/ч весь день при +50 °C за бортом с температурой +22 °C внутри без сквозняков.",
+                    "en": "Engineered to cruise at 300 km/h in 50°C heat while holding a draft-free 22°C cabin."
+                  },
+                  "engines": ["3.0L V6 TDI (240 л.с.)", "4.2L V8 (335 л.с.)", "6.0L W12 (420–450 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4Motion", "en": "AWD 4Motion" }],
+                  "colors": [
+                    { "id": "piano_black", "name": { "ru": "Piano Black", "en": "Piano Black" }, "hex": "#16181A" },
+                    { "id": "silver", "name": { "ru": "Reflex Silver", "en": "Reflex Silver" }, "hex": "#BDC2C6" },
+                    { "id": "tarantella_black", "name": { "ru": "Dark Blue", "en": "Dark Blue" }, "hex": "#1B2E4E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

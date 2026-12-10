@@ -1,0 +1,486 @@
+{
+  "brands": [
+    {
+      "id": "audi",
+      "name": "Audi",
+      "country": { "ru": "Германия", "en": "Germany" },
+      "foundedYear": 1909,
+      "models": [
+        {
+          "id": "audi_r8",
+          "name": "R8",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Audi_R8_V10_Type_42_white_%282%29.jpg",
+          "summary": {
+            "ru": "Среднемоторный полноприводный суперкар (2006–2024)",
+            "en": "Mid-engine all-wheel-drive supercar (2006–2024)"
+          },
+          "generations": [
+            {
+              "id": "audi_r8_type42",
+              "name": "Type 42 (2006–2015)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Audi_R8_V10_Type_42_white_%282%29.jpg",
+              "summary": {
+                "ru": "Первое поколение с атмосферными моторами V8 и V10",
+                "en": "First generation with naturally aspirated V8 and V10 engines"
+              },
+              "variants": [
+                {
+                  "id": "audi_r8_42_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Audi_R8_V10_Type_42_white_%282%29.jpg",
+                  "details": {
+                    "ru": "Алюминиевый кузов Audi Space Frame, опциональная открытая кулиса МКПП и легендарный баланс для суперкара на каждый день.",
+                    "en": "Audi Space Frame aluminum body, optional gated manual shifter, and legendary everyday supercar balance."
+                  },
+                  "engines": [
+                    "4.2L V8 FSI (420 л.с.)",
+                    "5.2L V10 FSI (525 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Полный (quattro)", "en": "AWD (quattro)" }
+                  ],
+                  "colors": [
+                    { "id": "ibis_white", "name": { "ru": "Ibis White", "en": "Ibis White" }, "hex": "#F2F4F3" },
+                    { "id": "phantom_black", "name": { "ru": "Phantom Black", "en": "Phantom Black" }, "hex": "#1B1D1F" },
+                    { "id": "sepang_blue", "name": { "ru": "Sepang Blue", "en": "Sepang Blue" }, "hex": "#1F4B8E" },
+                    { "id": "suzan_grey", "name": { "ru": "Suzuka Grey", "en": "Suzuka Grey" }, "hex": "#C8CDD0" }
+                  ]
+                },
+                {
+                  "id": "audi_r8_42_spyder",
+                  "bodyType": { "ru": "Спайдер (Кабриолет)", "en": "Spyder" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Audi_R8_5.2_quattro_Spyder.JPG",
+                  "details": {
+                    "ru": "Открытая версия R8 с мягкой складной крышей и незабываемым звуком атмосферного двигателя прямо за спиной.",
+                    "en": "Open-top R8 with a soft folding roof and unforgettable naturally aspirated engine sound right behind you."
+                  },
+                  "engines": [
+                    "5.2L V10 FSI (525 л.с.)",
+                    "4.2L V8 FSI (430 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Полный (quattro)", "en": "AWD (quattro)" }
+                  ],
+                  "colors": [
+                    { "id": "orange_samoa", "name": { "ru": "Samoa Orange", "en": "Samoa Orange" }, "hex": "#C85224" },
+                    { "id": "ibis_white", "name": { "ru": "Ibis White", "en": "Ibis White" }, "hex": "#F2F4F3" },
+                    { "id": "daytona_grey", "name": { "ru": "Daytona Grey", "en": "Daytona Grey" }, "hex": "#52575C" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "country": { "ru": "Германия", "en": "Germany" },
+      "foundedYear": 1916,
+      "models": [
+        {
+          "id": "bmw_m3",
+          "name": "M3",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/BMW_E46_M3.jpg",
+          "summary": {
+            "ru": "Культовая спортивная версия 3 серии (с 1986 года)",
+            "en": "Iconic performance version of the 3 Series (since 1986)"
+          },
+          "generations": [
+            {
+              "id": "bmw_m3_e46",
+              "name": "E46 (2000–2006)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/BMW_E46_M3.jpg",
+              "summary": {
+                "ru": "Последняя M3 с высокооборотистой рядной «шестёркой» S54",
+                "en": "Last M3 with a high-revving S54 inline-six engine"
+              },
+              "variants": [
+                {
+                  "id": "bmw_m3_e46_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/BMW_E46_M3.jpg",
+                  "details": {
+                    "ru": "Один из лучших драйверских кузовов BMW всех времён: отсечка на 8000 об/мин, расширенные арки и идеальная развесовка 50:50.",
+                    "en": "One of BMW's greatest driver's cars ever: 8,000 rpm redline, flared arches, and 50:50 weight balance."
+                  },
+                  "engines": [
+                    "3.2L I6 S54 (343 л.с.)",
+                    "3.2L I6 S54 CSL (360 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" }
+                  ],
+                  "colors": [
+                    {
+                      "id": "phoenix_yellow",
+                      "name": { "ru": "Phoenix Yellow", "en": "Phoenix Yellow" },
+                      "hex": "#C7A62B",
+                      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/BMW_E46_M3.jpg"
+                    },
+                    {
+                      "id": "laguna_seca",
+                      "name": { "ru": "Laguna Seca Blue", "en": "Laguna Seca Blue" },
+                      "hex": "#1B6B9B",
+                      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BMWM3E46-001.jpg"
+                    },
+                    { "id": "titanium_silver", "name": { "ru": "Titanium Silver", "en": "Titanium Silver" }, "hex": "#B7BCC0" },
+                    { "id": "carbon_black", "name": { "ru": "Carbon Black", "en": "Carbon Black" }, "hex": "#1B212A" }
+                  ]
+                },
+                {
+                  "id": "bmw_m3_e46_cabrio",
+                  "bodyType": { "ru": "Кабриолет", "en": "Convertible" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BMW_E46_M3_Convertible.jpg",
+                  "details": {
+                    "ru": "Открытая версия E46 M3, позволяющая слушать фирменный металлический звон мотора S54 без крыши над головой.",
+                    "en": "Open-top E46 M3 letting you enjoy the metallic S54 rasp under the open sky."
+                  },
+                  "engines": [
+                    "3.2L I6 S54 (343 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" }
+                  ],
+                  "colors": [
+                    { "id": "imola_red", "name": { "ru": "Imola Red", "en": "Imola Red" }, "hex": "#9E1B1E" },
+                    { "id": "alpine_white", "name": { "ru": "Alpine White", "en": "Alpine White" }, "hex": "#F1F3F2" },
+                    { "id": "mystic_blue", "name": { "ru": "Mystic Blue", "en": "Mystic Blue" }, "hex": "#1F3C6D" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw_m5",
+          "name": "M5",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BMW_M5_E39.jpg",
+          "summary": {
+            "ru": "Бизнес-седан с характером суперкара (с 1984 года)",
+            "en": "Executive sedan with supercar performance (since 1984)"
+          },
+          "generations": [
+            {
+              "id": "bmw_m5_e39",
+              "name": "E39 (1998–2003)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BMW_M5_E39.jpg",
+              "summary": {
+                "ru": "Классический атмосферный V8 и строго 6-ступенчатая механика",
+                "en": "Classic naturally aspirated V8 paired strictly with a 6-speed manual"
+              },
+              "variants": [
+                {
+                  "id": "bmw_m5_e39_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BMW_M5_E39.jpg",
+                  "details": {
+                    "ru": "Эталон «волка в овечьей шкуре» конца 90-х: 4.9-литровый V8 S62, сдержанный дизайн и отличная управляемость.",
+                    "en": "The late-90s sleeper benchmark: 4.9L S62 V8, understated styling, and remarkable chassis poise."
+                  },
+                  "engines": [
+                    "4.9L V8 S62 (400 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" }
+                  ],
+                  "colors": [
+                    { "id": "le_mans_blue", "name": { "ru": "Le Mans Blue", "en": "Le Mans Blue" }, "hex": "#1F4886" },
+                    { "id": "oxford_green", "name": { "ru": "Oxford Green", "en": "Oxford Green" }, "hex": "#1D3B2C" },
+                    { "id": "silverstone", "name": { "ru": "Silverstone Metallic", "en": "Silverstone Metallic" }, "hex": "#AEB9C2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lada",
+      "name": "Lada",
+      "country": { "ru": "Россия", "en": "Russia" },
+      "foundedYear": 1966,
+      "models": [
+        {
+          "id": "lada_samara",
+          "name": "Samara (2108)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+          "summary": {
+            "ru": "Переднеприводный советский хэтчбек (1984–2003)",
+            "en": "Front-wheel-drive Soviet hatchback (1984–2003)"
+          },
+          "generations": [
+            {
+              "id": "lada_2108_gen1",
+              "name": "ВАЗ-2108 (1984–2003)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+              "summary": {
+                "ru": "Легендарная «Восьмёрка» с коротким и длинным крылом",
+                "en": "Legendary 3-door 'Vosmyorka' hatchback"
+              },
+              "variants": [
+                {
+                  "id": "lada_2108_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lada_Samara_-_3_door_version.jpg",
+                  "details": {
+                    "ru": "Первый массовый переднеприводный легковой автомобиль ВАЗа, доводившийся по управляемости при участии инженеров Porsche.",
+                    "en": "First mass-produced FWD VAZ car, with suspension and handling tuned with help from Porsche engineers."
+                  },
+                  "engines": [
+                    "1.3L I4 (64 л.с.)",
+                    "1.5L I4 (72 л.с.)",
+                    "1.5L I4 Инжектор (78 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Передний", "en": "FWD" }
+                  ],
+                  "colors": [
+                    { "id": "safari", "name": { "ru": "Сафари (бежевый)", "en": "Safari Beige" }, "hex": "#B9AB8E" },
+                    { "id": "murena", "name": { "ru": "Мурена", "en": "Murena Blue-Green" }, "hex": "#1B4F55" },
+                    { "id": "valencia", "name": { "ru": "Валенсия", "en": "Valencia Red" }, "hex": "#7D232A" },
+                    { "id": "white_202", "name": { "ru": "Белая (202)", "en": "Classic White" }, "hex": "#ECEEEB" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes-Benz",
+      "country": { "ru": "Германия", "en": "Germany" },
+      "foundedYear": 1926,
+      "models": [
+        {
+          "id": "mb_e_class",
+          "name": "E-Class",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mercedes_W124_E-Class.jpg",
+          "summary": {
+            "ru": "Флагманский бизнес-класс марки (с 1993, ранее серия W124)",
+            "en": "Core executive line (named E-Class since 1993)"
+          },
+          "generations": [
+            {
+              "id": "mb_w124_500e",
+              "name": "W124 500E / E500 (1990–1995)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mercedes_W124_E-Class.jpg",
+              "summary": {
+                "ru": "Заряженный W124 с мотором V8, собиравшийся совместно с Porsche",
+                "en": "V8-powered W124 built in collaboration with Porsche"
+              },
+              "variants": [
+                {
+                  "id": "mb_w124_500e_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mercedes_W124_E-Class.jpg",
+                  "details": {
+                    "ru": "Кузов расширяли вручную на заводе Porsche в Цуффенхаузене, чтобы вместить 5-литровый V8 M119 от купе SL.",
+                    "en": "Hand-assembled at Porsche's Zuffenhausen plant with widened fenders to fit the 5.0L M119 V8."
+                  },
+                  "engines": [
+                    "5.0L V8 M119 (326 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" }
+                  ],
+                  "colors": [
+                    { "id": "blue_black", "name": { "ru": "Blue-Black Metallic", "en": "Blue-Black Metallic" }, "hex": "#2A2F35" },
+                    { "id": "brilliant_silver", "name": { "ru": "Brilliant Silver", "en": "Brilliant Silver" }, "hex": "#C2C7CA" },
+                    { "id": "bornite", "name": { "ru": "Bornite Metallic", "en": "Bornite Metallic" }, "hex": "#54474E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "country": { "ru": "Германия", "en": "Germany" },
+      "foundedYear": 1931,
+      "models": [
+        {
+          "id": "porsche_911",
+          "name": "911",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Porsche_992_Carrera_S_coupe_IMG_5832.jpg",
+          "summary": {
+            "ru": "Заднемоторный спорткар с оппозитной «шестёркой» (с 1964 года)",
+            "en": "Rear-engine flat-six sports car icon (since 1964)"
+          },
+          "generations": [
+            {
+              "id": "porsche_911_997",
+              "name": "997 (2004–2012)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Porsche_997_Carrera_GTS.JPG",
+              "summary": {
+                "ru": "Возвращение к круглым фарам и атмосферным моторам с гидравлическим рулём",
+                "en": "Return to round headlights, flat-six engines, and hydraulic steering"
+              },
+              "variants": [
+                {
+                  "id": "porsche_997_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Porsche_997_Carrera_GTS.JPG",
+                  "details": {
+                    "ru": "Последнее по-настоящему компактное поколение 911 с чистой механической связью водителя и дороги.",
+                    "en": "The last compact 911 generation with pure hydraulic steering feel."
+                  },
+                  "engines": [
+                    "3.6L Flat-6 (325 л.с.)",
+                    "3.8L Flat-6 Carrera S (355 л.с.)",
+                    "3.8L Flat-6 GTS (408 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" },
+                    { "ru": "Полный (Carrera 4)", "en": "AWD (Carrera 4)" }
+                  ],
+                  "colors": [
+                    { "id": "guards_red", "name": { "ru": "Guards Red", "en": "Guards Red" }, "hex": "#BD2025" },
+                    { "id": "gt_silver", "name": { "ru": "GT Silver", "en": "GT Silver" }, "hex": "#A9AEB2" },
+                    { "id": "carrara_white", "name": { "ru": "Carrara White", "en": "Carrara White" }, "hex": "#EFEFEF" }
+                  ]
+                },
+                {
+                  "id": "porsche_997_cabrio",
+                  "bodyType": { "ru": "Кабриолет", "en": "Cabriolet" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Porsche_911_%28997%29_Carrera_4S_rear_Poznan_2011.jpg",
+                  "details": {
+                    "ru": "Открытая версия 997, сохраняющая жёсткость кузова и силуэт классического 911.",
+                    "en": "Open-air 997 keeping classic 911 proportions and chassis rigidity."
+                  },
+                  "engines": [
+                    "3.6L Flat-6 (325 л.с.)",
+                    "3.8L Flat-6 S (385 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" },
+                    { "ru": "Полный (Carrera 4)", "en": "AWD (Carrera 4)" }
+                  ],
+                  "colors": [
+                    { "id": "basalt_black", "name": { "ru": "Basalt Black", "en": "Basalt Black" }, "hex": "#1B1D1F" },
+                    { "id": "meteor_grey", "name": { "ru": "Meteor Grey", "en": "Meteor Grey" }, "hex": "#666B70" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "porsche_911_992",
+              "name": "992 (с 2019)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Porsche_992_Carrera_S_coupe_IMG_5832.jpg",
+              "summary": {
+                "ru": "Современное поколение со сплошной световой полосой сзади и турбомоторами",
+                "en": "Modern generation with full-width rear light bar and twin-turbo engines"
+              },
+              "variants": [
+                {
+                  "id": "porsche_992_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Porsche_992_Carrera_S_coupe_IMG_5832.jpg",
+                  "details": {
+                    "ru": "Широкие задние крылья уже в базовой Carrera, 8-ступенчатый PDK и эталонная стабильность на любой скорости.",
+                    "en": "Wide rear body across all trims, 8-speed PDK, and benchmark stability at any speed."
+                  },
+                  "engines": [
+                    "3.0L Twin-Turbo Flat-6 (385 л.с.)",
+                    "3.0L Twin-Turbo S (450 л.с.)",
+                    "4.0L NA Flat-6 GT3 (510 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" },
+                    { "ru": "Полный", "en": "AWD" }
+                  ],
+                  "colors": [
+                    { "id": "carrara_white", "name": { "ru": "Carrara White", "en": "Carrara White" }, "hex": "#F1F2F0" },
+                    { "id": "aventurine_green", "name": { "ru": "Aventurine Green", "en": "Aventurine Green" }, "hex": "#3C4C42" },
+                    { "id": "gentian_blue", "name": { "ru": "Gentian Blue", "en": "Gentian Blue" }, "hex": "#1B336B" },
+                    { "id": "shark_blue", "name": { "ru": "Shark Blue", "en": "Shark Blue" }, "hex": "#1976B5" }
+                  ]
+                },
+                {
+                  "id": "porsche_992_cabrio",
+                  "bodyType": { "ru": "Кабриолет", "en": "Cabriolet" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Porsche_992_Carrera_4_Convertible_IMG_2960.jpg",
+                  "details": {
+                    "ru": "Складывает мягкий верх за 12 секунд на скорости до 50 км/ч.",
+                    "en": "Soft top folds in 12 seconds at speeds up to 50 km/h."
+                  },
+                  "engines": [
+                    "3.0L Twin-Turbo Flat-6 (385 л.с.)",
+                    "3.0L Twin-Turbo S (450 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" },
+                    { "ru": "Полный", "en": "AWD" }
+                  ],
+                  "colors": [
+                    { "id": "agate_grey", "name": { "ru": "Agate Grey", "en": "Agate Grey" }, "hex": "#5E6265" },
+                    { "id": "carmine_red", "name": { "ru": "Carmine Red", "en": "Carmine Red" }, "hex": "#9E1622" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "country": { "ru": "Япония", "en": "Japan" },
+      "foundedYear": 1937,
+      "models": [
+        {
+          "id": "toyota_supra",
+          "name": "Supra",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1999_Toyota_Supra_A80.jpg",
+          "summary": {
+            "ru": "Культовое японское спорткупе (1978–2002, возрождена в 2019)",
+            "en": "Legendary Japanese sports coupe (1978–2002, revived 2019)"
+          },
+          "generations": [
+            {
+              "id": "toyota_supra_a80",
+              "name": "A80 / Mk4 (1993–2002)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1999_Toyota_Supra_A80.jpg",
+              "summary": {
+                "ru": "Легенда 90-х с мотором 2JZ с чугунным блоком",
+                "en": "90s icon powered by the iron-block 2JZ inline-six"
+              },
+              "variants": [
+                {
+                  "id": "toyota_supra_a80_coupe",
+                  "bodyType": { "ru": "Купе / Тарга", "en": "Coupe / Targa" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1999_Toyota_Supra_A80.jpg",
+                  "details": {
+                    "ru": "Знаменита невероятно прочным двигателем 2JZ-GTE, съёмной крышей тарга на части версий и узнаваемым высоким антикрылом.",
+                    "en": "Famous for its overbuilt 2JZ-GTE inline-six, optional targa roof, and signature rear wing."
+                  },
+                  "engines": [
+                    "3.0L I6 2JZ-GE (225 л.с.)",
+                    "3.0L Twin-Turbo I6 2JZ-GTE (280–325 л.с.)"
+                  ],
+                  "drivetrains": [
+                    { "ru": "Задний", "en": "RWD" }
+                  ],
+                  "colors": [
+                    { "id": "renaissance_red", "name": { "ru": "Renaissance Red", "en": "Renaissance Red" }, "hex": "#B51E24" },
+                    { "id": "super_white", "name": { "ru": "Super White II", "en": "Super White II" }, "hex": "#F1F3F2" },
+                    { "id": "black_202", "name": { "ru": "Black (202)", "en": "Black (202)" }, "hex": "#161719" },
+                    { "id": "royal_sapphire", "name": { "ru": "Royal Sapphire Pearl", "en": "Royal Sapphire Pearl" }, "hex": "#1E306E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2433,6 +2433,978 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chrysler",
+      "name": "Chrysler",
+      "country": { "ru": "США", "en": "USA" },
+      "foundedYear": 1925,
+      "models": [
+        {
+          "id": "chrysler_300c",
+          "name": "300C",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chrysler_300C_SRT8_6.1_front_20100801.jpg",
+          "summary": {
+            "ru": "Монументальный американский полноразмерный седан с моторами HEMI V8 (2004–2023)",
+            "en": "Bold full-size American sedan powered by HEMI V8 engines (2004–2023)"
+          },
+          "generations": [
+            {
+              "id": "chrysler_300c_lx",
+              "name": "I / LX (2004–2010)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chrysler_300C_SRT8_6.1_front_20100801.jpg",
+              "summary": {
+                "ru": "Массивная решётка радиатора, платформа с элементами Mercedes W211 и заряженный SRT8",
+                "en": "Imposing chrome grille, Mercedes-derived chassis, and 6.1L HEMI SRT8 trim"
+              },
+              "variants": [
+                {
+                  "id": "chrysler_300c_lx_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chrysler_300C_SRT8_6.1_front_20100801.jpg",
+                  "details": {
+                    "ru": "Харизматичный «брутальный американец» с широкой гаммой моторов от 3.5 V6 до 6.1-литрового HEMI V8 SRT8.",
+                    "en": "Unmistakable road presence ranging from smooth V6s up to the 425 hp 6.1L HEMI SRT8."
+                  },
+                  "engines": ["3.5L V6 (249 л.с.)", "5.7L HEMI V8 (340 л.с.)", "6.1L HEMI V8 SRT8 (425 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }, { "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "brilliant_black", "name": { "ru": "Brilliant Black", "en": "Brilliant Black" }, "hex": "#16181A" },
+                    { "id": "bright_silver", "name": { "ru": "Bright Silver", "en": "Bright Silver" }, "hex": "#C0C5C8" },
+                    { "id": "cool_vanilla", "name": { "ru": "Cool Vanilla", "en": "Cool Vanilla" }, "hex": "#ECECE2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chrysler_pt_cruiser",
+          "name": "PT Cruiser",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chrysler_PT_Cruiser_front_20070511.jpg",
+          "summary": {
+            "ru": "Необычный ретро-хэтчбек в стиле автомобилей 1930-х годов (2000–2010)",
+            "en": "Distinctive 1930s-inspired retro compact hatchback and cabriolet (2000–2010)"
+          },
+          "generations": [
+            {
+              "id": "chrysler_pt_gen1",
+              "name": "PT Cruiser (2000–2010)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chrysler_PT_Cruiser_front_20070511.jpg",
+              "summary": {
+                "ru": "Один из самых узнаваемых ретро-дизайнов начала 2000-х, включая турбоверсию GT",
+                "en": "Unmistakable early-2000s retro styling including a turbocharged GT variant"
+              },
+              "variants": [
+                {
+                  "id": "chrysler_pt_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chrysler_PT_Cruiser_front_20070511.jpg",
+                  "details": {
+                    "ru": "Высокий салон-трансформер, дутые крылья и харизматичная внешность американского хот-рода.",
+                    "en": "Tall configurable cabin, flared fenders, and unmistakable hot-rod inspired bodywork."
+                  },
+                  "engines": ["2.0L I4 (141 л.с.)", "2.4L I4 (150 л.с.)", "2.4L Turbo GT (223 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "black", "name": { "ru": "Black", "en": "Black" }, "hex": "#181A1C" },
+                    { "id": "silver", "name": { "ru": "Bright Silver", "en": "Bright Silver" }, "hex": "#BDC2C6" },
+                    { "id": "inferno_red", "name": { "ru": "Inferno Red", "en": "Inferno Red" }, "hex": "#9E1B22" }
+                  ]
+                },
+                {
+                  "id": "chrysler_pt_cabrio",
+                  "bodyType": { "ru": "Кабриолет", "en": "Convertible" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chrysler_PT_Cruiser_Cabrio_20090301_front.jpg/960px-Chrysler_PT_Cruiser_Cabrio_20090301_front.jpg",
+                  "details": {
+                    "ru": "Редкий четырёхместный ретро-кабриолет со складной мягкой крышей и дугой безопасности.",
+                    "en": "Distinctive four-seat retro convertible featuring a center sport bar."
+                  },
+                  "engines": ["2.4L I4 (143 л.с.)", "2.4L Turbo GT (223 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "silver", "name": { "ru": "Bright Silver", "en": "Bright Silver" }, "hex": "#C0C5C8" },
+                    { "id": "white", "name": { "ru": "Cool Vanilla", "en": "Cool Vanilla" }, "hex": "#EFEFE6" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "country": { "ru": "Италия", "en": "Italy" },
+      "foundedYear": 1939,
+      "models": [
+        {
+          "id": "ferrari_f40",
+          "name": "F40",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1990_Ferrari_F40_2.9_Front.jpg",
+          "summary": {
+            "ru": "Последний суперкар, одобренный лично Энцо Феррари (1987–1992)",
+            "en": "The final Ferrari personally approved by Enzo Ferrari (1987–1992)"
+          },
+          "generations": [
+            {
+              "id": "ferrari_f40_gen1",
+              "name": "F40 (1987–1992)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1990_Ferrari_F40_2.9_Front.jpg",
+              "summary": {
+                "ru": "Кевлар, карбон, 2.9 V8 би-турбо и 324 км/ч — икона 80-х",
+                "en": "Kevlar, carbon fiber, twin-turbo 2.9L V8, and 201 mph top speed"
+              },
+              "variants": [
+                {
+                  "id": "ferrari_f40_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1990_Ferrari_F40_2.9_Front.jpg",
+                  "details": {
+                    "ru": "Чистый аналоговый суперкар без ABS, усилителя руля и электроники, созданный к 40-летию Ferrari.",
+                    "en": "Raw analog supercar built for Ferrari's 40th anniversary with no ABS or electronic aids."
+                  },
+                  "engines": ["2.9L Twin-Turbo V8 (478 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "rosso_corsa", "name": { "ru": "Rosso Corsa", "en": "Rosso Corsa" }, "hex": "#C81E24" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ferrari_458",
+          "name": "458 Italia",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2011_Ferrari_458_Italia_6.jpg/1280px-2011_Ferrari_458_Italia_6.jpg",
+          "summary": {
+            "ru": "Последняя среднемоторная Ferrari с атмосферным V8 до 9000 об/мин (2009–2015)",
+            "en": "Ferrari's final naturally aspirated mid-engine V8 reaching 9,000 rpm (2009–2015)"
+          },
+          "generations": [
+            {
+              "id": "ferrari_458_gen1",
+              "name": "458 (2009–2015)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2011_Ferrari_458_Italia_6.jpg/1280px-2011_Ferrari_458_Italia_6.jpg",
+              "summary": {
+                "ru": "Шедевр Pininfarina с атмосферным 4.5 V8 и 7-ступенчатым роботом",
+                "en": "Pininfarina masterpiece with 4.5L NA V8 and 7-speed dual-clutch"
+              },
+              "variants": [
+                {
+                  "id": "ferrari_458_coupe",
+                  "bodyType": { "ru": "Купе (Italia / Speciale)", "en": "Coupe (Italia / Speciale)" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2011_Ferrari_458_Italia_6.jpg/1280px-2011_Ferrari_458_Italia_6.jpg",
+                  "details": {
+                    "ru": "Эталонный визг атмосферной восьмёрки до 9000 об/мин и выверенный баланс шасси.",
+                    "en": "Spine-tingling 9,000 rpm V8 soundtrack paired with razor-sharp chassis balance."
+                  },
+                  "engines": ["4.5L NA V8 (570 л.с.)", "4.5L NA V8 Speciale (605 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "rosso_corsa", "name": { "ru": "Rosso Corsa", "en": "Rosso Corsa" }, "hex": "#C81E24" },
+                    { "id": "giallo_modena", "name": { "ru": "Giallo Modena", "en": "Giallo Modena" }, "hex": "#E2BF22" },
+                    { "id": "bianco_avus", "name": { "ru": "Bianco Avus", "en": "Bianco Avus" }, "hex": "#F1F3F2" }
+                  ]
+                },
+                {
+                  "id": "ferrari_458_spider",
+                  "bodyType": { "ru": "Спайдер (Кабриолет)", "en": "Spider" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Uruguay_2013_-_Red_Ferrari_458_Italia_Spider.jpg/960px-Uruguay_2013_-_Red_Ferrari_458_Italia_Spider.jpg",
+                  "details": {
+                    "ru": "Алюминиевая жёсткая складная крыша, убирающаяся за 14 секунд.",
+                    "en": "Retractable aluminum hardtop folding away in 14 seconds."
+                  },
+                  "engines": ["4.5L NA V8 (570 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "rosso_corsa", "name": { "ru": "Rosso Corsa", "en": "Rosso Corsa" }, "hex": "#C81E24", "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Uruguay_2013_-_Red_Ferrari_458_Italia_Spider.jpg/960px-Uruguay_2013_-_Red_Ferrari_458_Italia_Spider.jpg" },
+                    { "id": "giallo_modena", "name": { "ru": "Giallo Modena", "en": "Giallo Modena" }, "hex": "#E2BF22", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Yellow_Ferrari_458_Italia_Spider.jpg" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ferrari_laferrari",
+          "name": "LaFerrari",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/LaFerrari_front.jpg",
+          "summary": {
+            "ru": "Флагманский гибридный гиперкар из Маранелло с V12 (2013–2018)",
+            "en": "Flagship V12 hybrid hypercar from Maranello (2013–2018)"
+          },
+          "generations": [
+            {
+              "id": "ferrari_laferrari_gen1",
+              "name": "F150 (2013–2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/LaFerrari_front.jpg",
+              "summary": {
+                "ru": "Атмосферный 6.3 V12 + система HY-KERS общей мощностью 963 л.с.",
+                "en": "Naturally aspirated 6.3L V12 + HY-KERS hybrid system delivering 963 hp"
+              },
+              "variants": [
+                {
+                  "id": "ferrari_laferrari_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/LaFerrari_front.jpg",
+                  "details": {
+                    "ru": "Всего 499 экземпляров купе с активной аэродинамикой и карбоновым монококом из Формулы-1.",
+                    "en": "Limited to 499 coupes featuring active aerodynamics and an F1-derived carbon tub."
+                  },
+                  "engines": ["6.3L V12 + HY-KERS (963 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "rosso_corsa", "name": { "ru": "Rosso Corsa", "en": "Rosso Corsa" }, "hex": "#C81E24" },
+                    { "id": "nero_daytona", "name": { "ru": "Nero Daytona", "en": "Nero Daytona" }, "hex": "#16181A" },
+                    { "id": "giallo_modena", "name": { "ru": "Giallo Modena", "en": "Giallo Modena" }, "hex": "#E2BF22" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "country": { "ru": "США", "en": "USA" },
+      "foundedYear": 1903,
+      "models": [
+        {
+          "id": "ford_mustang",
+          "name": "Mustang",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2018_Ford_Mustang_5.0_coupe.jpg/1280px-2018_Ford_Mustang_5.0_coupe.jpg",
+          "summary": {
+            "ru": "Легендарный американский пони-кар с моторами V8 (с 1964 года)",
+            "en": "Iconic American V8 pony car (since 1964)"
+          },
+          "generations": [
+            {
+              "id": "ford_mustang_s197",
+              "name": "V / S197 (2005–2014)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ford_Mustang_Shelby_GT_500.jpg",
+              "summary": {
+                "ru": "Возвращение к ретро-классике 1960-х и компрессорный Shelby GT500",
+                "en": "Retro 1960s-inspired styling and supercharged Shelby GT500"
+              },
+              "variants": [
+                {
+                  "id": "ford_mustang_s197_coupe",
+                  "bodyType": { "ru": "Купе (GT / Shelby GT500)", "en": "Coupe (GT / Shelby GT500)" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ford_Mustang_Shelby_GT_500.jpg",
+                  "details": {
+                    "ru": "Классический неразрезной задний мост, мускулистый ретро-дизайн и мощнейшие моторы V8.",
+                    "en": "Muscular retro proportions, live rear axle, and thunderous modular/Coyote V8 power."
+                  },
+                  "engines": ["4.6L V8 GT (300 л.с.)", "5.0L V8 Coyote (420 л.с.)", "5.4L/5.8L Supercharged GT500 (500–662 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "performance_white", "name": { "ru": "Performance White", "en": "Performance White" }, "hex": "#F1F3F2" },
+                    { "id": "race_red", "name": { "ru": "Race Red", "en": "Race Red" }, "hex": "#C21E24" },
+                    { "id": "grabber_blue", "name": { "ru": "Grabber Blue", "en": "Grabber Blue" }, "hex": "#2878B8" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ford_mustang_s550",
+              "name": "VI / S550 (2015–2023)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2018_Ford_Mustang_5.0_coupe.jpg/1280px-2018_Ford_Mustang_5.0_coupe.jpg",
+              "summary": {
+                "ru": "Независимая задняя подвеска, атмосферный 5.0 Coyote и 760-сильный GT500",
+                "en": "Independent rear suspension, 5.0L Coyote V8, and 760 hp Shelby GT500"
+              },
+              "variants": [
+                {
+                  "id": "ford_mustang_s550_coupe",
+                  "bodyType": { "ru": "Купе / Фастбэк", "en": "Fastback Coupe" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2018_Ford_Mustang_5.0_coupe.jpg/1280px-2018_Ford_Mustang_5.0_coupe.jpg",
+                  "details": {
+                    "ru": "Первый глобальный Mustang с независимой задней подвеской, отличный и для трека, и для путешествий.",
+                    "en": "First global Mustang featuring independent rear suspension for real cornering poise."
+                  },
+                  "engines": ["2.3L EcoBoost (310 л.с.)", "5.0L V8 Coyote GT (460 л.с.)", "5.2L Supercharged GT500 (760 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "kona_blue", "name": { "ru": "Kona Blue", "en": "Kona Blue" }, "hex": "#1B3B6F" },
+                    { "id": "oxford_white", "name": { "ru": "Oxford White", "en": "Oxford White" }, "hex": "#EFEFEF" },
+                    { "id": "shadow_black", "name": { "ru": "Shadow Black", "en": "Shadow Black" }, "hex": "#16181A" },
+                    { "id": "twister_orange", "name": { "ru": "Twister Orange", "en": "Twister Orange" }, "hex": "#C84B1D", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2021_Ford_Mustang_Shelby_GT500_%28S550%29_Front_%28Bahrain%29.jpg" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ford_focus",
+          "name": "Focus RS",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ford_Focus_RS_Mk_III_2015_001.jpg",
+          "summary": {
+            "ru": "Безумные заряженные версии популярного хэтчбека (2002–2018)",
+            "en": "Hardcore RS rally-bred hot hatchbacks (2002–2018)"
+          },
+          "generations": [
+            {
+              "id": "ford_focus_rs_mk2",
+              "name": "Mk II RS (2009–2010)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ford_Focus_RS_Mk_II_bleu_metallise_vue_de_face.jpg",
+              "summary": {
+                "ru": "Рядный 5-цилиндровый турбомотор 2.5 (305 л.с.) и звук как у раллийной группы B",
+                "en": "2.5L 5-cylinder turbo (305 hp) with intoxicating five-pot soundtrack"
+              },
+              "variants": [
+                {
+                  "id": "ford_focus_rs_mk2_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ford_Focus_RS_Mk_II_bleu_metallise_vue_de_face.jpg",
+                  "details": {
+                    "ru": "Специальная передняя подвеска RevoKnuckle и дифференциал Quaife, справившиеся с 305 л.с. на передней оси.",
+                    "en": "RevoKnuckle front suspension and Quaife LSD taming 305 hp through the front wheels."
+                  },
+                  "engines": ["2.5L Turbo I5 Duratec RS (305 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний + Quaife LSD", "en": "FWD + Quaife LSD" }],
+                  "colors": [
+                    { "id": "ultimate_green", "name": { "ru": "Ultimate Green", "en": "Ultimate Green" }, "hex": "#5DA82E" },
+                    { "id": "performance_blue", "name": { "ru": "Performance Blue", "en": "Performance Blue" }, "hex": "#1B468A" },
+                    { "id": "frozen_white", "name": { "ru": "Frozen White", "en": "Frozen White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ford_focus_rs_mk3",
+              "name": "Mk III RS (2016–2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ford_Focus_RS_Mk_III_2015_001.jpg",
+              "summary": {
+                "ru": "Полный привод с режимом Drift Mode и турбомотор 2.3 EcoBoost (350 л.с.)",
+                "en": "Torque-vectoring AWD with Drift Mode and 350 hp 2.3L EcoBoost"
+              },
+              "variants": [
+                {
+                  "id": "ford_focus_rs_mk3_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ford_Focus_RS_Mk_III_2015_001.jpg",
+                  "details": {
+                    "ru": "Уникальная задняя муфта GKN Twinster, передающая до 70% тяги назад и на внешнее колесо в повороте.",
+                    "en": "GKN Twinster rear drive unit capable of sending torque to the outside rear wheel for drift fun."
+                  },
+                  "engines": ["2.3L EcoBoost I4 (350 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный (Drift Mode)", "en": "AWD (Drift Mode)" }],
+                  "colors": [
+                    { "id": "nitrous_blue", "name": { "ru": "Nitrous Blue", "en": "Nitrous Blue" }, "hex": "#2878C0" },
+                    { "id": "stealth_grey", "name": { "ru": "Stealth Grey", "en": "Stealth Grey" }, "hex": "#5E6468" },
+                    { "id": "shadow_black", "name": { "ru": "Shadow Black", "en": "Shadow Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ford_f150_raptor",
+          "name": "F-150 Raptor",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2021_Ford_F-150_Raptor%2C_front.jpg",
+          "summary": {
+            "ru": "Культовый пустынный баха-пикап с длинноходной подвеской Fox (с 2010)",
+            "en": "Desert-running Baja pickup with long-travel Fox suspension (since 2010)"
+          },
+          "generations": [
+            {
+              "id": "ford_raptor_gen3",
+              "name": "Gen 2 / Gen 3 (с 2017)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2021_Ford_F-150_Raptor%2C_front.jpg",
+              "summary": {
+                "ru": "Алюминиевый кузов, амортизаторы Fox Live Valve и версии 3.5 EcoBoost / V8 Raptor R",
+                "en": "Aluminum body, Fox Live Valve shocks, 3.5L EcoBoost or 700+ hp V8 Raptor R"
+              },
+              "variants": [
+                {
+                  "id": "ford_raptor_crew",
+                  "bodyType": { "ru": "Пикап", "en": "Pickup" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2021_Ford_F-150_Raptor%2C_front.jpg",
+                  "details": {
+                    "ru": "Способен глотать ямы и барханы на высокой скорости благодаря длинноходной подвеске и 35/37-дюймовым шинам.",
+                    "en": "Built to soak up desert whoops at speed on 35- or 37-inch tires."
+                  },
+                  "engines": ["3.5L Twin-Turbo V6 EcoBoost (450 л.с.)", "5.2L Supercharged V8 Raptor R (720 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4x4", "en": "4WD" }],
+                  "colors": [
+                    { "id": "code_orange", "name": { "ru": "Code Orange", "en": "Code Orange" }, "hex": "#C84B1D" },
+                    { "id": "oxford_white", "name": { "ru": "Oxford White", "en": "Oxford White" }, "hex": "#EFEFEF" },
+                    { "id": "velocity_blue", "name": { "ru": "Velocity Blue", "en": "Velocity Blue" }, "hex": "#1B5EA8", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ford_F-150_Raptor_SVT_-_blue_front.jpg" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ford_gt",
+          "name": "GT",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/SC06_2005_Ford_GT.jpg",
+          "summary": {
+            "ru": "Американский среднемоторный суперкар — наследник легендарного GT40",
+            "en": "Mid-engine American supercar paying homage to the Le Mans GT40"
+          },
+          "generations": [
+            {
+              "id": "ford_gt_2005",
+              "name": "I поколение (2004–2006)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/SC06_2005_Ford_GT.jpg",
+              "summary": {
+                "ru": "Компрессорный 5.4 V8, 6-ступенчатая механика и дизайн в стиле классического GT40",
+                "en": "Supercharged 5.4L V8, 6-speed manual, and faithful GT40 silhouette"
+              },
+              "variants": [
+                {
+                  "id": "ford_gt_2005_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/SC06_2005_Ford_GT.jpg",
+                  "details": {
+                    "ru": "Один из самых харизматичных аналоговых суперкаров 2000-х с дверями, заходящими на крышу.",
+                    "en": "Analog 2000s supercar icon featuring GT40-style roof-cutout doors."
+                  },
+                  "engines": ["5.4L Supercharged V8 (550 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "midnight_blue", "name": { "ru": "Midnight Blue", "en": "Midnight Blue" }, "hex": "#1B335E" },
+                    { "id": "mark_iv_red", "name": { "ru": "Mark IV Red", "en": "Mark IV Red" }, "hex": "#B51E24", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2005_Ford_GT_pic2.JPG" },
+                    { "id": "centennial_white", "name": { "ru": "Centennial White", "en": "Centennial White" }, "hex": "#F1F3F2" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "country": { "ru": "Италия", "en": "Italy" },
+      "foundedYear": 1963,
+      "models": [
+        {
+          "id": "lamborghini_countach",
+          "name": "Countach",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/1981_Lamborghini_Countach_LP400S_%28S2%29_front.jpg",
+          "summary": {
+            "ru": "Клиновидная икона 70–80-х годов, созданная Марчелло Гандини (1974–1990)",
+            "en": "Wedge-shaped 70s–80s poster icon designed by Marcello Gandini (1974–1990)"
+          },
+          "generations": [
+            {
+              "id": "lamborghini_countach_classic",
+              "name": "LP400 / LP5000 (1974–1990)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/1981_Lamborghini_Countach_LP400S_%28S2%29_front.jpg",
+              "summary": {
+                "ru": "Двери-ножницы, продольный V12 за спиной и космический силуэт",
+                "en": "Scissor doors, longitudinal V12, and dramatic wedge silhouette"
+              },
+              "variants": [
+                {
+                  "id": "lamborghini_countach_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/1981_Lamborghini_Countach_LP400S_%28S2%29_front.jpg",
+                  "details": {
+                    "ru": "Автомобиль, украшавший постеры на стенах миллионов людей, и родоначальник фирменного стиля всех флагманских V12 Lamborghini.",
+                    "en": "The ultimate bedroom-poster supercar that defined every flagship V12 Lamborghini after it."
+                  },
+                  "engines": ["4.0L V12 (375 л.с.)", "5.2L V12 Quattrovalvole (455 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "bianco_polo", "name": { "ru": "Bianco Polo", "en": "Bianco Polo" }, "hex": "#EFEFEF" },
+                    { "id": "rosso_siviglia", "name": { "ru": "Rosso Siviglia", "en": "Rosso Siviglia" }, "hex": "#C21E24" },
+                    { "id": "nero_tenebre", "name": { "ru": "Nero", "en": "Nero" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lamborghini_countach_lpi",
+              "name": "LPI 800-4 (2021–2022)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Lamborghini_Countach_LPI_800-4_front.jpg",
+              "summary": {
+                "ru": "Современный лимитированный трибьют на 112 машин с гибридным V12 (814 л.с.)",
+                "en": "Limited 112-unit modern tribute powered by an 814 hp hybrid V12"
+              },
+              "variants": [
+                {
+                  "id": "lamborghini_countach_lpi_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Lamborghini_Countach_LPI_800-4_front.jpg",
+                  "details": {
+                    "ru": "Атмосферный V12 объёмом 6.5 литров с суперконденсатором в паре с классическими формами 70-х.",
+                    "en": "6.5L NA V12 + supercapacitor hybrid wrapped in a clean homage to the 1971 LP500."
+                  },
+                  "engines": ["6.5L V12 + Hybrid (814 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "bianco_siderale", "name": { "ru": "Bianco Siderale", "en": "Bianco Siderale" }, "hex": "#F1F3F2" },
+                    { "id": "giallo_countach", "name": { "ru": "Giallo Countach", "en": "Giallo Countach" }, "hex": "#DFBF26" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lamborghini_aventador",
+          "name": "Aventador",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2018_Lamborghini_Aventador_LP740-4_S_6.5_Front.jpg",
+          "summary": {
+            "ru": "Флагман с атмосферным 6.5 V12 и карбоновым монококом (2011–2022)",
+            "en": "Flagship V12 supercar with carbon-fiber monocoque (2011–2022)"
+          },
+          "generations": [
+            {
+              "id": "lamborghini_aventador_gen1",
+              "name": "LP700-4 / S / SVJ (2011–2022)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2018_Lamborghini_Aventador_LP740-4_S_6.5_Front.jpg",
+              "summary": {
+                "ru": "Огненное шоу из выхлопа, двери-ножницы и 700–780 л.с.",
+                "en": "Fire-breathing 6.5L V12, scissor doors, and 700–780 hp"
+              },
+              "variants": [
+                {
+                  "id": "lamborghini_aventador_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2018_Lamborghini_Aventador_LP740-4_S_6.5_Front.jpg",
+                  "details": {
+                    "ru": "Один из последних чистых атмосферных V12 в истории марки, способный раскручиваться до 8500 об/мин.",
+                    "en": "One of the last pure naturally aspirated Lamborghini V12 flagships."
+                  },
+                  "engines": ["6.5L V12 LP700-4 (700 л.с.)", "6.5L V12 S (740 л.с.)", "6.5L V12 SVJ (770 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "arancio_argos", "name": { "ru": "Arancio Argos", "en": "Arancio Argos" }, "hex": "#C84B1D" },
+                    { "id": "giallo_orion", "name": { "ru": "Giallo Orion", "en": "Giallo Orion" }, "hex": "#DFB822" },
+                    { "id": "bianco_isis", "name": { "ru": "Bianco Isis", "en": "Bianco Isis" }, "hex": "#F1F3F2", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Front.jpg" },
+                    { "id": "nero_nemesis", "name": { "ru": "Nero Nemesis", "en": "Nero Nemesis" }, "hex": "#1B1D1F" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lamborghini_huracan",
+          "name": "Huracan",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lamborghini_Hurac%C3%A1n_LP610-4_Coup%C3%A9_%28ABA-ZFCSJ%29_front.jpg",
+          "summary": {
+            "ru": "Самый популярный суперкар марки с атмосферным 5.2 V10 (2014–2024)",
+            "en": "Lamborghini's acclaimed 5.2L V10 supercar (2014–2024)"
+          },
+          "generations": [
+            {
+              "id": "lamborghini_huracan_gen1",
+              "name": "LP610-4 / EVO / STO (2014–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lamborghini_Hurac%C3%A1n_LP610-4_Coup%C3%A9_%28ABA-ZFCSJ%29_front.jpg",
+              "summary": {
+                "ru": "Голосистый 5.2 V10, мгновенный 7-ступенчатый робот и трековая версия STO",
+                "en": "Screaming 5.2L V10, 7-speed dual-clutch, and track-bred STO"
+              },
+              "variants": [
+                {
+                  "id": "lamborghini_huracan_coupe",
+                  "bodyType": { "ru": "Купе", "en": "Coupe" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lamborghini_Hurac%C3%A1n_LP610-4_Coup%C3%A9_%28ABA-ZFCSJ%29_front.jpg",
+                  "details": {
+                    "ru": "Атмосферный десяток цилиндров, доступный с полным или задним приводом, а также трековой версией Performante / STO.",
+                    "en": "Naturally aspirated V10 excitement offered in AWD, RWD, and hardcore STO variants."
+                  },
+                  "engines": ["5.2L NA V10 LP610-4 (610 л.с.)", "5.2L NA V10 Performante / STO (640 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }, { "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "giallo_midas", "name": { "ru": "Giallo Midas", "en": "Giallo Midas" }, "hex": "#E0B91E" },
+                    { "id": "blu_laufey", "name": { "ru": "Blu Laufey", "en": "Blu Laufey" }, "hex": "#1B6BB0", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2022_Lamborghini_Huracan_STO_Front.jpg" },
+                    { "id": "verde_mantis", "name": { "ru": "Verde Mantis", "en": "Verde Mantis" }, "hex": "#5DA82E" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lamborghini_urus",
+          "name": "Urus",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg",
+          "summary": {
+            "ru": "Первый массовый супер-кроссовер Lamborghini (с 2018 года)",
+            "en": "Lamborghini's high-performance Super SUV (since 2018)"
+          },
+          "generations": [
+            {
+              "id": "lamborghini_urus_gen1",
+              "name": "Urus / Performante / SE (с 2018)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg",
+              "summary": {
+                "ru": "4.0 V8 би-турбо (650–800 л.с.), керамические тормоза и разгон до 100 км/ч за 3.3–3.6 с",
+                "en": "4.0L twin-turbo V8 (650–800 hp), carbon-ceramic brakes, and supercar pace"
+              },
+              "variants": [
+                {
+                  "id": "lamborghini_urus_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg",
+                  "details": {
+                    "ru": "Самая продаваемая модель за всю историю Lamborghini, сочетающая суперкаровскую динамику и 5-местный салон.",
+                    "en": "Best-selling Lamborghini ever, blending supercar acceleration with 5-seat usability."
+                  },
+                  "engines": ["4.0L Twin-Turbo V8 (650 л.с.)", "4.0L V8 Performante (666 л.с.)", "4.0L V8 SE PHEV (800 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный", "en": "AWD" }],
+                  "colors": [
+                    { "id": "giallo_auge", "name": { "ru": "Giallo Auge", "en": "Giallo Auge" }, "hex": "#DEC022" },
+                    { "id": "rosso_efesto", "name": { "ru": "Rosso Efesto", "en": "Rosso Efesto" }, "hex": "#9E1622", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/2021_Lamborghini_Urus_in_Rosso_Efesto%2C_front_right.jpg" },
+                    { "id": "nero_helene", "name": { "ru": "Nero Helene", "en": "Nero Helene" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "country": { "ru": "Франция", "en": "France" },
+      "foundedYear": 1899,
+      "models": [
+        {
+          "id": "renault_megane_rs",
+          "name": "Megane RS",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg/1280px-Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg",
+          "summary": {
+            "ru": "Один из лучших переднеприводных хот-хэтчей в истории Нюрбургринга",
+            "en": "Multi-time Nurburgring record-setting FWD hot hatch icon"
+          },
+          "generations": [
+            {
+              "id": "renault_megane_rs_3",
+              "name": "III / 250-275 Trophy (2009–2016)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg/1280px-Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg",
+              "summary": {
+                "ru": "Шасси Cup, поворотные кулаки PerfoHub и механика с самоблоком",
+                "en": "Cup chassis, PerfoHub front suspension, and mechanical limited-slip diff"
+              },
+              "variants": [
+                {
+                  "id": "renault_megane_rs_3_coupe",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Coupe" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg/1280px-Renault_Megane_RS_front_-_Tokyo_Auto_Salon_2011.jpg",
+                  "details": {
+                    "ru": "Эталонное трековое шасси от подразделения Renault Sport с титановым выхлопом Akrapovic на версии Trophy.",
+                    "en": "Benchmark Renault Sport chassis available with Ohlins dampers and Akrapovic titanium exhaust."
+                  },
+                  "engines": ["2.0L Turbo F4Rt (250–275 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний + LSD", "en": "FWD + LSD" }],
+                  "colors": [
+                    { "id": "sirius_yellow", "name": { "ru": "Liquid Yellow (Jaune Sirius)", "en": "Liquid Yellow" }, "hex": "#E0B91E" },
+                    { "id": "glacier_white", "name": { "ru": "Glacier White", "en": "Glacier White" }, "hex": "#EFEFEF" },
+                    { "id": "etoile_black", "name": { "ru": "Etoile Black", "en": "Etoile Black" }, "hex": "#16181A" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "renault_megane_rs_4",
+              "name": "IV / 280-300 Trophy (2018–2023)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2019_Renault_Megane_R.S._300_Trophy_1.8_Front.jpg",
+              "summary": {
+                "ru": "Система 4Control с подруливающей задней осью и 1.8 турбо (300 л.с.)",
+                "en": "4Control four-wheel steering paired with a 300 hp 1.8L turbo engine"
+              },
+              "variants": [
+                {
+                  "id": "renault_megane_rs_4_hatch",
+                  "bodyType": { "ru": "Хэтчбек 5-дв.", "en": "5-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2019_Renault_Megane_R.S._300_Trophy_1.8_Front.jpg",
+                  "details": {
+                    "ru": "Финальный Megane RS перед переходом Renault Sport в бренд Alpine.",
+                    "en": "Final Megane RS generation before Renault Sport transitioned into Alpine."
+                  },
+                  "engines": ["1.8L Turbo M5Pt (280–300 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний (4Control)", "en": "FWD (4Control)" }],
+                  "colors": [
+                    { "id": "tonic_orange", "name": { "ru": "Tonic Orange", "en": "Tonic Orange" }, "hex": "#D4561E" },
+                    { "id": "liquid_yellow", "name": { "ru": "Liquid Yellow", "en": "Liquid Yellow" }, "hex": "#E0B91E" },
+                    { "id": "pearl_white", "name": { "ru": "Pearl White", "en": "Pearl White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "renault_clio_v6",
+          "name": "Clio V6",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Renault_Sport_Clio_V6.jpg",
+          "summary": {
+            "ru": "Безумный среднемоторный компакт с 3.0 V6 вместо задних сидений (2001–2005)",
+            "en": "Wild mid-engine hot hatch stuffing a 3.0L V6 behind the front seats (2001–2005)"
+          },
+          "generations": [
+            {
+              "id": "renault_clio_v6_ph2",
+              "name": "Phase 1 / Phase 2 (2001–2005)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Renault_Sport_Clio_V6.jpg",
+              "summary": {
+                "ru": "Задний привод, расширенный на 17 см кузов и мотор V6 в центре базы",
+                "en": "Rear-wheel drive, heavily widened bodywork, and mid-mounted V6"
+              },
+              "variants": [
+                {
+                  "id": "renault_clio_v6_hatch",
+                  "bodyType": { "ru": "Хэтчбек 3-дв.", "en": "3-door Hatchback" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Renault_Sport_Clio_V6.jpg",
+                  "details": {
+                    "ru": "Самый сумасшедший серийный хот-хэтч 2000-х, собиравшийся вручную на заводе Alpine в Дьепе.",
+                    "en": "Wildest production hot hatch of the 2000s, hand-built by Alpine in Dieppe."
+                  },
+                  "engines": ["3.0L V6 ES9J4S (230–255 л.с.)"],
+                  "drivetrains": [{ "ru": "Задний", "en": "RWD" }],
+                  "colors": [
+                    { "id": "iliad_blue", "name": { "ru": "Iliad Blue", "en": "Iliad Blue" }, "hex": "#1B4E96" },
+                    { "id": "iceberg_silver", "name": { "ru": "Iceberg Silver", "en": "Iceberg Silver" }, "hex": "#BDC2C6" },
+                    { "id": "mars_red", "name": { "ru": "Mars Red", "en": "Mars Red" }, "hex": "#B52424" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "renault_logan",
+          "name": "Logan",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dacia_Logan_Facelift_front_-_PSM_2009.jpg",
+          "summary": {
+            "ru": "Народный символ неубиваемой подвески и простоты (с 2004 года)",
+            "en": "Beloved budget sedan famous for indestructible suspension (since 2004)"
+          },
+          "generations": [
+            {
+              "id": "renault_logan_1",
+              "name": "I поколение (2004–2015)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dacia_Logan_Facelift_front_-_PSM_2009.jpg",
+              "summary": {
+                "ru": "Легендарные моторы K7M/K4M и феноменальная всеядность подвески",
+                "en": "Proven K7M/K4M engines and famously tough suspension"
+              },
+              "variants": [
+                {
+                  "id": "renault_logan_1_sedan",
+                  "bodyType": { "ru": "Седан", "en": "Sedan" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dacia_Logan_Facelift_front_-_PSM_2009.jpg",
+                  "details": {
+                    "ru": "Эталон бюджетного трудяги с багажником 510 литров и ресурсом моторов далеко за 400 тыс. км.",
+                    "en": "Workhorse budget sedan with a 510L trunk and engines built for huge mileage."
+                  },
+                  "engines": ["1.4L I4 K7J (75 л.с.)", "1.6L 8V K7M (84 л.с.)", "1.6L 16V K4M (102 л.с.)"],
+                  "drivetrains": [{ "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "silver", "name": { "ru": "Светлый базальт", "en": "Platinum Silver" }, "hex": "#BDC2C6" },
+                    { "id": "black", "name": { "ru": "Чёрная жемчужина", "en": "Black Pearl" }, "hex": "#17181A" },
+                    { "id": "blue", "name": { "ru": "Синий минерал", "en": "Mineral Blue" }, "hex": "#2B4A6F" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "renault_duster",
+          "name": "Duster",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dacia_Duster_Mk2_%28facelift%29_-_Front_View.jpg",
+          "summary": {
+            "ru": "Доступный полноприводный кроссовер с серьёзной геометрией (с 2010 года)",
+            "en": "Affordable 4WD crossover famed for serious off-road geometry (since 2010)"
+          },
+          "generations": [
+            {
+              "id": "renault_duster_1",
+              "name": "I поколение (2010–2021)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dacia_Duster_1.5_dCi_front_20100928.jpg",
+              "summary": {
+                "ru": "Короткая первая передача вместо понижайки и клиренс 210 мм",
+                "en": "Ultra-short 1st gear crawler ratio and 210 mm ground clearance"
+              },
+              "variants": [
+                {
+                  "id": "renault_duster_1_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dacia_Duster_1.5_dCi_front_20100928.jpg",
+                  "details": {
+                    "ru": "Малый вес, муфта от Nissan X-Trail и тяговитый дизель 1.5 dCi либо бензиновый 2.0 F4R.",
+                    "en": "Low curb weight, Nissan-sourced 4WD coupling, and tough 1.5 dCi or 2.0L engines."
+                  },
+                  "engines": ["1.6L I4 (114 л.с.)", "2.0L I4 F4R (143 л.с.)", "1.5L Diesel dCi (109 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4WD", "en": "AWD / 4WD" }, { "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "brown", "name": { "ru": "Орех (коричневый)", "en": "Hazel Brown" }, "hex": "#5E493C" },
+                    { "id": "khaki", "name": { "ru": "Хаки", "en": "Khaki Green" }, "hex": "#4E5B45" },
+                    { "id": "white", "name": { "ru": "Белый лёд", "en": "Glacier White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "renault_duster_2",
+              "name": "II поколение (2017–2024)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dacia_Duster_Mk2_%28facelift%29_-_Front_View.jpg",
+              "summary": {
+                "ru": "Улучшенный салон, шумоизоляция и турбомотор 1.3 TCe",
+                "en": "Upgraded cabin refinement and punchy 1.3L TCe turbo engine"
+              },
+              "variants": [
+                {
+                  "id": "renault_duster_2_suv",
+                  "bodyType": { "ru": "Кроссовер", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dacia_Duster_Mk2_%28facelift%29_-_Front_View.jpg",
+                  "details": {
+                    "ru": "Сохранил выдающуюся проходимость первого поколения, добавив современный интерьер и турбомотор совместной разработки с Mercedes.",
+                    "en": "Retains first-gen trail capability while adding a refined cabin and 1.3L turbo option."
+                  },
+                  "engines": ["1.3L Turbo TCe (150 л.с.)", "2.0L I4 (143 л.с.)", "1.5L Diesel dCi (109 л.с.)"],
+                  "drivetrains": [{ "ru": "Полный 4WD", "en": "AWD / 4WD" }, { "ru": "Передний", "en": "FWD" }],
+                  "colors": [
+                    { "id": "atacama_orange", "name": { "ru": "Atacama Orange", "en": "Atacama Orange" }, "hex": "#C85B24" },
+                    { "id": "slate_grey", "name": { "ru": "Серый металлик", "en": "Comet Grey" }, "hex": "#62686E" },
+                    { "id": "white", "name": { "ru": "Белый", "en": "White" }, "hex": "#EFEFEF" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uaz",
+      "name": "UAZ",
+      "country": { "ru": "Россия", "en": "Russia" },
+      "foundedYear": 1941,
+      "models": [
+        {
+          "id": "uaz_patriot",
+          "name": "Patriot",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/UAZ_Patriot.jpg",
+          "summary": {
+            "ru": "Крупный российский рамный внедорожник на неразрезных мостах (с 2005)",
+            "en": "Full-size Russian ladder-frame 4x4 on solid axles (since 2005)"
+          },
+          "generations": [
+            {
+              "id": "uaz_patriot_3163",
+              "name": "УАЗ-3163 (с 2005)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/UAZ_Patriot.jpg",
+              "summary": {
+                "ru": "Неразрезные мосты «Спайсер», просторный салон и большой багажник",
+                "en": "Spicer solid axles, huge interior space, and low-range 4x4"
+              },
+              "variants": [
+                {
+                  "id": "uaz_patriot_suv",
+                  "bodyType": { "ru": "Внедорожник", "en": "SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/UAZ_Patriot.jpg",
+                  "details": {
+                    "ru": "Честная рамная конструкция, понижающая передача и огромный запас пространства для экспедиций.",
+                    "en": "Authentic ladder-frame chassis with low-range transfer case built for rugged expeditions."
+                  },
+                  "engines": ["2.7L I4 ЗМЗ-409 (135 л.с.)", "2.7L I4 ЗМЗ Про (150 л.с.)"],
+                  "drivetrains": [{ "ru": "Подключаемый полный (Part-Time)", "en": "Part-Time 4WD" }],
+                  "colors": [
+                    { "id": "dark_green", "name": { "ru": "Тёмно-зелёный", "en": "Dark Green" }, "hex": "#1F3B2C" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "silver", "name": { "ru": "Серебристый", "en": "Silver" }, "hex": "#B7BCC0" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uaz_hunter",
+          "name": "Hunter (469)",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/UAZ-469.jpg",
+          "summary": {
+            "ru": "Культовый армейский и экспедиционный вездеход (с 1972 года)",
+            "en": "Iconic utilitarian Soviet and Russian off-roader (since 1972)"
+          },
+          "generations": [
+            {
+              "id": "uaz_469_hunter",
+              "name": "469 / Hunter (с 1972)",
+              "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/UAZ-469.jpg",
+              "summary": {
+                "ru": "Неубиваемая классика бездорожья на зависимых мостах",
+                "en": "Timeless solid-axle off-road workhorse"
+              },
+              "variants": [
+                {
+                  "id": "uaz_hunter_suv",
+                  "bodyType": { "ru": "Внедорожник 5-дв.", "en": "5-door SUV" },
+                  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/UAZ-469.jpg",
+                  "details": {
+                    "ru": "Минималистичный салон, который можно мыть из шланга, короткие свесы и легендарная проходимость в грязи и лесах.",
+                    "en": "Wash-out minimalist cabin, minimal overhangs, and unstoppable mud capability."
+                  },
+                  "engines": ["2.4L Карбюратор (75 л.с.)", "2.7L I4 ЗМЗ-409 (112–135 л.с.)"],
+                  "drivetrains": [{ "ru": "Подключаемый полный 4x4", "en": "Part-Time 4WD" }],
+                  "colors": [
+                    { "id": "protective_green", "name": { "ru": "Защитный зелёный", "en": "Military Green" }, "hex": "#3B4A32" },
+                    { "id": "black", "name": { "ru": "Чёрный", "en": "Black" }, "hex": "#16181A" },
+                    { "id": "brown_grey", "name": { "ru": "Хаки", "en": "Khaki" }, "hex": "#5E5D46" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uaz_bukhanka",
+          "name": "Bukhanka (452 / 2206)",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg/960px-Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg",
+          "summary": {
+            "ru": "Нестареющий полноприводный микроавтобус и фургон СГР (с 1965 года)",
+            "en": "Unchanged 4x4 cab-over off-road van and minibus (since 1965)"
+          },
+          "generations": [
+            {
+              "id": "uaz_452_gen1",
+              "name": "УАЗ-452 / 2206 (с 1965)",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg/960px-Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg",
+              "summary": {
+                "ru": "«Буханка» — уникальный полноприводный дом на колёсах для тайги и гор",
+                "en": "Beloved 'Loaf' — unstoppable 4WD expedition van"
+              },
+              "variants": [
+                {
+                  "id": "uaz_452_van",
+                  "bodyType": { "ru": "Фургон / Микроавтобус", "en": "Van / Minibus" },
+                  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg/960px-Uljanowski_Awtomobilny_Sawod_452_%28front%29.jpg",
+                  "details": {
+                    "ru": "Выпускается более полувека практически в неизменном виде, проезжает по полному бездорожью с целой бригадой или экспедицией на борту.",
+                    "en": "In production for over half a century, carrying crews across extreme terrain."
+                  },
+                  "engines": ["2.4L I4 (75 л.с.)", "2.7L I4 ЗМЗ-40911 (112 л.с.)"],
+                  "drivetrains": [{ "ru": "Подключаемый полный 4x4", "en": "Part-Time 4WD" }],
+                  "colors": [
+                    { "id": "grey_green", "name": { "ru": "Защитный / Белая ночь", "en": "Olive Grey" }, "hex": "#626E62" },
+                    { "id": "beige", "name": { "ru": "Светло-бежевый", "en": "Beige" }, "hex": "#C8B99B" },
+                    { "id": "orange_expedition", "name": { "ru": "Оранжевый (Экспедиция)", "en": "Expedition Orange" }, "hex": "#C8561F" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

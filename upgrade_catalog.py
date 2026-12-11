@@ -328,7 +328,7 @@ def main():
                     "details": {"ru": d_ru, "en": d_en},
                     "engines": engines,
                     "drivetrains": [{"ru": dr, "en": de} for dr, de in drives],
-                    "colors": [{"id": cid, "name": {"ru": cn, "en": cn}, "hex": chex} for cid, cn, chex in cols]
+                    "colors": [{"id": c[0], "name": {"ru": c[1], "en": c[2] if len(c) == 4 else c[1]}, "hex": c[-1]} for c in cols]
                 }]
             }]
         })

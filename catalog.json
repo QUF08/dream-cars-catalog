@@ -1151,7 +1151,8 @@
                         "ru": "Obsidian Black",
                         "en": "Obsidian Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/byd/byd_u8l_suv_obsidian_black_0adadcf5.webp"
                     },
                     {
                       "id": "dragon_stone_green",
@@ -1159,7 +1160,8 @@
                         "ru": "Dragon Stone Green",
                         "en": "Dragon Stone Green"
                       },
-                      "hex": "#284B43"
+                      "hex": "#284B43",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/byd/byd_u8l_suv_dragon_stone_green_a999f081.webp"
                     },
                     {
                       "id": "moonlight_silver",
@@ -1167,7 +1169,8 @@
                         "ru": "Moonlight Silver",
                         "en": "Moonlight Silver"
                       },
-                      "hex": "#B7BCC0"
+                      "hex": "#B7BCC0",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/byd/byd_u8l_suv_moonlight_silver_8494ea99.webp"
                     }
                   ]
                 }
@@ -2337,7 +2340,8 @@
                         "ru": "Голубая Адриатика",
                         "en": "Adriatic Blue"
                       },
-                      "hex": "#4E82A8"
+                      "hex": "#4E82A8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2101_sedan_sky_blue_72b37ef2.webp"
                     },
                     {
                       "id": "cherry_red",
@@ -2345,7 +2349,8 @@
                         "ru": "Вишня",
                         "en": "Cherry Red"
                       },
-                      "hex": "#7D2126"
+                      "hex": "#7D2126",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2101_sedan_cherry_red_93ecf68c.webp"
                     },
                     {
                       "id": "beige",
@@ -2353,7 +2358,8 @@
                         "ru": "Бежевый",
                         "en": "Beige"
                       },
-                      "hex": "#CFC19F"
+                      "hex": "#CFC19F",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2101_sedan_beige_9d3c8c7f.webp"
                     },
                     {
                       "id": "white",
@@ -2361,7 +2367,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2101_sedan_white_b202c080.webp"
                     }
                   ]
                 }
@@ -2434,7 +2441,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2102_wagon_white_b891edb4.webp"
                     }
                   ]
                 }
@@ -2488,7 +2496,8 @@
                         "ru": "Светло-бежевый",
                         "en": "Cream"
                       },
-                      "hex": "#DCD2B2"
+                      "hex": "#DCD2B2",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2103_sedan_cream_ea7fa8e8.webp"
                     },
                     {
                       "id": "dark_blue",
@@ -2496,7 +2505,8 @@
                         "ru": "Синий",
                         "en": "Blue"
                       },
-                      "hex": "#1B468A"
+                      "hex": "#1B468A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2103_sedan_dark_blue_dd2e15d4.webp"
                     },
                     {
                       "id": "cherry",
@@ -2504,7 +2514,8 @@
                         "ru": "Вишня",
                         "en": "Cherry"
                       },
-                      "hex": "#7D2126"
+                      "hex": "#7D2126",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2103_sedan_cherry_b41c6338.webp"
                     }
                   ]
                 }
@@ -2577,7 +2588,8 @@
                         "ru": "Зелёный сад",
                         "en": "Garden Green"
                       },
-                      "hex": "#264835"
+                      "hex": "#264835",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2104_wagon_green_16ef356c.webp"
                     }
                   ]
                 }
@@ -2632,7 +2644,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2105_sedan_white_39dffe29.webp"
                     },
                     {
                       "id": "beige",
@@ -2640,7 +2653,8 @@
                         "ru": "Бежевый",
                         "en": "Beige"
                       },
-                      "hex": "#CFC19F"
+                      "hex": "#CFC19F",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2105_sedan_beige_a0a913b1.webp"
                     },
                     {
                       "id": "red",
@@ -2648,7 +2662,8 @@
                         "ru": "Красный",
                         "en": "Red"
                       },
-                      "hex": "#9E1E24"
+                      "hex": "#9E1E24",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2105_sedan_red_909ad9d3.webp"
                     }
                   ]
                 }
@@ -2721,7 +2736,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2106_sedan_white_3aa4bc7c.webp"
                     },
                     {
                       "id": "dark_blue",
@@ -2729,7 +2745,8 @@
                         "ru": "Дипломат (тёмно-синий)",
                         "en": "Diplomat Blue"
                       },
-                      "hex": "#1B2E52"
+                      "hex": "#1B2E52",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2106_sedan_dark_blue_c497b30a.webp"
                     }
                   ]
                 }
@@ -2783,7 +2800,8 @@
                         "ru": "Баклажан / Вишня",
                         "en": "Dark Cherry"
                       },
-                      "hex": "#5E1D28"
+                      "hex": "#5E1D28",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2107_sedan_dark_cherry_909ad9d3.webp"
                     },
                     {
                       "id": "murena",
@@ -2791,7 +2809,8 @@
                         "ru": "Мурена",
                         "en": "Murena Blue-Green"
                       },
-                      "hex": "#1B465B"
+                      "hex": "#1B465B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2107_sedan_murena_f43bec57.webp"
                     },
                     {
                       "id": "black",
@@ -2799,7 +2818,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#181A1C"
+                      "hex": "#181A1C",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2107_sedan_black_ad39f578.webp"
                     },
                     {
                       "id": "white",
@@ -2807,7 +2827,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2107_sedan_white_8320e454.webp"
                     }
                   ]
                 }
@@ -2861,7 +2882,8 @@
                         "ru": "Красный",
                         "en": "Red"
                       },
-                      "hex": "#B52424"
+                      "hex": "#B52424",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_oka_hatch_red_742ead0e.webp"
                     },
                     {
                       "id": "white",
@@ -2869,7 +2891,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#ECEEE9"
+                      "hex": "#ECEEE9",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_oka_hatch_white_9922878d.webp"
                     },
                     {
                       "id": "blue",
@@ -2877,7 +2900,8 @@
                         "ru": "Голубой",
                         "en": "Blue"
                       },
-                      "hex": "#4E82A8"
+                      "hex": "#4E82A8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_oka_hatch_blue_38448d15.webp"
                     }
                   ]
                 }
@@ -2933,7 +2957,7 @@
                         "en": "Dark Blue"
                       },
                       "hex": "#1B2E4E",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_red_1e22a67b.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_dark_blue_8b2cc554.webp"
                     },
                     {
                       "id": "sky_blue",
@@ -2942,7 +2966,7 @@
                         "en": "Sky Blue"
                       },
                       "hex": "#5E8EBA",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_short_wing_e6b8b9b8.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_sky_blue_9f4b5bb2.webp"
                     },
                     {
                       "id": "white",
@@ -2951,7 +2975,7 @@
                         "en": "White"
                       },
                       "hex": "#ECEEEB",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_red_151d65ca.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_white_172a5637.webp"
                     },
                     {
                       "id": "black",
@@ -2960,7 +2984,7 @@
                         "en": "Black"
                       },
                       "hex": "#16181A",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_black_34dd1798.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_black_763c5ceb.webp"
                     }
                   ]
                 }
@@ -3005,7 +3029,7 @@
                         "en": "Bright Blue"
                       },
                       "hex": "#1B6BB0",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_white_202_b48bb0af.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_blue_a237640f.webp"
                     },
                     {
                       "id": "cream_white",
@@ -3014,7 +3038,7 @@
                         "en": "Cream White"
                       },
                       "hex": "#DFD7C4",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_silver_c8aa7674.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_cream_white_172a5637.webp"
                     },
                     {
                       "id": "grey_blue",
@@ -3023,7 +3047,7 @@
                         "en": "Steel Blue"
                       },
                       "hex": "#7D90A4",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_5ae64c58.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_grey_blue_7dcffa00.webp"
                     },
                     {
                       "id": "black",
@@ -3032,7 +3056,7 @@
                         "en": "Black"
                       },
                       "hex": "#16181A",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_early_hatch_black_34dd1798.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2108_late_hatch_black_763c5ceb.webp"
                     }
                   ]
                 }
@@ -3114,7 +3138,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2109_hatch_black_6a10a4d4.webp"
                     }
                   ]
                 }
@@ -3186,7 +3211,8 @@
                         "ru": "Серебристый",
                         "en": "Silver"
                       },
-                      "hex": "#BDC2C6"
+                      "hex": "#BDC2C6",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_21099_sedan_silver_e4ab371b.webp"
                     }
                   ]
                 }
@@ -3241,7 +3267,8 @@
                         "ru": "Снежная королева",
                         "en": "Silver"
                       },
-                      "hex": "#C4C9CC"
+                      "hex": "#C4C9CC",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2110_sedan_silver_afaac5c2.webp"
                     },
                     {
                       "id": "emerald",
@@ -3249,7 +3276,8 @@
                         "ru": "Изумруд",
                         "en": "Emerald"
                       },
-                      "hex": "#214A3E"
+                      "hex": "#214A3E",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2110_sedan_emerald_6e03a6b0.webp"
                     },
                     {
                       "id": "black",
@@ -3257,7 +3285,8 @@
                         "ru": "Млечный путь (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#1B1D20"
+                      "hex": "#1B1D20",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2110_sedan_black_fe47baef.webp"
                     }
                   ]
                 },
@@ -3308,7 +3337,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2111_wagon_black_a4d92148.webp"
                     }
                   ]
                 },
@@ -3341,7 +3371,8 @@
                         "ru": "Снежная королева",
                         "en": "Silver"
                       },
-                      "hex": "#C2C7CA"
+                      "hex": "#C2C7CA",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2112_hatch_silver_afaac5c2.webp"
                     },
                     {
                       "id": "blue",
@@ -3349,7 +3380,8 @@
                         "ru": "Синий (Регата)",
                         "en": "Regata Blue"
                       },
-                      "hex": "#1B468A"
+                      "hex": "#1B468A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2112_hatch_blue_c20aa74a.webp"
                     },
                     {
                       "id": "black",
@@ -3357,7 +3389,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2112_hatch_black_fe47baef.webp"
                     }
                   ]
                 }
@@ -3430,7 +3463,8 @@
                         "ru": "Космос (чёрный)",
                         "en": "Cosmos Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2114_hatch_black_cc5e3550.webp"
                     },
                     {
                       "id": "white",
@@ -3438,7 +3472,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#ECEEEB"
+                      "hex": "#ECEEEB",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2114_hatch_white_172a5637.webp"
                     }
                   ]
                 },
@@ -3479,7 +3514,8 @@
                         "ru": "Млечный путь",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2115_sedan_black_cc5e3550.webp"
                     },
                     {
                       "id": "dark_green",
@@ -3487,7 +3523,8 @@
                         "ru": "Тёмно-зелёный",
                         "en": "Dark Green"
                       },
-                      "hex": "#1E3E31"
+                      "hex": "#1E3E31",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2115_sedan_dark_green_a30630dd.webp"
                     }
                   ]
                 },
@@ -3519,7 +3556,8 @@
                         "ru": "Космос (чёрный)",
                         "en": "Cosmos Black"
                       },
-                      "hex": "#141619"
+                      "hex": "#141619",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2113_hatch_cosmos_cc5e3550.webp"
                     },
                     {
                       "id": "quartz",
@@ -3527,7 +3565,8 @@
                         "ru": "Кварц (серый)",
                         "en": "Quartz Grey"
                       },
-                      "hex": "#6F7478"
+                      "hex": "#6F7478",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2113_hatch_quartz_b9607c4a.webp"
                     },
                     {
                       "id": "snow_queen",
@@ -3535,7 +3574,8 @@
                         "ru": "Снежная королева",
                         "en": "Snow Queen Silver"
                       },
-                      "hex": "#D6DADF"
+                      "hex": "#D6DADF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2113_hatch_snow_queen_172a5637.webp"
                     },
                     {
                       "id": "white_cloud",
@@ -3543,7 +3583,8 @@
                         "ru": "Белое облако",
                         "en": "White Cloud"
                       },
-                      "hex": "#F2F4F7"
+                      "hex": "#F2F4F7",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2113_hatch_white_cloud_f930c86b.webp"
                     }
                   ]
                 }
@@ -3615,7 +3656,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#17191B"
+                      "hex": "#17191B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2121_3d_black_4009ab63.webp"
                     }
                   ]
                 },
@@ -3646,7 +3688,8 @@
                         "ru": "Несси (тёмно-зелёный)",
                         "en": "Nessi Dark Green"
                       },
-                      "hex": "#1F3B2C"
+                      "hex": "#1F3B2C",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2131_5d_nessi_ca5cf840.webp"
                     },
                     {
                       "id": "white",
@@ -3654,7 +3697,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#F2F4F7"
+                      "hex": "#F2F4F7",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2131_5d_white_ff52b790.webp"
                     },
                     {
                       "id": "panther",
@@ -3662,7 +3706,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2131_5d_panther_3cfa36dd.webp"
                     }
                   ]
                 }
@@ -3704,7 +3749,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_travel_5d_black_3785863b.webp"
                     },
                     {
                       "id": "amazonia_green",
@@ -3712,7 +3758,8 @@
                         "ru": "Амазония (зелёный)",
                         "en": "Amazonia Green"
                       },
-                      "hex": "#4E5B45"
+                      "hex": "#4E5B45",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_travel_5d_amazonia_green_0c737385.webp"
                     },
                     {
                       "id": "white",
@@ -3720,7 +3767,8 @@
                         "ru": "Айсберг (белый)",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_travel_5d_white_26122a8f.webp"
                     }
                   ]
                 }
@@ -3762,7 +3810,8 @@
                         "ru": "Кварц (серый)",
                         "en": "Quartz Grey"
                       },
-                      "hex": "#6C7278"
+                      "hex": "#6C7278",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2123_5d_quartz_7f008734.webp"
                     },
                     {
                       "id": "sochi",
@@ -3770,7 +3819,8 @@
                         "ru": "Сочи (сине-зелёный)",
                         "en": "Sochi Blue-Green"
                       },
-                      "hex": "#274D4A"
+                      "hex": "#274D4A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2123_5d_sochi_ca5cf840.webp"
                     },
                     {
                       "id": "white",
@@ -3778,7 +3828,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#F2F4F7"
+                      "hex": "#F2F4F7",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2123_5d_white_ff52b790.webp"
                     },
                     {
                       "id": "black",
@@ -3786,7 +3837,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_2123_5d_black_4af81bbc.webp"
                     }
                   ]
                 }
@@ -3840,7 +3892,8 @@
                         "ru": "Калина (красный)",
                         "en": "Cranberry Red"
                       },
-                      "hex": "#B52424"
+                      "hex": "#B52424",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1118_sedan_kalina_red_8d645e83.webp"
                     },
                     {
                       "id": "silver",
@@ -3848,7 +3901,8 @@
                         "ru": "Совиньон (серебристый)",
                         "en": "Silver"
                       },
-                      "hex": "#C0C5C8"
+                      "hex": "#C0C5C8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1118_sedan_silver_e38ac4e2.webp"
                     },
                     {
                       "id": "black",
@@ -3856,7 +3910,8 @@
                         "ru": "Чёрный трюфель",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1118_sedan_black_66c55b96.webp"
                     }
                   ]
                 },
@@ -3888,7 +3943,8 @@
                         "ru": "Черника / Синий",
                         "en": "Blue"
                       },
-                      "hex": "#1E3F6E"
+                      "hex": "#1E3F6E",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1119_hatch_blue_3c171492.webp"
                     },
                     {
                       "id": "red",
@@ -3896,7 +3952,8 @@
                         "ru": "Калина",
                         "en": "Red"
                       },
-                      "hex": "#B52424"
+                      "hex": "#B52424",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1119_hatch_red_8d645e83.webp"
                     },
                     {
                       "id": "white",
@@ -3904,7 +3961,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1119_hatch_white_e38ac4e2.webp"
                     }
                   ]
                 },
@@ -3937,7 +3995,8 @@
                         "ru": "Мускат (серо-бежевый)",
                         "en": "Muscat Grey-Beige"
                       },
-                      "hex": "#8C877E"
+                      "hex": "#8C877E",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1117_wagon_muscat_967f416f.webp"
                     },
                     {
                       "id": "kalina_red",
@@ -3945,7 +4004,8 @@
                         "ru": "Калина (красный)",
                         "en": "Kalina Red"
                       },
-                      "hex": "#A62626"
+                      "hex": "#A62626",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1117_wagon_kalina_red_10edea15.webp"
                     },
                     {
                       "id": "risling",
@@ -3953,7 +4013,8 @@
                         "ru": "Рислинг (серебристый)",
                         "en": "Risling Silver"
                       },
-                      "hex": "#C5CBD1"
+                      "hex": "#C5CBD1",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1117_wagon_risling_e38ac4e2.webp"
                     }
                   ]
                 }
@@ -3997,7 +4058,8 @@
                         "ru": "Голубая планета",
                         "en": "Planet Blue"
                       },
-                      "hex": "#286CA8"
+                      "hex": "#286CA8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_hatch_blue_3c171492.webp"
                     },
                     {
                       "id": "white",
@@ -4005,7 +4067,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_hatch_white_e38ac4e2.webp"
                     },
                     {
                       "id": "orange",
@@ -4013,7 +4076,8 @@
                         "ru": "Магма",
                         "en": "Orange"
                       },
-                      "hex": "#C85224"
+                      "hex": "#C85224",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_hatch_orange_8d645e83.webp"
                     }
                   ]
                 },
@@ -4063,7 +4127,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_cross_white_e38ac4e2.webp"
                     }
                   ]
                 },
@@ -4095,7 +4160,8 @@
                         "ru": "Белое облако",
                         "en": "White Cloud"
                       },
-                      "hex": "#F2F4F7"
+                      "hex": "#F2F4F7",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_wagon_white_cloud_e38ac4e2.webp"
                     },
                     {
                       "id": "blue_planet",
@@ -4103,7 +4169,8 @@
                         "ru": "Голубая планета",
                         "en": "Blue Planet"
                       },
-                      "hex": "#1D6FA5"
+                      "hex": "#1D6FA5",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_wagon_blue_planet_e8c98819.webp"
                     },
                     {
                       "id": "magma",
@@ -4111,7 +4178,8 @@
                         "ru": "Магма (оранжево-красный)",
                         "en": "Magma Orange"
                       },
-                      "hex": "#D14924"
+                      "hex": "#D14924",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_2_wagon_magma_10edea15.webp"
                     }
                   ]
                 }
@@ -4165,7 +4233,8 @@
                         "ru": "Синий (Одиссей / Альтаир)",
                         "en": "Deep Blue"
                       },
-                      "hex": "#1B468A"
+                      "hex": "#1B468A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_blue_priora_70b6cb03.webp"
                     },
                     {
                       "id": "silver",
@@ -4174,7 +4243,7 @@
                         "en": "Silver"
                       },
                       "hex": "#C2C7CA",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_bff52bfb.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_silver_9401366d.webp"
                     },
                     {
                       "id": "red_cherry",
@@ -4183,7 +4252,7 @@
                         "en": "Portwein Red"
                       },
                       "hex": "#7D242C",
-                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_red_cherry_87ad22ce.webp"
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_red_cherry_b8a89a15.webp"
                     },
                     {
                       "id": "black",
@@ -4191,7 +4260,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#17181B"
+                      "hex": "#17181B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_black_a4d92148.webp"
                     },
                     {
                       "id": "white",
@@ -4199,7 +4269,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#ECEEEB"
+                      "hex": "#ECEEEB",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2171_wagon_white_121c7ebe.webp"
                     }
                   ]
                 },
@@ -4241,7 +4312,8 @@
                         "ru": "Синий (Одиссей / Солярис)",
                         "en": "Deep Blue"
                       },
-                      "hex": "#1B468A"
+                      "hex": "#1B468A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2170_sedan_blue_priora_70b6cb03.webp"
                     },
                     {
                       "id": "black",
@@ -4249,7 +4321,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#17181B"
+                      "hex": "#17181B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2170_sedan_black_444e6fda.webp"
                     },
                     {
                       "id": "white",
@@ -4257,7 +4330,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#ECEEEB"
+                      "hex": "#ECEEEB",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2170_sedan_white_121c7ebe.webp"
                     }
                   ]
                 },
@@ -4307,7 +4381,8 @@
                         "ru": "Синий",
                         "en": "Blue"
                       },
-                      "hex": "#1B468A"
+                      "hex": "#1B468A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2172_hatch_blue_priora_70b6cb03.webp"
                     },
                     {
                       "id": "black",
@@ -4315,7 +4390,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#17181B"
+                      "hex": "#17181B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_2172_hatch_black_444e6fda.webp"
                     }
                   ]
                 },
@@ -4346,7 +4422,8 @@
                         "ru": "Космос (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_21728_coupe_black_444e6fda.webp"
                     },
                     {
                       "id": "white",
@@ -4354,7 +4431,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_21728_coupe_white_121c7ebe.webp"
                     },
                     {
                       "id": "silver",
@@ -4362,7 +4440,8 @@
                         "ru": "Серебристый",
                         "en": "Silver"
                       },
-                      "hex": "#BFC4C8"
+                      "hex": "#BFC4C8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_priora_21728_coupe_silver_350e95ea.webp"
                     }
                   ]
                 }
@@ -4435,7 +4514,8 @@
                         "ru": "Белое облако",
                         "en": "White"
                       },
-                      "hex": "#ECEEEB"
+                      "hex": "#ECEEEB",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_1_sedan_white_d0ea8508.webp"
                     }
                   ]
                 },
@@ -4467,7 +4547,8 @@
                         "ru": "Персей / Голубой",
                         "en": "Light Blue"
                       },
-                      "hex": "#5E8EBA"
+                      "hex": "#5E8EBA",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_1_liftback_light_blue_9084ebbe.webp"
                     },
                     {
                       "id": "silver",
@@ -4475,7 +4556,8 @@
                         "ru": "Рислинг",
                         "en": "Silver"
                       },
-                      "hex": "#C0C5C8"
+                      "hex": "#C0C5C8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_1_liftback_silver_d0ea8508.webp"
                     },
                     {
                       "id": "black",
@@ -4483,7 +4565,8 @@
                         "ru": "Пантера",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_1_liftback_black_8f220a75.webp"
                     }
                   ]
                 }
@@ -4527,7 +4610,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#ECEEEB"
+                      "hex": "#ECEEEB",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_sedan_white_d0ea8508.webp"
                     },
                     {
                       "id": "black",
@@ -4535,7 +4619,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#16181A"
+                      "hex": "#16181A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_sedan_black_8f220a75.webp"
                     },
                     {
                       "id": "coriander",
@@ -4543,7 +4628,8 @@
                         "ru": "Кориандр (золотисто-коричневый)",
                         "en": "Coriander"
                       },
-                      "hex": "#7D6F5A"
+                      "hex": "#7D6F5A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_sedan_coriander_51029d05.webp"
                     }
                   ]
                 },
@@ -4575,7 +4661,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_liftback_ice_white_d0ea8508.webp"
                     },
                     {
                       "id": "panther",
@@ -4583,7 +4670,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_liftback_panther_8f220a75.webp"
                     },
                     {
                       "id": "coriander",
@@ -4591,7 +4679,8 @@
                         "ru": "Кориандр (золотисто-коричневый)",
                         "en": "Coriander"
                       },
-                      "hex": "#8A795D"
+                      "hex": "#8A795D",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_liftback_coriander_51029d05.webp"
                     }
                   ]
                 },
@@ -4623,7 +4712,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_hatch_ice_white_d0ea8508.webp"
                     },
                     {
                       "id": "panther",
@@ -4631,7 +4721,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_hatch_panther_8f220a75.webp"
                     },
                     {
                       "id": "coriander",
@@ -4639,7 +4730,8 @@
                         "ru": "Кориандр (золотисто-коричневый)",
                         "en": "Coriander"
                       },
-                      "hex": "#8A795D"
+                      "hex": "#8A795D",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_hatch_coriander_51029d05.webp"
                     }
                   ]
                 },
@@ -4671,7 +4763,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_wagon_ice_white_b891edb4.webp"
                     },
                     {
                       "id": "panther",
@@ -4679,7 +4772,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_wagon_panther_a4d92148.webp"
                     },
                     {
                       "id": "coriander",
@@ -4687,7 +4781,8 @@
                         "ru": "Кориандр (золотисто-коричневый)",
                         "en": "Coriander"
                       },
-                      "hex": "#8A795D"
+                      "hex": "#8A795D",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_wagon_coriander_51029d05.webp"
                     }
                   ]
                 },
@@ -4719,7 +4814,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_cross_ice_white_d0ea8508.webp"
                     },
                     {
                       "id": "panther",
@@ -4727,7 +4823,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_cross_panther_49b761d4.webp"
                     },
                     {
                       "id": "coriander",
@@ -4735,7 +4832,8 @@
                         "ru": "Кориандр (золотисто-коричневый)",
                         "en": "Coriander"
                       },
-                      "hex": "#8A795D"
+                      "hex": "#8A795D",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_fl_cross_coriander_3a73ee88.webp"
                     }
                   ]
                 }
@@ -4789,7 +4887,8 @@
                         "ru": "Платина (серебристый)",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B7BCC0"
+                      "hex": "#B7BCC0",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_wagon_silver_f892e8c7.webp"
                     },
                     {
                       "id": "white",
@@ -4797,7 +4896,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_wagon_white_b891edb4.webp"
                     },
                     {
                       "id": "brown",
@@ -4805,7 +4905,8 @@
                         "ru": "Кашемир (коричневый)",
                         "en": "Cashmere Brown"
                       },
-                      "hex": "#665548"
+                      "hex": "#665548",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_wagon_brown_57417a98.webp"
                     }
                   ]
                 },
@@ -4836,7 +4937,8 @@
                         "ru": "Платина (серебристый)",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B8BEC4"
+                      "hex": "#B8BEC4",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_fl_cross_platinum_f892e8c7.webp"
                     },
                     {
                       "id": "ice_white",
@@ -4844,7 +4946,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_fl_cross_ice_white_d101d50d.webp"
                     },
                     {
                       "id": "caramel",
@@ -4852,7 +4955,8 @@
                         "ru": "Карамель / Коричневый",
                         "en": "Caramel Brown"
                       },
-                      "hex": "#6E4F3A"
+                      "hex": "#6E4F3A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_fl_cross_caramel_57417a98.webp"
                     }
                   ]
                 },
@@ -4883,7 +4987,8 @@
                         "ru": "Ледниковый (белый)",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_fl_van_ice_white_d101d50d.webp"
                     },
                     {
                       "id": "platinum",
@@ -4891,7 +4996,8 @@
                         "ru": "Платина (серебристый)",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B8BEC4"
+                      "hex": "#B8BEC4",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_fl_van_platinum_f892e8c7.webp"
                     }
                   ]
                 }
@@ -4934,7 +5040,8 @@
                         "ru": "Платина",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B8BEC4"
+                      "hex": "#B8BEC4",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_wagon_platinum_f892e8c7.webp"
                     },
                     {
                       "id": "kashemir",
@@ -4942,7 +5049,8 @@
                         "ru": "Кашемир",
                         "en": "Cashmere Brown"
                       },
-                      "hex": "#6B5647"
+                      "hex": "#6B5647",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_wagon_kashemir_57417a98.webp"
                     },
                     {
                       "id": "white",
@@ -4950,7 +5058,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_wagon_white_b891edb4.webp"
                     }
                   ]
                 },
@@ -4981,7 +5090,8 @@
                         "ru": "Кашемир",
                         "en": "Cashmere Brown"
                       },
-                      "hex": "#6B5647"
+                      "hex": "#6B5647",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_cross_kashemir_57417a98.webp"
                     },
                     {
                       "id": "white",
@@ -4989,7 +5099,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_cross_white_d101d50d.webp"
                     },
                     {
                       "id": "platinum",
@@ -4997,7 +5108,8 @@
                         "ru": "Платина",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B8BEC4"
+                      "hex": "#B8BEC4",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_1_cross_platinum_f892e8c7.webp"
                     }
                   ]
                 }
@@ -5051,7 +5163,8 @@
                         "ru": "Дайвинг (синий)",
                         "en": "Diving Blue"
                       },
-                      "hex": "#1B5BA0"
+                      "hex": "#1B5BA0",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_diving_blue_8a414f56.webp"
                     },
                     {
                       "id": "white",
@@ -5059,7 +5172,8 @@
                         "ru": "Ледниковый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_white_f7ac482f.webp"
                     },
                     {
                       "id": "black",
@@ -5067,7 +5181,8 @@
                         "ru": "Маэстро (чёрный)",
                         "en": "Black"
                       },
-                      "hex": "#17181B"
+                      "hex": "#17181B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_black_bef98882.webp"
                     },
                     {
                       "id": "lime",
@@ -5075,7 +5190,8 @@
                         "ru": "Лайм",
                         "en": "Lime"
                       },
-                      "hex": "#9BB829"
+                      "hex": "#9BB829",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_lime_a65889e8.webp"
                     }
                   ]
                 },
@@ -5107,7 +5223,8 @@
                         "ru": "Марс (оранжево-красный)",
                         "en": "Mars Red"
                       },
-                      "hex": "#B53822"
+                      "hex": "#B53822",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sw_mars_red_6f4d3f28.webp"
                     },
                     {
                       "id": "white",
@@ -5115,7 +5232,8 @@
                         "ru": "Ледниковый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sw_white_2b82b0b5.webp"
                     },
                     {
                       "id": "phantom_grey",
@@ -5123,7 +5241,8 @@
                         "ru": "Фантом (серый)",
                         "en": "Phantom Grey"
                       },
-                      "hex": "#62676B"
+                      "hex": "#62676B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sw_phantom_grey_c37e6da7.webp"
                     }
                   ]
                 },
@@ -5205,7 +5324,8 @@
                         "ru": "Ледниковый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sport_white_f7ac482f.webp"
                     },
                     {
                       "id": "red",
@@ -5213,7 +5333,8 @@
                         "ru": "Сердолик (красный)",
                         "en": "Carnelian Red"
                       },
-                      "hex": "#9E1F24"
+                      "hex": "#9E1F24",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sport_red_16f4ea7c.webp"
                     },
                     {
                       "id": "grey",
@@ -5221,7 +5342,8 @@
                         "ru": "Тайфун (серый)",
                         "en": "Typhoon Grey"
                       },
-                      "hex": "#5E6368"
+                      "hex": "#5E6368",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sport_grey_7d54a391.webp"
                     }
                   ]
                 },
@@ -5253,7 +5375,8 @@
                         "ru": "Марс (оранжевый)",
                         "en": "Mars Orange"
                       },
-                      "hex": "#D9531E"
+                      "hex": "#D9531E",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_cross_mars_742a99a3.webp"
                     },
                     {
                       "id": "ice_white",
@@ -5261,7 +5384,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_cross_ice_white_7a05d06e.webp"
                     },
                     {
                       "id": "phantom",
@@ -5269,7 +5393,8 @@
                         "ru": "Фантом (серый)",
                         "en": "Phantom Grey"
                       },
-                      "hex": "#6E7378"
+                      "hex": "#6E7378",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_sedan_cross_phantom_c37e6da7.webp"
                     }
                   ]
                 }
@@ -5312,7 +5437,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sedan_ice_white_f7ac482f.webp"
                     },
                     {
                       "id": "platina",
@@ -5320,7 +5446,8 @@
                         "ru": "Платина",
                         "en": "Platinum Silver"
                       },
-                      "hex": "#B8BEC4"
+                      "hex": "#B8BEC4",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sedan_platina_c37e6da7.webp"
                     },
                     {
                       "id": "black",
@@ -5328,7 +5455,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sedan_black_bef98882.webp"
                     }
                   ]
                 },
@@ -5360,7 +5488,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sw_cross_ice_white_7a05d06e.webp"
                     },
                     {
                       "id": "coriander",
@@ -5368,7 +5497,8 @@
                         "ru": "Кориандр",
                         "en": "Coriander"
                       },
-                      "hex": "#8A795D"
+                      "hex": "#8A795D",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sw_cross_coriander_087d6a76.webp"
                     },
                     {
                       "id": "black",
@@ -5376,7 +5506,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sw_cross_black_3e082ce4.webp"
                     }
                   ]
                 },
@@ -5407,7 +5538,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sportline_ice_white_f7ac482f.webp"
                     },
                     {
                       "id": "black",
@@ -5415,7 +5547,8 @@
                         "ru": "Пантера (чёрный)",
                         "en": "Panther Black"
                       },
-                      "hex": "#15171A"
+                      "hex": "#15171A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_ng_sportline_black_bef98882.webp"
                     }
                   ]
                 }
@@ -5487,7 +5620,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_hatch_white_7db15c45.webp"
                     }
                   ]
                 },
@@ -5519,7 +5653,8 @@
                         "ru": "Янтарный (оранжевый)",
                         "en": "Amber Orange"
                       },
-                      "hex": "#D16A28"
+                      "hex": "#D16A28",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_cross_amber_8db9cd97.webp"
                     },
                     {
                       "id": "white",
@@ -5527,7 +5662,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_cross_white_7db15c45.webp"
                     },
                     {
                       "id": "puma",
@@ -5535,7 +5671,8 @@
                         "ru": "Пума (бежевый)",
                         "en": "Puma Beige"
                       },
-                      "hex": "#A69885"
+                      "hex": "#A69885",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_cross_puma_73df1d05.webp"
                     }
                   ]
                 }
@@ -5607,7 +5744,8 @@
                         "ru": "Фламенко (красный)",
                         "en": "Flamenco Red"
                       },
-                      "hex": "#A81E24"
+                      "hex": "#A81E24",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sedan_red_11092212.webp"
                     }
                   ]
                 },
@@ -5639,7 +5777,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_ice_white_b891edb4.webp"
                     },
                     {
                       "id": "captain",
@@ -5647,7 +5786,8 @@
                         "ru": "Капитан (синий)",
                         "en": "Captain Blue"
                       },
-                      "hex": "#1D4F7A"
+                      "hex": "#1D4F7A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_captain_34ccc776.webp"
                     },
                     {
                       "id": "flamenco",
@@ -5655,7 +5795,8 @@
                         "ru": "Фламенко (красный)",
                         "en": "Flamenco Red"
                       },
-                      "hex": "#B32428"
+                      "hex": "#B32428",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_flamenco_11092212.webp"
                     }
                   ]
                 },
@@ -5686,7 +5827,8 @@
                         "ru": "Фламенко (красный)",
                         "en": "Flamenco Red"
                       },
-                      "hex": "#B32428"
+                      "hex": "#B32428",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_cross_flamenco_e754c7ca.webp"
                     },
                     {
                       "id": "ice_white",
@@ -5694,7 +5836,8 @@
                         "ru": "Ледниковый",
                         "en": "Glacier White"
                       },
-                      "hex": "#F4F6F8"
+                      "hex": "#F4F6F8",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_cross_ice_white_b891edb4.webp"
                     },
                     {
                       "id": "captain",
@@ -5702,7 +5845,8 @@
                         "ru": "Капитан (синий)",
                         "en": "Captain Blue"
                       },
-                      "hex": "#1D4F7A"
+                      "hex": "#1D4F7A",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_sw_cross_captain_614f65e9.webp"
                     }
                   ]
                 }
@@ -6179,7 +6323,8 @@
                         "ru": "Белый",
                         "en": "White"
                       },
-                      "hex": "#EFEFEF"
+                      "hex": "#EFEFEF",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/moskvich/moskvich_3_crossover_white_ce1a0d04.webp"
                     },
                     {
                       "id": "grey",
@@ -6187,7 +6332,8 @@
                         "ru": "Серый",
                         "en": "Grey"
                       },
-                      "hex": "#6E7378"
+                      "hex": "#6E7378",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/moskvich/moskvich_3_crossover_grey_1a36bf45.webp"
                     },
                     {
                       "id": "black",
@@ -6195,7 +6341,8 @@
                         "ru": "Чёрный",
                         "en": "Black"
                       },
-                      "hex": "#17191B"
+                      "hex": "#17191B",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/moskvich/moskvich_3_crossover_black_eef40416.webp"
                     },
                     {
                       "id": "red",
@@ -6203,7 +6350,8 @@
                         "ru": "Красный",
                         "en": "Red"
                       },
-                      "hex": "#A82026"
+                      "hex": "#A82026",
+                      "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/moskvich/moskvich_3_crossover_red_57957bcd.webp"
                     }
                   ]
                 }

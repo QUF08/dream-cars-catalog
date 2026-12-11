@@ -3490,6 +3490,62 @@
                       "hex": "#1E3E31"
                     }
                   ]
+                },
+                {
+                  "id": "lada_2113_hatch",
+                  "bodyType": {
+                    "ru": "Хэтчбек 3-дв. (2113)",
+                    "en": "3-door Hatchback (2113)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_2114_a9bd6ab4.webp",
+                  "details": {
+                    "ru": "Трёхдверная версия Samara 2 — современная «восьмёрка» с обновлённым передком и салоном",
+                    "en": "Three-door Samara 2 hatchback — modernized successor to the 2108"
+                  },
+                  "engines": [
+                    "1.5L I4 (78 л.с.)",
+                    "1.6L I4 8V (81 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "cosmos",
+                      "name": {
+                        "ru": "Космос (чёрный)",
+                        "en": "Cosmos Black"
+                      },
+                      "hex": "#141619"
+                    },
+                    {
+                      "id": "quartz",
+                      "name": {
+                        "ru": "Кварц (серый)",
+                        "en": "Quartz Grey"
+                      },
+                      "hex": "#6F7478"
+                    },
+                    {
+                      "id": "snow_queen",
+                      "name": {
+                        "ru": "Снежная королева",
+                        "en": "Snow Queen Silver"
+                      },
+                      "hex": "#D6DADF"
+                    },
+                    {
+                      "id": "white_cloud",
+                      "name": {
+                        "ru": "Белое облако",
+                        "en": "White Cloud"
+                      },
+                      "hex": "#F2F4F7"
+                    }
+                  ]
                 }
               ]
             }
@@ -3562,6 +3618,53 @@
                       "hex": "#17191B"
                     }
                   ]
+                },
+                {
+                  "id": "lada_niva_2131_5d",
+                  "bodyType": {
+                    "ru": "Внедорожник 5-дв. (2131)",
+                    "en": "5-door SUV (2131)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_79ac21d5.webp",
+                  "details": {
+                    "ru": "Длиннобазная пятидверная «Нива» с увеличенным на 500 мм колёсным расстоянием и просторным салоном",
+                    "en": "Long-wheelbase 5-door classic Niva with extra cabin and cargo space"
+                  },
+                  "engines": [
+                    "1.7L I4 (83 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Постоянный полный (4WD)",
+                      "en": "Permanent 4WD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "nessi",
+                      "name": {
+                        "ru": "Несси (тёмно-зелёный)",
+                        "en": "Nessi Dark Green"
+                      },
+                      "hex": "#1F3B2C"
+                    },
+                    {
+                      "id": "white",
+                      "name": {
+                        "ru": "Белый",
+                        "en": "White"
+                      },
+                      "hex": "#F2F4F7"
+                    },
+                    {
+                      "id": "panther",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    }
+                  ]
                 }
               ]
             },
@@ -3618,6 +3721,72 @@
                         "en": "White"
                       },
                       "hex": "#EFEFEF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_niva_2123",
+              "name": "ВАЗ-2123 / Chevrolet Niva (2002–2020)",
+              "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_79ac21d5.webp",
+              "summary": {
+                "ru": "Внедорожник второго поколения с постоянным полным приводом и комфортной подвеской",
+                "en": "Second-generation compact SUV with permanent 4WD and improved comfort"
+              },
+              "variants": [
+                {
+                  "id": "lada_niva_2123_5d",
+                  "bodyType": {
+                    "ru": "Внедорожник 5-дв.",
+                    "en": "5-door SUV"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_niva_79ac21d5.webp",
+                  "details": {
+                    "ru": "Дорестайлинговая и рестайлинговая Bertone-версии до возвращения под бренд LADA",
+                    "en": "Original and Bertone-facelifted 2123 before returning under the LADA badge"
+                  },
+                  "engines": [
+                    "1.7L I4 (80 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Постоянный полный (4WD)",
+                      "en": "Permanent 4WD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "quartz",
+                      "name": {
+                        "ru": "Кварц (серый)",
+                        "en": "Quartz Grey"
+                      },
+                      "hex": "#6C7278"
+                    },
+                    {
+                      "id": "sochi",
+                      "name": {
+                        "ru": "Сочи (сине-зелёный)",
+                        "en": "Sochi Blue-Green"
+                      },
+                      "hex": "#274D4A"
+                    },
+                    {
+                      "id": "white",
+                      "name": {
+                        "ru": "Белый",
+                        "en": "White"
+                      },
+                      "hex": "#F2F4F7"
+                    },
+                    {
+                      "id": "black",
+                      "name": {
+                        "ru": "Чёрный",
+                        "en": "Black"
+                      },
+                      "hex": "#15171A"
                     }
                   ]
                 }
@@ -3738,6 +3907,55 @@
                       "hex": "#EFEFEF"
                     }
                   ]
+                },
+                {
+                  "id": "lada_kalina_1117_wagon",
+                  "bodyType": {
+                    "ru": "Универсал (1117)",
+                    "en": "Wagon (1117)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_1_ea8cd336.webp",
+                  "details": {
+                    "ru": "Компактный и практичный пятидверный универсал первого поколения",
+                    "en": "Compact and practical first-generation 5-door wagon"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (81 л.с.)",
+                    "1.4L I4 16V (89 л.с.)",
+                    "1.6L I4 16V (98 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "muscat",
+                      "name": {
+                        "ru": "Мускат (серо-бежевый)",
+                        "en": "Muscat Grey-Beige"
+                      },
+                      "hex": "#8C877E"
+                    },
+                    {
+                      "id": "kalina_red",
+                      "name": {
+                        "ru": "Калина (красный)",
+                        "en": "Kalina Red"
+                      },
+                      "hex": "#A62626"
+                    },
+                    {
+                      "id": "risling",
+                      "name": {
+                        "ru": "Рислинг (серебристый)",
+                        "en": "Risling Silver"
+                      },
+                      "hex": "#C5CBD1"
+                    }
+                  ]
                 }
               ]
             },
@@ -3846,6 +4064,54 @@
                         "en": "White"
                       },
                       "hex": "#EFEFEF"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_kalina_2_wagon",
+                  "bodyType": {
+                    "ru": "Универсал (2194)",
+                    "en": "Wagon (2194)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_kalina_842bd970.webp",
+                  "details": {
+                    "ru": "Обновлённый универсал второго поколения в стандартном дорожном исполнении",
+                    "en": "Second-generation wagon in standard road trim"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (87 л.с.)",
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "white_cloud",
+                      "name": {
+                        "ru": "Белое облако",
+                        "en": "White Cloud"
+                      },
+                      "hex": "#F2F4F7"
+                    },
+                    {
+                      "id": "blue_planet",
+                      "name": {
+                        "ru": "Голубая планета",
+                        "en": "Blue Planet"
+                      },
+                      "hex": "#1D6FA5"
+                    },
+                    {
+                      "id": "magma",
+                      "name": {
+                        "ru": "Магма (оранжево-красный)",
+                        "en": "Magma Orange"
+                      },
+                      "hex": "#D14924"
                     }
                   ]
                 }
@@ -4235,8 +4501,8 @@
                 {
                   "id": "lada_granta_fl_sedan",
                   "bodyType": {
-                    "ru": "Седан / Лифтбек FL",
-                    "en": "FL Sedan / Liftback"
+                    "ru": "Седан FL",
+                    "en": "Sedan FL"
                   },
                   "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_0b144c2d.webp",
                   "details": {
@@ -4280,6 +4546,198 @@
                       "hex": "#7D6F5A"
                     }
                   ]
+                },
+                {
+                  "id": "lada_granta_fl_liftback",
+                  "bodyType": {
+                    "ru": "Лифтбек FL",
+                    "en": "Liftback FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_0b144c2d.webp",
+                  "details": {
+                    "ru": "Спортивный силуэт лифтбека в Х-стиле с удобным большим проёмом багажника",
+                    "en": "Sporty X-style liftback with wide tailgate opening"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (90 л.с.)",
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "panther",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    },
+                    {
+                      "id": "coriander",
+                      "name": {
+                        "ru": "Кориандр (золотисто-коричневый)",
+                        "en": "Coriander"
+                      },
+                      "hex": "#8A795D"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_granta_fl_hatch",
+                  "bodyType": {
+                    "ru": "Хэтчбек FL",
+                    "en": "Hatchback FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_0b144c2d.webp",
+                  "details": {
+                    "ru": "Компактный городской пятидверный хэтчбек (бывшая Kalina II в кузове Granta FL)",
+                    "en": "Compact 5-door city hatchback"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (90 л.с.)",
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "panther",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    },
+                    {
+                      "id": "coriander",
+                      "name": {
+                        "ru": "Кориандр (золотисто-коричневый)",
+                        "en": "Coriander"
+                      },
+                      "hex": "#8A795D"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_granta_fl_wagon",
+                  "bodyType": {
+                    "ru": "Универсал FL",
+                    "en": "Wagon FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_0b144c2d.webp",
+                  "details": {
+                    "ru": "Практичный семейный универсал Granta FL",
+                    "en": "Practical family wagon"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (90 л.с.)",
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "panther",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    },
+                    {
+                      "id": "coriander",
+                      "name": {
+                        "ru": "Кориандр (золотисто-коричневый)",
+                        "en": "Coriander"
+                      },
+                      "hex": "#8A795D"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_granta_fl_cross",
+                  "bodyType": {
+                    "ru": "Универсал Cross FL",
+                    "en": "Wagon Cross FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_granta_0b144c2d.webp",
+                  "details": {
+                    "ru": "Кросс-версия с защитным обвесом и клиренсом 198 мм",
+                    "en": "Cross version with body cladding and 198 mm ground clearance"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (90 л.с.)",
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "panther",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    },
+                    {
+                      "id": "coriander",
+                      "name": {
+                        "ru": "Кориандр (золотисто-коричневый)",
+                        "en": "Coriander"
+                      },
+                      "hex": "#8A795D"
+                    }
+                  ]
                 }
               ]
             }
@@ -4296,7 +4754,7 @@
           "generations": [
             {
               "id": "lada_largus_fl",
-              "name": "Largus / FL (с 2012)",
+              "name": "Largus FL (с 2021)",
               "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
               "summary": {
                 "ru": "Платформа B0, распашные задние двери и невероятная практичность",
@@ -4306,8 +4764,8 @@
                 {
                   "id": "lada_largus_wagon",
                   "bodyType": {
-                    "ru": "Универсал / Cross",
-                    "en": "Station Wagon / Cross"
+                    "ru": "Универсал FL",
+                    "en": "Wagon FL"
                   },
                   "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
                   "details": {
@@ -4350,6 +4808,198 @@
                       "hex": "#665548"
                     }
                   ]
+                },
+                {
+                  "id": "lada_largus_fl_cross",
+                  "bodyType": {
+                    "ru": "Универсал Cross FL",
+                    "en": "Wagon Cross FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
+                  "details": {
+                    "ru": "Вседорожная 5/7-местная версия с увеличенным клиренсом и пластиковым обвесом",
+                    "en": "All-road 5/7-seat Cross version with raised clearance"
+                  },
+                  "engines": [
+                    "1.6L I4 16V (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "platinum",
+                      "name": {
+                        "ru": "Платина (серебристый)",
+                        "en": "Platinum Silver"
+                      },
+                      "hex": "#B8BEC4"
+                    },
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "caramel",
+                      "name": {
+                        "ru": "Карамель / Коричневый",
+                        "en": "Caramel Brown"
+                      },
+                      "hex": "#6E4F3A"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_largus_fl_van",
+                  "bodyType": {
+                    "ru": "Фургон FL",
+                    "en": "Panel Van FL"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
+                  "details": {
+                    "ru": "Коммерческий цельнометаллический фургон с грузовым отсеком объёмом 2540 л",
+                    "en": "Commercial panel van with 2540 L cargo volume"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (90 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый (белый)",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "platinum",
+                      "name": {
+                        "ru": "Платина (серебристый)",
+                        "en": "Platinum Silver"
+                      },
+                      "hex": "#B8BEC4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_largus_1",
+              "name": "I поколение (2012–2021)",
+              "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
+              "summary": {
+                "ru": "Дорестайлинговый Largus на платформе B0 с оригинальным оформлением передка",
+                "en": "First-generation Largus on the B0 platform"
+              },
+              "variants": [
+                {
+                  "id": "lada_largus_1_wagon",
+                  "bodyType": {
+                    "ru": "Универсал (5/7 мест)",
+                    "en": "Wagon (5/7 seats)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
+                  "details": {
+                    "ru": "Классический 5- или 7-местный универсал с распашными задними дверями",
+                    "en": "Classic 5/7-seat wagon with barn-style rear doors"
+                  },
+                  "engines": [
+                    "1.6L I4 8V (84/87 л.с.)",
+                    "1.6L I4 16V (102/106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "platinum",
+                      "name": {
+                        "ru": "Платина",
+                        "en": "Platinum Silver"
+                      },
+                      "hex": "#B8BEC4"
+                    },
+                    {
+                      "id": "kashemir",
+                      "name": {
+                        "ru": "Кашемир",
+                        "en": "Cashmere Brown"
+                      },
+                      "hex": "#6B5647"
+                    },
+                    {
+                      "id": "white",
+                      "name": {
+                        "ru": "Белый",
+                        "en": "White"
+                      },
+                      "hex": "#F4F6F8"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_largus_1_cross",
+                  "bodyType": {
+                    "ru": "Универсал Cross",
+                    "en": "Wagon Cross"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_largus_928bfb87.webp",
+                  "details": {
+                    "ru": "Версия повышенной проходимости с клиренсом 170 мм и защитным обвесом",
+                    "en": "Cross trim with 170 mm clearance and protective cladding"
+                  },
+                  "engines": [
+                    "1.6L I4 16V (102/106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "kashemir",
+                      "name": {
+                        "ru": "Кашемир",
+                        "en": "Cashmere Brown"
+                      },
+                      "hex": "#6B5647"
+                    },
+                    {
+                      "id": "white",
+                      "name": {
+                        "ru": "Белый",
+                        "en": "White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "platinum",
+                      "name": {
+                        "ru": "Платина",
+                        "en": "Platinum Silver"
+                      },
+                      "hex": "#B8BEC4"
+                    }
+                  ]
                 }
               ]
             }
@@ -4366,7 +5016,7 @@
           "generations": [
             {
               "id": "lada_vesta_gen1",
-              "name": "Vesta / Vesta NG (с 2015)",
+              "name": "I поколение (2015–2022)",
               "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
               "summary": {
                 "ru": "Управляемость с подрамником, просторный салон и диодная оптика на NG",
@@ -4574,6 +5224,200 @@
                       "hex": "#5E6368"
                     }
                   ]
+                },
+                {
+                  "id": "lada_vesta_sedan_cross",
+                  "bodyType": {
+                    "ru": "Седан Cross",
+                    "en": "Sedan Cross"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
+                  "details": {
+                    "ru": "Уникальный для класса кросс-седан с клиренсом 203 мм и защитным обвесом",
+                    "en": "Unique cross-sedan with 203 mm ground clearance"
+                  },
+                  "engines": [
+                    "1.6L I4 (106 л.с.)",
+                    "1.8L I4 (122 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "mars",
+                      "name": {
+                        "ru": "Марс (оранжевый)",
+                        "en": "Mars Orange"
+                      },
+                      "hex": "#D9531E"
+                    },
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "phantom",
+                      "name": {
+                        "ru": "Фантом (серый)",
+                        "en": "Phantom Grey"
+                      },
+                      "hex": "#6E7378"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lada_vesta_ng",
+              "name": "Vesta NG (с 2023)",
+              "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
+              "summary": {
+                "ru": "Глубокий рестайлинг: полностью светодиодная оптика, новый интерьер с вертикальным планшетом и мотор 1.8 EVO",
+                "en": "New Generation facelift with full LED optics, redesigned interior and 1.8 EVO engine"
+              },
+              "variants": [
+                {
+                  "id": "lada_vesta_ng_sedan",
+                  "bodyType": {
+                    "ru": "Седан NG",
+                    "en": "Sedan NG"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
+                  "details": {
+                    "ru": "Обновлённый седан нового поколения со светодиодными фарами и бамперами",
+                    "en": "Facelifted NG sedan with LED headlights"
+                  },
+                  "engines": [
+                    "1.6L I4 (90/106 л.с.)",
+                    "1.8L EVO I4 (122 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "platina",
+                      "name": {
+                        "ru": "Платина",
+                        "en": "Platinum Silver"
+                      },
+                      "hex": "#B8BEC4"
+                    },
+                    {
+                      "id": "black",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_vesta_ng_sw_cross",
+                  "bodyType": {
+                    "ru": "Универсал SW Cross NG",
+                    "en": "Wagon SW Cross NG"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
+                  "details": {
+                    "ru": "Флагманский кросс-универсал Vesta NG с вариатором или 6-ступенчатой МКПП",
+                    "en": "Flagship Vesta NG cross-wagon"
+                  },
+                  "engines": [
+                    "1.6L I4 (106 л.с.)",
+                    "1.8L EVO I4 (122 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "coriander",
+                      "name": {
+                        "ru": "Кориандр",
+                        "en": "Coriander"
+                      },
+                      "hex": "#8A795D"
+                    },
+                    {
+                      "id": "black",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_vesta_ng_sportline",
+                  "bodyType": {
+                    "ru": "Седан / SW Sportline",
+                    "en": "Sedan / SW Sportline"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_vesta_5c6ba103.webp",
+                  "details": {
+                    "ru": "Спортивная версия NG со 118-сильным мотором, заниженной подвеской и красными акцентами",
+                    "en": "Sportline NG with 118 hp engine, lowered suspension and aero kit"
+                  },
+                  "engines": [
+                    "1.6L I4 Sport (118 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "black",
+                      "name": {
+                        "ru": "Пантера (чёрный)",
+                        "en": "Panther Black"
+                      },
+                      "hex": "#15171A"
+                    }
+                  ]
                 }
               ]
             }
@@ -4600,8 +5444,8 @@
                 {
                   "id": "lada_xray_hatch",
                   "bodyType": {
-                    "ru": "Кросс-хэтчбек",
-                    "en": "Cross-Hatchback"
+                    "ru": "Хэтчбек",
+                    "en": "Hatchback"
                   },
                   "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_425f66ae.webp",
                   "details": {
@@ -4646,6 +5490,54 @@
                       "hex": "#EFEFEF"
                     }
                   ]
+                },
+                {
+                  "id": "lada_xray_cross",
+                  "bodyType": {
+                    "ru": "Кросс-хэтчбек (Cross)",
+                    "en": "Cross Hatchback"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_xray_425f66ae.webp",
+                  "details": {
+                    "ru": "Увеличенный до 215 мм клиренс, дисковые задние тормоза, шайба LADA Ride Select и защитный обвес",
+                    "en": "215 mm ground clearance, rear disc brakes, LADA Ride Select"
+                  },
+                  "engines": [
+                    "1.6L I4 H4M (113 л.с.)",
+                    "1.8L I4 (122 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "amber",
+                      "name": {
+                        "ru": "Янтарный (оранжевый)",
+                        "en": "Amber Orange"
+                      },
+                      "hex": "#D16A28"
+                    },
+                    {
+                      "id": "white",
+                      "name": {
+                        "ru": "Белый",
+                        "en": "White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "puma",
+                      "name": {
+                        "ru": "Пума (бежевый)",
+                        "en": "Puma Beige"
+                      },
+                      "hex": "#A69885"
+                    }
+                  ]
                 }
               ]
             }
@@ -4672,8 +5564,8 @@
                 {
                   "id": "lada_iskra_sedan",
                   "bodyType": {
-                    "ru": "Седан / SW",
-                    "en": "Sedan / SW"
+                    "ru": "Седан",
+                    "en": "Sedan"
                   },
                   "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_145c0459.webp",
                   "details": {
@@ -4716,6 +5608,101 @@
                         "en": "Flamenco Red"
                       },
                       "hex": "#A81E24"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_iskra_sw",
+                  "bodyType": {
+                    "ru": "Универсал (SW)",
+                    "en": "Wagon (SW)"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_145c0459.webp",
+                  "details": {
+                    "ru": "Практичный универсал семейства Iskra на современной платформе",
+                    "en": "Practical Iskra SW wagon"
+                  },
+                  "engines": [
+                    "1.6L I4 (90 л.с.)",
+                    "1.6L I4 (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "captain",
+                      "name": {
+                        "ru": "Капитан (синий)",
+                        "en": "Captain Blue"
+                      },
+                      "hex": "#1D4F7A"
+                    },
+                    {
+                      "id": "flamenco",
+                      "name": {
+                        "ru": "Фламенко (красный)",
+                        "en": "Flamenco Red"
+                      },
+                      "hex": "#B32428"
+                    }
+                  ]
+                },
+                {
+                  "id": "lada_iskra_sw_cross",
+                  "bodyType": {
+                    "ru": "Универсал SW Cross",
+                    "en": "Wagon SW Cross"
+                  },
+                  "imageUrl": "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/images/lada/lada_iskra_145c0459.webp",
+                  "details": {
+                    "ru": "Вседорожная версия Iskra SW Cross с увеличенным клиренсом и пластиковым обвесом",
+                    "en": "All-road Iskra SW Cross with raised ride height"
+                  },
+                  "engines": [
+                    "1.6L I4 (106 л.с.)"
+                  ],
+                  "drivetrains": [
+                    {
+                      "ru": "Передний",
+                      "en": "FWD"
+                    }
+                  ],
+                  "colors": [
+                    {
+                      "id": "flamenco",
+                      "name": {
+                        "ru": "Фламенко (красный)",
+                        "en": "Flamenco Red"
+                      },
+                      "hex": "#B32428"
+                    },
+                    {
+                      "id": "ice_white",
+                      "name": {
+                        "ru": "Ледниковый",
+                        "en": "Glacier White"
+                      },
+                      "hex": "#F4F6F8"
+                    },
+                    {
+                      "id": "captain",
+                      "name": {
+                        "ru": "Капитан (синий)",
+                        "en": "Captain Blue"
+                      },
+                      "hex": "#1D4F7A"
                     }
                   ]
                 }

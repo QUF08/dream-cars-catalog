@@ -1,57 +1,30 @@
-import os, json, time, hashlib, colorsys, urllib.request, urllib.parse, io
+import os, json, time, hashlib, colorsys, urllib.request, urllib.parse, io, math
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageOps
 
 CATALOG_PATH = "catalog.json"
 RAW_BASE = "https://raw.githubusercontent.com/QUF08/dream-cars-catalog/main/"
 UA = "DreamCarsCatalogBuilder/1.0 (https://github.com/QUF08/dream-cars-catalog)"
 
-TARGET_BRANDS = {"byd", "moskvich", "lada"}
-FORCE_RECHECK_MODELS = {"lada_2108"}
-FORCE_RECHECK_VARIANTS = {"lada_priora_2171_wagon"}
+SKIP_BRANDS = {"byd", "moskvich", "lada"}
 
 BAD_WORDS = (
     "interior", "cabin", "dashboard", "engine", "motor", "wheel", "rim",
     "logo", "badge", "emblem", "sketch", "diagram", "crash", "wreck",
     "accident", "police", "taxi", "ambulance", "rally", "race", "tuning",
-    "placard", "salon", "салон", "двигатель", "interieur", "cockpit", "seat"
+    "placard", "salon", "interieur", "cockpit", "seat", "brochure", "page"
 )
 
-SEARCH_OVERRIDES = {
-    "byd_yangwang_u8l": ["Yangwang U8"],
-    "moskvich_3": ["Moskvich 3", "JAC JS4"],
-    "lada_2101": ["VAZ-2101", "Lada 1200"],
-    "lada_2102": ["VAZ-2102", "Lada 1200 Combi"],
-    "lada_2103": ["VAZ-2103", "Lada 1500"],
-    "lada_2104": ["VAZ-2104", "Lada Nova Combi"],
-    "lada_2105": ["VAZ-2105", "Lada Riva"],
-    "lada_2106": ["VAZ-2106", "Lada 1600"],
-    "lada_2107": ["VAZ-2107", "Lada Riva"],
-    "lada_oka": ["VAZ-1111", "Lada Oka"],
-    "lada_2108": ["VAZ-2108", "Lada Samara 3-door"],
-    "lada_2109": ["VAZ-2109", "Lada Samara 5-door"],
-    "lada_21099": ["VAZ-21099", "Lada Forma"],
-    "lada_110_family": ["VAZ-2110", "VAZ-2111", "VAZ-2112"],
-    "lada_2114": ["VAZ-2114", "VAZ-2115", "VAZ-2113"],
-    "lada_niva": ["Lada Niva", "VAZ-2121", "Chevrolet Niva", "Lada Niva Travel"],
-    "lada_kalina": ["Lada Kalina"],
-    "lada_priora": ["Lada Priora"],
-    "lada_granta": ["Lada Granta"],
-    "lada_largus": ["Lada Largus"],
-    "lada_vesta": ["Lada Vesta"],
-    "lada_xray": ["Lada XRAY"],
-    "lada_iskra": ["Lada Iskra"],
-}
-
 COLOR_HINTS = {
-    "red": ("red", "rot", "rouge", "rosso", "красн", "вишн", "рубин", "коррида", "портвейн"),
-    "blue": ("blue", "blau", "bleu", "blu", "син", "голуб", "адриатик", "балтика"),
-    "green": ("green", "grün", "gruen", "vert", "зелен", "зелён", "изумруд", "несси", "агава"),
-    "yellow": ("yellow", "gelb", "jaune", "желт", "жёлт", "охра"),
-    "orange": ("orange", "оранж", "марс", "апельсин", "магма", "янтар"),
-    "white": ("white", "weiss", "weiß", "blanc", "бел", "ледников", "облако", "айсберг"),
-    "black": ("black", "schwarz", "noir", "черн", "чёрн", "космос", "пантера", "маэстро"),
-    "silver": ("silver", "silber", "argent", "grey", "gray", "grau", "серебр", "сер", "кварц", "платина"),
-    "beige": ("beige", "cream", "беж", "крем"),
+    "red": ("red", "rot", "rouge", "rosso", "красн", "вишн"),
+    "blue": ("blue", "blau", "bleu", "blu", "син", "голуб"),
+    "green": ("green", "grün", "gruen", "vert", "зелен", "зелён"),
+    "yellow": ("yellow", "gelb", "jaune", "желт", "жёлт"),
+    "orange": ("orange", "оранж"),
+    "white": ("white", "weiss", "weiß", "blanc", "bianco", "бел"),
+    "black": ("black", "schwarz", "noir", "nero", "черн", "чёрн"),
+    "silver": ("silver", "silber", "argent", "grey", "gray", "grau", "серебр", "сер"),
+    "beige": ("beige", "cream", "беж"),
 }
 
 search_cache = {}
@@ -88,7 +61,6 @@ def search_commons(query, limit=25):
                 continue
             filtered.append(t)
         if filtered:
-            # batch imageinfo by 20
             for i in range(0, len(filtered), 20):
                 batch = "|".join(urllib.parse.quote(t) for t in filtered[i:i+20])
                 info_url = (
@@ -112,12 +84,11 @@ def search_commons(query, limit=25):
     except Exception as e:
         print(f"  [API ERR] {query}: {e}")
     search_cache[query] = results
-    time.sleep(0.15)
     return results
 
-def get_thumb_pixels(thumb_url):
+def fetch_thumb(thumb_url):
     if thumb_url in thumb_cache:
-        return thumb_cache[thumb_url]
+        return thumb_url, thumb_cache[thumb_url]
     try:
         raw = http_get_bytes(thumb_url)
         img = Image.open(io.BytesIO(raw))
@@ -127,19 +98,26 @@ def get_thumb_pixels(thumb_url):
         crop = crop.resize((48, 48), Image.Resampling.BILINEAR)
         px = list(crop.getdata())
         hsv_px = [colorsys.rgb_to_hsv(r / 255.0, g / 255.0, b / 255.0) for r, g, b in px]
+        # Проверка контраста (отсекаем белые/чёрные листы)
+        vs = [v for _, _, v in hsv_px]
+        mean_v = sum(vs) / len(vs)
+        std_v = math.sqrt(sum((v - mean_v) ** 2 for v in vs) / len(vs))
+        if std_v < 0.11:
+            thumb_cache[thumb_url] = None
+            return thumb_url, None
         thumb_cache[thumb_url] = hsv_px
-        return hsv_px
+        return thumb_url, hsv_px
     except Exception:
         thumb_cache[thumb_url] = None
-        return None
+        return thumb_url, None
 
 def hex_to_hsv(hx):
     hx = hx.lstrip("#")
     r, g, b = int(hx[0:2], 16) / 255.0, int(hx[2:4], 16) / 255.0, int(hx[4:6], 16) / 255.0
     return colorsys.rgb_to_hsv(r, g, b)
 
-def classify_color_hint(color_name_ru, color_name_en, th, ts, tv):
-    text = (color_name_ru + " " + color_name_en).lower()
+def classify_color_hint(color_ru, color_en, th, ts, tv):
+    text = (color_ru + " " + color_en).lower()
     for key, words in COLOR_HINTS.items():
         if any(w in text for w in words):
             return key
@@ -155,46 +133,30 @@ def score_color_match(hsv_px, title, hex_code, color_ru, color_en):
     th, ts, tv = hex_to_hsv(hex_code)
     total = len(hsv_px)
     tl = title.lower()
-
     hint = classify_color_hint(color_ru, color_en, th, ts, tv)
-    title_bonus = 0.0
-    if hint and any(w in tl for w in COLOR_HINTS.get(hint, ())):
-        title_bonus = 0.12
+    title_bonus = 0.12 if (hint and any(w in tl for w in COLOR_HINTS.get(hint, ()))) else 0.0
 
-    if ts > 0.25:  # Хроматический цвет (красный, синий, зелёный, жёлтый, оранжевый)
+    if ts > 0.25:
         hue_tol = 0.08 if (th < 0.14 or th > 0.88) else 0.11
-        matched = 0
-        for h, s, v in hsv_px:
-            if s > 0.22 and v > 0.12:
-                dh = min(abs(h - th), 1.0 - abs(h - th))
-                if dh <= hue_tol:
-                    matched += 1
+        matched = sum(1 for h, s, v in hsv_px if s > 0.22 and v > 0.12 and min(abs(h - th), 1.0 - abs(h - th)) <= hue_tol)
         ratio = matched / total
-        if ratio < 0.12:
-            return -1.0
-        return ratio + title_bonus
-    else:  # Ахроматический (белый, чёрный, серебристый/серый)
-        if tv > 0.78:  # Белый
+        return (ratio + title_bonus) if ratio >= 0.14 else -1.0
+    else:
+        if tv > 0.78:
             matched = sum(1 for h, s, v in hsv_px if s < 0.16 and v > 0.72)
             colorful = sum(1 for h, s, v in hsv_px if s > 0.28 and v > 0.20)
             ratio = matched / total
-            if ratio < 0.20 or (colorful / total) > 0.22:
-                return -1.0
-            return ratio + title_bonus
-        elif tv < 0.25:  # Чёрный
+            return (ratio + title_bonus) if (ratio >= 0.20 and colorful / total <= 0.22) else -1.0
+        elif tv < 0.25:
             matched = sum(1 for h, s, v in hsv_px if s < 0.28 and v < 0.24)
             colorful = sum(1 for h, s, v in hsv_px if s > 0.30 and v > 0.25)
             ratio = matched / total
-            if ratio < 0.22 or (colorful / total) > 0.20:
-                return -1.0
-            return ratio + title_bonus
-        else:  # Серебристый / Серый
+            return (ratio + title_bonus) if (ratio >= 0.22 and colorful / total <= 0.20) else -1.0
+        else:
             matched = sum(1 for h, s, v in hsv_px if s < 0.18 and 0.30 <= v <= 0.78)
             colorful = sum(1 for h, s, v in hsv_px if s > 0.28 and v > 0.20)
             ratio = matched / total
-            if ratio < 0.22 or (colorful / total) > 0.20:
-                return -1.0
-            return ratio + title_bonus
+            return (ratio + title_bonus) if (ratio >= 0.22 and colorful / total <= 0.20) else -1.0
 
 def save_webp(orig_url, brand_id, slug):
     raw = http_get_bytes(orig_url)
@@ -210,94 +172,39 @@ def save_webp(orig_url, brand_id, slug):
     img.save(rel, "WEBP", quality=82, method=6)
     return RAW_BASE + rel, rel
 
-def variant_queries(b_name, m, g, v):
-    mid = m["id"]
-    vid = v["id"]
-    base = SEARCH_OVERRIDES.get(mid, [f"{b_name} {m['name']}"])
-    qs = []
-    # Уточнения для конкретных кузовов LADA
-    if "2171" in vid or "wagon" in vid or "universal" in vid or "sw" in vid:
-        qs.append(f"{base[0]} wagon OR universal OR SW OR Combi")
-    if "21728" in vid or "coupe" in vid:
-        qs.append(f"{base[0]} coupe")
-    if "2131" in vid:
-        qs.append("VAZ-2131 OR Lada Niva 5-door")
-    if "2123" in vid:
-        qs.append("Chevrolet Niva OR VAZ-2123")
-    if "travel" in vid:
-        qs.append("Lada Niva Travel")
-    if "cross" in vid:
-        qs.append(f"{base[0]} Cross")
-    if "sport" in vid:
-        qs.append(f"{base[0]} Sport")
-    if "2113" in vid:
-        qs.append("VAZ-2113")
-    if "2114" in vid:
-        qs.append("VAZ-2114")
-    if "2115" in vid:
-        qs.append("VAZ-2115")
-    if "2110" in vid:
-        qs.append("VAZ-2110")
-    if "2111" in vid:
-        qs.append("VAZ-2111")
-    if "2112" in vid:
-        qs.append("VAZ-2112")
-    qs.extend(base)
-    return qs
-
-def filter_by_generation(candidates, g_id):
-    if g_id == "lada_2108_short_wing":
-        bad_yrs = tuple(str(y) for y in range(1992, 2005))
-        return [c for c in candidates if not any(y in c["title"] for y in bad_yrs)]
-    if g_id == "lada_2108_long_wing":
-        bad_yrs = tuple(str(y) for y in range(1984, 1991))
-        return [c for c in candidates if not any(y in c["title"] for y in bad_yrs)]
-    return candidates
-
 def main():
     with open(CATALOG_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     updated = 0
-    cleared = 0
+    global_used_orig = set()
+    pool = ThreadPoolExecutor(max_workers=6)
 
     for b in data["brands"]:
-        if TARGET_BRANDS and b["id"] not in TARGET_BRANDS:
+        if b["id"] in SKIP_BRANDS:
             continue
         print(f"\n=== {b['name']} ===")
         for m in b["models"]:
             for g in m["generations"]:
                 for v in g["variants"]:
-                    force = (m["id"] in FORCE_RECHECK_MODELS) or (v["id"] in FORCE_RECHECK_VARIANTS)
-                    need_cols = [c for c in v["colors"] if force or not c.get("imageUrl")]
+                    need_cols = [c for c in v["colors"] if not c.get("imageUrl")]
                     if not need_cols:
                         continue
 
-                    qs = variant_queries(b["name"], m, g, v)
-                    candidates = []
-                    seen_orig = set()
-                    for q in qs:
-                        for cand in search_commons(q, limit=25):
-                            if cand["orig"] not in seen_orig:
-                                seen_orig.add(cand["orig"])
-                                candidates.append(cand)
-                        if len(candidates) >= 30:
-                            break
-                    candidates = filter_by_generation(candidates, g["id"])
-
-                    used_orig = set()
-                    if not force:
-                        for c in v["colors"]:
-                            if c.get("imageUrl"):
-                                used_orig.add(c["imageUrl"])
+                    q = f"{b['name']} {m['name']}"
+                    candidates = search_commons(q, limit=25)
+                    # Параллельно грузим все миниатюры для модели
+                    urls_to_fetch = [c["thumb"] for c in candidates if c["thumb"] not in thumb_cache]
+                    if urls_to_fetch:
+                        list(pool.map(fetch_thumb, urls_to_fetch))
 
                     for c in need_cols:
                         best = None
                         best_score = -1.0
                         for cand in candidates:
-                            if cand["orig"] in used_orig:
+                            if cand["orig"] in global_used_orig:
                                 continue
-                            px = get_thumb_pixels(cand["thumb"])
+                            px = thumb_cache.get(cand["thumb"])
                             sc = score_color_match(px, cand["title"], c["hex"], c["name"]["ru"], c["name"]["en"])
                             if sc > best_score:
                                 best_score = sc
@@ -307,21 +214,17 @@ def main():
                                 slug = f"{v['id']}_{c['id']}"
                                 url, rel = save_webp(best["orig"], b["id"], slug)
                                 c["imageUrl"] = url
-                                used_orig.add(best["orig"])
+                                global_used_orig.add(best["orig"])
                                 updated += 1
-                                print(f"  [OK {best_score:.2f}] {m['name']} | {v['bodyType']['ru']} | {c['name']['ru']} -> {rel}")
+                                print(f"  [OK {best_score:.2f}] {m['name']} | {c['name']['ru']} -> {rel}")
                             except Exception as e:
                                 print(f"  [SAVE ERR] {m['name']} | {c['name']['ru']}: {e}")
-                        else:
-                            if force and c.get("imageUrl"):
-                                c["imageUrl"] = None
-                                cleared += 1
-                                print(f"  [CLEARED BAD] {m['name']} | {v['bodyType']['ru']} | {c['name']['ru']}")
 
+    pool.shutdown()
     with open(CATALOG_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"\nГОТОВО! Обновлено/добавлено фото цветов: {updated}, очищено кривых: {cleared}")
+    print(f"\nГОТОВО! Добавлено фото цветов по остальным маркам: {updated}")
 
 if __name__ == "__main__":
     main()
